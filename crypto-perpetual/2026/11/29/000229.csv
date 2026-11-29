@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+8b7cf89e8983,229,2026-11-29T16:00:00Z,Order Block (long),s-428f95d5fb,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,8h,long,close,t-5c0f16fb75,69.3726601014,7.2536228,0.06,0.01,,758189603fa8abd5
+d3017fb1bf45,229,2026-11-29T16:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-d8b8ec297c,63.5989189362,11.75,0.06,0.01,,758189603fa8abd5
