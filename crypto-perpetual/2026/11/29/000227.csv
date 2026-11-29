@@ -1,0 +1,5 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+e77daf2dc3c2,227,2026-11-29T12:00:00Z,Mitigation Block (long),s-c7e20ba1cd,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,close,t-82536eefbb,69.9090321338,11.68878941,0.06,0.01,,758189603fa8abd5
+d2066371ef6c,227,2026-11-29T12:00:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user,a-a08f4dd02e,BTC,6h,long,close,t-caf4f17228,58802.5225,0.016,0.06,0.01,,758189603fa8abd5
+d91af5e440ff,227,2026-11-29T12:00:00Z,Fair Value Gap (long),s-7cc68205f5,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,6h,long,close,t-e2b65a549b,704.104744598,0.44390225,0.06,0.01,,758189603fa8abd5
+4168407188e9,227,2026-11-29T12:05:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,open,t-e12ca14888,59000.5,0.015,0.06,0.01,,758189603fa8abd5

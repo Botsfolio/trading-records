@@ -1282,3 +1282,7 @@ bce05b593b1c,210,2026-11-27T16:08:00Z,Order Block (long),s-428f95d5fb,Botsfolio,
 5efc663b6be7,214,2026-11-28T00:07:00Z,Mitigation Block (long),s-c7e20ba1cd,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,open,t-82536eefbb,71.59,11.68878941,0.06,0.01,,758189603fa8abd5
 b0b1a9c77463,218,2026-11-28T12:00:00Z,Order Block (long),s-6ffab86e6e,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,close,t-1f144ebda6,70.403040166,11.22128132,0.06,0.01,,758189603fa8abd5
 075ddca0212a,226,2026-11-29T09:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-131a428ef0,701.0332600459,0.479,0.06,0.01,,758189603fa8abd5
+e77daf2dc3c2,227,2026-11-29T12:00:00Z,Mitigation Block (long),s-c7e20ba1cd,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,close,t-82536eefbb,69.9090321338,11.68878941,0.06,0.01,,758189603fa8abd5
+d2066371ef6c,227,2026-11-29T12:00:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user,a-a08f4dd02e,BTC,6h,long,close,t-caf4f17228,58802.5225,0.016,0.06,0.01,,758189603fa8abd5
+d91af5e440ff,227,2026-11-29T12:00:00Z,Fair Value Gap (long),s-7cc68205f5,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,6h,long,close,t-e2b65a549b,704.104744598,0.44390225,0.06,0.01,,758189603fa8abd5
+4168407188e9,227,2026-11-29T12:05:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,open,t-e12ca14888,59000.5,0.015,0.06,0.01,,758189603fa8abd5
