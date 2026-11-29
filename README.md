@@ -4,6 +4,22 @@ Every filled trade from [Botsfolio](https://botsfolio.com), sealed every hour so
 
 How to verify this, in plain words: https://botsfolio.com/track-record/verify
 
+## Why this log exists
+
+Anyone can post a profit number. This log lets Botsfolio's results be checked instead of trusted.
+
+Each trade is sealed within the hour it fills and tied to a Bitcoin block a few hours later, long before a trade made at the daily close plays out. From then on no trade can be changed, added or removed without breaking every later seal. So the record builds forward in public. Its results are whatever the market made of those trades.
+
+It shows:
+
+- When each trade was made: sealed within the hour and in Bitcoin within hours
+- That no trade was added, changed or removed afterwards, losing ones included
+- That each paper price was a live Coinbase price, inside Coinbase's public candle for that time
+- That each real-money price is the exchange's own fill
+- What each trade made or lost, which anyone can work out from its row and the market's prices since
+
+A track record has to prove that trades were made in advance at prices the market really offered. Every row here can be checked for that.
+
 ## What's here
 
 | Path | What it is |
