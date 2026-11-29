@@ -1,7 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-fdf926079b14,42,2026-11-08T21:26:00Z,user_paper,u-dec658d357,,,crypto,ZEC,USD,sell,1226.965,0.16892271,0.06,0.01,,758189603fa8abd5
-00253daaf13f,42,2026-11-08T21:29:00Z,user_paper,u-20f8814c95,,,crypto,ZEC,USD,sell,1223.49,0.41665164,0.06,0.01,,758189603fa8abd5
-1466b19600d0,42,2026-11-08T21:29:00Z,user_paper,u-9640e1a540,,,crypto,ZEC,USD,sell,1223.49,0.0835564,0.06,0.01,,758189603fa8abd5
 1f6978322b31,42,2026-11-08T21:29:00Z,user_paper,u-98c6345d50,,,crypto,ZEC,USD,sell,1223.49,0.08319808,0.06,0.01,,758189603fa8abd5
 2eade8eebc62,42,2026-11-08T21:29:00Z,user_paper,u-d4bcf5ee1e,,,crypto,ZEC,USD,sell,1223.49,0.08500107,0.06,0.01,,758189603fa8abd5
 4a51b4adee92,42,2026-11-08T21:29:00Z,user_paper,u-dec658d357,,,crypto,ZEC,USD,sell,1223.49,0.08446135,0.06,0.01,,758189603fa8abd5
@@ -499,3 +496,6 @@ a205a79f1988,213,2026-11-27,user_paper,u-720036d65f,,Cycle Trader,crypto,MOG,USD
 b4b46fe99c45,213,2026-11-27,user_paper,u-dccc9b8bc6,,Cycle Trader,crypto,ETH,USD,buy,1664.79,3.37643937,0.06,0.01,,758189603fa8abd5
 e4aee70b60a0,213,2026-11-27,user_paper,u-125f1b2bcd,,Cycle Trader,crypto,ETH,USD,buy,1664.79,0.45019192,0.06,0.01,,758189603fa8abd5
 04bb7ea31121,222,2026-11-28,user_paper,u-6358002348,,Cycle Trader,crypto,ETH,USD,buy,1642.26,0.45636805,0.06,0.01,,758189603fa8abd5
+5f8a6cda9744,233,2026-11-29,user_paper,u-70c6551eb7,,Cycle Trader,crypto,ETH,USD,buy,1662.23,0.3220609,0.06,0.01,,758189603fa8abd5
+cd381c64ba07,233,2026-11-29,user_paper,u-7c8510700b,,Cycle Trader,crypto,ETH,USD,buy,1662.23,1.12721314,0.06,0.01,,758189603fa8abd5
+f4feffe365da,233,2026-11-29,user_paper,u-90c835cee3,,Cycle Trader,crypto,ETH,USD,buy,1662.23,1.12721314,0.06,0.01,,758189603fa8abd5
