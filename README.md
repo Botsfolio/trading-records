@@ -96,7 +96,7 @@ The same game as the Claude battle, against OpenAI's GPT-6 Astra and GPT-6 Sol: 
 
 ## Crypto perpetual paper trades
 
-Paper trading of perpetual futures, long and short, simulated on Coinbase's spot prices for each coin. A strategy is built by Botsfolio or by a user (`built_by`), and anyone can run it: Botsfolio AI (its account: https://botsfolio.com/watch/botsfolio-ai?tab=perp) or a real user's paper account (`run_by`), so a user running a Botsfolio strategy shows `Botsfolio` and `user`. Nothing here identifies a user, and a strategy a user built never shows its name.
+Paper trading of perpetual futures, long and short, simulated on Coinbase's spot prices for each coin. A strategy is built by Botsfolio or by a user (`built_by`), and anyone can run it: Botsfolio AI (its account: https://botsfolio.com/botsfolio-ai?tab=perp) or a real user's paper account (`run_by`), so a user running a Botsfolio strategy shows `Botsfolio` and `user`. Nothing here identifies a user, and a strategy a user built never shows its name.
 
 Each position has an `open` row and, once it closes, a `close` row. A position that took profit in parts has one `close` row at the average price of its exits, so the two rows give the position's result.
 
