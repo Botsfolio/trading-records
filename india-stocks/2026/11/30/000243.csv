@@ -1,0 +1,4 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_inr,fee_inr,tax_inr,hold_value_inr,note,corrects,signer
+d9841414196b,243,2026-11-30,2026-11-30T10:00:00Z,india-it,India IT,close,etf,NSE:ITBEES,INR,,,,510379.37,,,518659.5,,,758189603fa8abd5
+c9cf7acff0b6,243,2026-11-30,2026-11-30T10:00:00Z,india-momentum,India Momentum,close,etf,NSE:MOM30IETF,INR,,,,501038.34,,,500623.65,,,758189603fa8abd5
+0652cd463cea,243,2026-11-30,2026-11-30T10:00:00Z,india-smallcap,India Smallcap,close,etf,NSE:HDFCSML250,INR,,,,500521.04,,,505462.31,,,758189603fa8abd5
