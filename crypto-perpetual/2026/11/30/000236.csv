@@ -1,0 +1,4 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+b0b80068e8ec,236,2026-11-30T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,close,t-04e3eba730,58189.7090440657,0.00599377,0.06,0.01,,758189603fa8abd5
+24d4dae2ccf2,236,2026-11-30T00:05:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,open,t-4b5445cbe9,59938.8,0.03828484,0.06,0.01,,758189603fa8abd5
+40e00e27b544,236,2026-11-30T00:05:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,long,open,t-8cf699520c,59938.8,0.02382783,0.06,0.01,,758189603fa8abd5
