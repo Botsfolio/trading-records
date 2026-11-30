@@ -1,0 +1,2 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+78045e2cffc6,246,2026-11-30T14:03:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DIEM,USD,sell,1873.59,0.00678002,0.06,0.01,,758189603fa8abd5
