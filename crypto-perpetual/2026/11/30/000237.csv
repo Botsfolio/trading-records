@@ -1,0 +1,4 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+6923716f4f29,237,2026-11-30T01:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,close,t-1617f4b642,767.393261486,0.716,0.06,0.01,,758189603fa8abd5
+7a94c6c56d09,237,2026-11-30T01:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,close,t-5981c77e7e,767.393261486,0.716,0.06,0.01,,758189603fa8abd5
+ef2b2794f5ef,237,2026-11-30T01:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,close,t-5ba0e11d29,767.3279534366,0.071,0.06,0.01,,758189603fa8abd5
