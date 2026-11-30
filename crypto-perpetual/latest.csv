@@ -1299,3 +1299,4 @@ b2bf23a6b720,245,2026-11-30T13:00:00Z,User strategy,s-629f4247ca,user,user,a-3bd
 cdb81186d56b,247,2026-11-30T16:05:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user,a-a9be30930b,ZEC,8h,long,open,t-c64890f7e3,765.82,0.535,0.06,0.01,,758189603fa8abd5
 c7a8462a26cd,247,2026-11-30T16:05:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user,a-3d7b64ec07,ZEC,8h,long,open,t-de613bdc7f,765.82,0.535,0.06,0.01,,758189603fa8abd5
 0cf90d6308fd,248,2026-11-30T17:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-586536c471,785.9009353578,1.037,0.06,0.01,,758189603fa8abd5
+3621290fdccb,249,2026-11-30T18:00:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,close,t-e12ca14888,59648.4340333333,0.015,0.06,0.01,,758189603fa8abd5
