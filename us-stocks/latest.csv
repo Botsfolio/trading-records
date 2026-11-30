@@ -4,3 +4,4 @@ row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,s
 acafd801b290,168,2026-11-24,2026-11-24T21:00:00Z,us-nexus,US Nexus,trade,etf,NASDAQ:ETHA,USD,buy,37.83,198,7490.34,3.7452,,,start,,758189603fa8abd5
 3806dda4f17c,181,2026-11-25,2026-11-25T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,99795.32,,99660.77,99900.22,,,758189603fa8abd5
 53d12492a415,213,2026-11-27,2026-11-27T18:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,101007.74,,101276.59,101022.38,,,758189603fa8abd5
+35accc169c2b,252,2026-11-30,2026-11-30T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,101330.24,,101916.24,101004.81,,,758189603fa8abd5

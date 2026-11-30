@@ -1,0 +1,2 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+6a06fbda57e0,252,2026-11-29,2026-11-29,hold,Holding BTC and ETH,close,,,,,37558.25,,,,,,,,5d2a3a2cfdf8,758189603fa8abd5

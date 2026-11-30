@@ -1,0 +1,2 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+35accc169c2b,252,2026-11-30,2026-11-30T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,101330.24,,101916.24,101004.81,,,758189603fa8abd5
