@@ -1295,3 +1295,4 @@ b0b80068e8ec,236,2026-11-30T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f4
 7a94c6c56d09,237,2026-11-30T01:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,close,t-5981c77e7e,767.393261486,0.716,0.06,0.01,,758189603fa8abd5
 ef2b2794f5ef,237,2026-11-30T01:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,close,t-5ba0e11d29,767.3279534366,0.071,0.06,0.01,,758189603fa8abd5
 18f83f3ea19f,242,2026-11-30T10:05:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-586536c471,746.37,1.037,0.06,0.01,,758189603fa8abd5
+b2bf23a6b720,245,2026-11-30T13:00:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,long,close,t-8cf699520c,59099.424200841,0.02382783,0.06,0.01,,758189603fa8abd5

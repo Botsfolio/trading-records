@@ -1,0 +1,23 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/11/30/000245.csv",
+      "published": true,
+      "sha256": "ae0cd68bc52f82fd5b54c46cb6e211fdbbba42c0ac21635ffa16227a34748fe3"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/11/30/000245.csv",
+      "published": true,
+      "sha256": "22842357608eeb971f6e2a258fd379bc572fcba8e5657c41f119f32ad0012d03"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "eaad95ccd4c9f3ef33245e33d4c81a8cbec55412235e267cc37476b99375c1bb",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-11-30T13:20:00Z",
+  "seq": 245,
+  "signer": "758189603fa8abd5"
+}
