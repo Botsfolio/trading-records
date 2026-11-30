@@ -1,5 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-55d5fd702a4f,42,2026-11-08T21:29:00Z,user_paper,u-8763cc9b64,,,crypto,ZEC,USD,sell,1223.49,0.08603302,0.06,0.01,,758189603fa8abd5
 576ff4ca0d78,42,2026-11-08T21:29:00Z,user_paper,u-0cd8c0db7e,,,crypto,ZEC,USD,sell,1223.49,0.10433626,0.06,0.01,,758189603fa8abd5
 5d24bbdc94c4,42,2026-11-08T21:29:00Z,botsfolio_ai,Crypto Cycle Trader,https://botsfolio.com/crypto/watch/botsfolio-ai/portfolio/crypto-cycle-trader,,crypto,ZEC,USD,sell,1223.49,0.47811761,0.1,0,,758189603fa8abd5
 69af957645a2,42,2026-11-08T21:29:00Z,user_paper,u-eacd9d0b4f,,,crypto,ZEC,USD,sell,1223.49,0.00436005,0.01,0.01,,758189603fa8abd5
@@ -499,3 +498,4 @@ f4feffe365da,233,2026-11-29,user_paper,u-90c835cee3,,Cycle Trader,crypto,ETH,USD
 5559d8fdc373,235,2026-11-29T23:08:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DRV,USD,sell,0.36358,35.88666236,0.06,0.01,,758189603fa8abd5
 78045e2cffc6,246,2026-11-30T14:03:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DIEM,USD,sell,1873.59,0.00678002,0.06,0.01,,758189603fa8abd5
 2ad62eea47aa,247,2026-11-30T15:25:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,VVV,USD,sell,23.64895,0.51848877,0.06,0.01,,758189603fa8abd5
+a8991a61203c,250,2026-11-30T19:38:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DIEM,USD,sell,1771.965,0.02034005,0.06,0.01,,758189603fa8abd5
