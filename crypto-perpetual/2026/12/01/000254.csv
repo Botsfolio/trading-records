@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+ee1f934ccd43,254,2026-12-01T00:05:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,open,t-f1e38c8ec7,59539.5,0.00720207,0.06,0.01,,758189603fa8abd5
+983cbdbb5bd6,254,2026-12-01T00:07:00Z,Liquidity Level (long),s-3671414858,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,1d,long,open,t-7b7a250efd,843.43,0.16901768,0.06,0.01,,758189603fa8abd5

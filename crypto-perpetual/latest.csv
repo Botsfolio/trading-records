@@ -1300,3 +1300,5 @@ cdb81186d56b,247,2026-11-30T16:05:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user
 c7a8462a26cd,247,2026-11-30T16:05:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user,a-3d7b64ec07,ZEC,8h,long,open,t-de613bdc7f,765.82,0.535,0.06,0.01,,758189603fa8abd5
 0cf90d6308fd,248,2026-11-30T17:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-586536c471,785.9009353578,1.037,0.06,0.01,,758189603fa8abd5
 3621290fdccb,249,2026-11-30T18:00:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,close,t-e12ca14888,59648.4340333333,0.015,0.06,0.01,,758189603fa8abd5
+ee1f934ccd43,254,2026-12-01T00:05:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,open,t-f1e38c8ec7,59539.5,0.00720207,0.06,0.01,,758189603fa8abd5
+983cbdbb5bd6,254,2026-12-01T00:07:00Z,Liquidity Level (long),s-3671414858,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,1d,long,open,t-7b7a250efd,843.43,0.16901768,0.06,0.01,,758189603fa8abd5
