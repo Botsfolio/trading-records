@@ -1,0 +1,5 @@
+row_id,seal,close_day,time_utc,player,name,kind,round,rank,trader_url,picked_ret30_pct,profit_share_pct,instrument,side,price,quantity,value_usd,fees_usd,pnl_usd,balance_usd,day_return,corrects,signer
+a9022f291059,263,2026-11-28,,hyperliquid,Copying Hyperliquid's top 10,pick_day,1,8,https://app.hyperliquid.xyz/vaults/0xc360c0e450ea1347efe35b01c4c6d500e05aeb30,,,,,,,,,279.7,10421.69,0.02683805,4b108adb6a9b,758189603fa8abd5
+986a481038f0,263,2026-11-28,2026-11-29T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,36674.38,,,,,1c3705febbe6,758189603fa8abd5
+c248017f8d99,263,2026-11-29,,hyperliquid,Copying Hyperliquid's top 10,pick_day,1,8,https://app.hyperliquid.xyz/vaults/0xc360c0e450ea1347efe35b01c4c6d500e05aeb30,,,,,,,,,281.87,11185.58,0.02519959,543885f6ff3a,758189603fa8abd5
+8ea8e09f7731,263,2026-11-29,2026-11-30T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,37506.29,,,,,15cd0035e4cb,758189603fa8abd5

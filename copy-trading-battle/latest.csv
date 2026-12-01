@@ -2440,3 +2440,7 @@ e10add66f4fd,240,2026-11-29,2026-11-30T00:00:00Z,hold,Holding,close,,,,,,,,,,380
 85c3fb06c29b,240,2026-11-29,2026-11-30T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,27170.42,,,,,,758189603fa8abd5
 695d9367fa04,259,2026-11-29,,hyperliquid,Copying Hyperliquid's top 10,pick_day,1,7,https://app.hyperliquid.xyz/vaults/0xd6e56265890b76413d1d527eb9b75e334c0c5b42,,,,,,,,,139539.22,6770944.81,0.02060853,03679469479f,758189603fa8abd5
 15cd0035e4cb,259,2026-11-29,2026-11-30T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,37511.39,,,,,033f9ed0ee4f,758189603fa8abd5
+a9022f291059,263,2026-11-28,,hyperliquid,Copying Hyperliquid's top 10,pick_day,1,8,https://app.hyperliquid.xyz/vaults/0xc360c0e450ea1347efe35b01c4c6d500e05aeb30,,,,,,,,,279.7,10421.69,0.02683805,4b108adb6a9b,758189603fa8abd5
+986a481038f0,263,2026-11-28,2026-11-29T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,36674.38,,,,,1c3705febbe6,758189603fa8abd5
+c248017f8d99,263,2026-11-29,,hyperliquid,Copying Hyperliquid's top 10,pick_day,1,8,https://app.hyperliquid.xyz/vaults/0xc360c0e450ea1347efe35b01c4c6d500e05aeb30,,,,,,,,,281.87,11185.58,0.02519959,543885f6ff3a,758189603fa8abd5
+8ea8e09f7731,263,2026-11-29,2026-11-30T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,37506.29,,,,,15cd0035e4cb,758189603fa8abd5
