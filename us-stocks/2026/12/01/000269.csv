@@ -1,0 +1,8 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+bf443bbc3cb7,269,2026-12-01,2026-12-01T21:00:00Z,us-500-2x,US 500 2x,close,etf,NYSEARCA:SPY,USD,,,,99992.87,,99950,99950,,,758189603fa8abd5
+79a62e1af6e3,269,2026-12-01,2026-12-01T21:00:00Z,us-500-2x,US 500 2x,trade,etf,NYSEARCA:SSO,USD,buy,63.93,223,14256.39,7.1282,,,start,,758189603fa8abd5
+b221bb68e4ae,269,2026-12-01,2026-12-01T21:00:00Z,us-duo-25x,US Duo 2.5x,close,etf,NYSEARCA:SPY,USD,,,,99997.06,,99950,99950,,,758189603fa8abd5
+372eced86b22,269,2026-12-01,2026-12-01T21:00:00Z,us-duo-25x,US Duo 2.5x,trade,etf,NYSEARCA:UPRO,USD,buy,127.82,46,5879.72,2.9399,,,start,,758189603fa8abd5
+590cd8ca3e29,269,2026-12-01,2026-12-01T21:00:00Z,us-duo-2x,US Duo 2x,close,etf,NYSEARCA:SPY,USD,,,,99996.45,,99950,99950,,,758189603fa8abd5
+c5e0232f4b52,269,2026-12-01,2026-12-01T21:00:00Z,us-duo-2x,US Duo 2x,trade,etf,NYSEARCA:SSO,USD,buy,63.93,111,7096.23,3.5481,,,start,,758189603fa8abd5
+03b9edfe90ea,269,2026-12-01,2026-12-01T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,102225.06,,102768.65,102400.92,,,758189603fa8abd5
