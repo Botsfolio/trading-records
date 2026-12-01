@@ -1317,3 +1317,6 @@ f511f2d974b7,266,2026-12-01T19:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user
 45e5f4c0ea1d,267,2026-12-01T20:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,close,t-63bb9307d4,60973.90628,0.003,0.06,0.01,,758189603fa8abd5
 88e1ade62407,268,2026-12-01T21:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-0f0842f2dd,849.83,0.888,0.06,0.01,,758189603fa8abd5
 1620c406bc62,268,2026-12-01T21:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,open,t-1b6df43b37,849.83,0.088,0.06,0.01,,758189603fa8abd5
+27d23899bc43,270,2026-12-01T23:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-0f0842f2dd,827.3035457838,0.888,0.06,0.01,,758189603fa8abd5
+d5468d216694,270,2026-12-01T23:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,close,t-1b6df43b37,827.3833983636,0.088,0.06,0.01,,758189603fa8abd5
+a57cbcc8e735,270,2026-12-01T23:06:00Z,Order Block (long),s-6ffab86e6e,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,open,t-f3d595031d,72.43,10.1173835,0.06,0.01,,758189603fa8abd5
