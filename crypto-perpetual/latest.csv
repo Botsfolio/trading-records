@@ -1308,3 +1308,5 @@ ee1f934ccd43,254,2026-12-01T00:05:00Z,User strategy,s-1322e9d28f,user,user,a-2f4
 0d0d9d13f667,262,2026-12-01T11:50:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,open,t-adc7be2b15,843.42,0.062,0.06,0.01,,758189603fa8abd5
 9560b1791069,262,2026-12-01T12:06:00Z,Liquidity Level (long),s-92007aa191,Botsfolio,Botsfolio AI,a-44c16e9159,BTC,6h,long,open,t-47074a3a7f,61153.93,0.01557812,0.06,0.01,,758189603fa8abd5
 da95314aef1b,262,2026-12-01T12:07:00Z,Liquidity Level (long),s-92007aa191,Botsfolio,user,a-b1b6482c3e,BTC,6h,long,open,t-fd057e6956,61153.93,0.44893728,0.06,0.01,,758189603fa8abd5
+19086bc3535d,265,2026-12-01T18:05:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user,a-a08f4dd02e,BTC,6h,long,open,t-7f7e8430ff,60403.6,0.016,0.06,0.01,,758189603fa8abd5
+33becb3ed3e4,265,2026-12-01T18:05:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,open,t-ee5bb02e9e,60403.6,0.006,0.06,0.01,,758189603fa8abd5
