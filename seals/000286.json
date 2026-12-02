@@ -1,0 +1,29 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "us-stocks",
+      "path": "us-stocks/2026/12/02/000286.csv",
+      "published": true,
+      "sha256": "f544c7ebd9145be06e0e70e67d97be0f77479c3ce0fd2cf62e2b9ae57b34d6ef"
+    },
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/02/000286.csv",
+      "published": true,
+      "sha256": "a0eaf418a8ad80b3eac8dc29812bccffbecb1c29e63e9d006f602712f80ad700"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/02/000286.csv",
+      "published": true,
+      "sha256": "855b3ec5faff3d737df220a32b063308efcd87e5e4114df165d6106247e907d7"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "9c4286849975ba615c4a8c57a802b9e47b1421e7af9c9b08ba11efaf12d7f357",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-02T22:20:00Z",
+  "seq": 286,
+  "signer": "758189603fa8abd5"
+}
