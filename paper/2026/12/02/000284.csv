@@ -1,0 +1,10 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+6f4e5d314298,284,2026-11-30,user_paper,u-720036d65f,,Cycle Trader,crypto,MOG,USD,buy,0.00000009,6090798487.167378,0.06,0.01,,758189603fa8abd5
+1484b6b119ad,284,2026-12-01,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,buy,2.942,25.84530144,0.06,0.01,,758189603fa8abd5
+8253c8ac601f,284,2026-12-01,user_paper,u-620f926ab9,,Cycle Trader,crypto,ETH,USD,buy,1685.04,0.44478173,0.06,0.01,,758189603fa8abd5
+b21a9ed79547,284,2026-12-01,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,buy,2.942,23.5879787,0.06,0.01,,758189603fa8abd5
+c338e74f1cc8,284,2026-12-01,user_paper,u-720036d65f,,Cycle Trader,crypto,MOG,USD,buy,0.00000009,3045162379.1980777,0.06,0.01,,758189603fa8abd5
+cb4282fc55b5,284,2026-12-01,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DRV,USD,buy,0.41405,33.79666435,0.06,0.01,,758189603fa8abd5
+cc5857fc212b,284,2026-12-01,user_paper,u-9dd420ccf2,,Cycle Trader,crypto,ETH,USD,buy,1685.04,1.11195432,0.06,0.01,,758189603fa8abd5
+833a5669c4e0,284,2026-12-01T20:55:00Z,user_paper,u-720036d65f,,Cycle Trader,crypto,MOG,USD,sell,0.00000009,3045399243.583689,0.06,0.01,,758189603fa8abd5
+6543172b7cac,284,2026-12-01T21:35:00Z,user_paper,u-720036d65f,,Cycle Trader,crypto,MOG,USD,sell,0.00000008,6090561622.7817667,0.06,0.01,,758189603fa8abd5
