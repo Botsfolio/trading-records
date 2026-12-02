@@ -1,0 +1,8 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+c151d6c89434,271,2026-12-02T00:00:00Z,Liquidity Level (long),s-92007aa191,Botsfolio,Botsfolio AI,a-44c16e9159,BTC,6h,long,close,t-47074a3a7f,60040.4277650715,0.01557812,0.06,0.01,,758189603fa8abd5
+f2f00bdc0b69,271,2026-12-02T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,close,t-4b5445cbe9,59677.530883689,0.03828484,0.06,0.01,,758189603fa8abd5
+04e39f80d237,271,2026-12-02T00:00:00Z,Break And Retest (short),s-70e43077a2,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,12h,short,close,t-d2f08f5d96,74.0642268138,10.20700391,0.06,0.01,,758189603fa8abd5
+6c47fb514d13,271,2026-12-02T00:00:00Z,Liquidity Level (long),s-92007aa191,Botsfolio,user,a-b1b6482c3e,BTC,6h,long,close,t-fd057e6956,60040.157471672,0.44893728,0.06,0.01,,758189603fa8abd5
+7566db77c4d2,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-be88110daa,827.05,0.062,0.06,0.01,,758189603fa8abd5
+df68e05f408f,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-cbc27d1f20,827.05,0.621,0.06,0.01,,758189603fa8abd5
+978113a3d408,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-e0c95dc846,827.05,0.621,0.06,0.01,,758189603fa8abd5
