@@ -1,0 +1,14 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+4af94adb93f9,285,2026-11-29,2026-11-29,hold,Holding BTC and ETH,close,,,,,37557.81,,,,,,,,e9f0955fa8ed,758189603fa8abd5
+72e990211c80,285,2026-11-30,2026-11-30,botsfolio_ai,Botsfolio AI,close,,,,,46675.93,,,,,,,,,758189603fa8abd5
+a12e6ce3920b,285,2026-11-30,2026-11-30,hold,Holding BTC and ETH,close,,,,,37527.8,,,,,,,,,758189603fa8abd5
+689cdb5b8377,285,2026-11-30,2026-12-01T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+d26c9bec3629,285,2026-11-30,2026-12-01T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+61504edd0ddb,285,2026-11-30,2026-12-02T20:38:32Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins remain below declining 20- and 50-day averages. Recent consolidation has not produced an upside breakout, so wait for stronger recovery evidence before re-entering.",,0e7bd563419a93c2062d6fa835d619825a5b1377feb8f0e9c17c0aa7b4c6ed41,,758189603fa8abd5
+efff02f6b159,285,2026-11-30,2026-12-02T20:38:40Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins remain below their recent breakdown levels, with no confirmed reversal.",,6bf2df4e26776be03408bc0f0c14482acfa6194a8eb8b4b3b9378ddc71cc6caa,,758189603fa8abd5
+c1e4de03c410,285,2026-12-01,2026-12-01,botsfolio_ai,Botsfolio AI,close,,,,,47211.76,,,,,,,,,758189603fa8abd5
+2d8076c36a57,285,2026-12-01,2026-12-01,hold,Holding BTC and ETH,close,,,,,37535.02,,,,,,,,,758189603fa8abd5
+f27eb6ae9860,285,2026-12-01,2026-12-02T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+a439336bedd8,285,2026-12-01,2026-12-02T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+642a8be26d9d,285,2026-12-01,2026-12-02T21:08:23Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins remain below declining 20- and 50-day averages. Today's intraday rallies faded by the close, leaving no confirmed upside breakout.",,,,758189603fa8abd5
+07d5860d1400,285,2026-12-01,2026-12-02T21:08:30Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins remain in downtrends, and today's closes did not confirm a reversal.",,6bb8b94718d0ee6582e6cf39904331657ba6a1145c5fb2dd686358a444169350,,758189603fa8abd5
