@@ -1327,3 +1327,5 @@ f2f00bdc0b69,271,2026-12-02T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f4
 7566db77c4d2,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-be88110daa,827.05,0.062,0.06,0.01,,758189603fa8abd5
 df68e05f408f,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-cbc27d1f20,827.05,0.621,0.06,0.01,,758189603fa8abd5
 978113a3d408,271,2026-12-02T00:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-e0c95dc846,827.05,0.621,0.06,0.01,,758189603fa8abd5
+1a55c32a28aa,272,2026-12-02T01:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-77b6b15ede,67.39,14.83,0.06,0.01,,758189603fa8abd5
+f5618f79cce8,272,2026-12-02T01:05:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-9e999cf99e,814.88,0.773,0.06,0.01,,758189603fa8abd5

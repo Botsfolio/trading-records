@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/02/000272.csv",
+      "published": true,
+      "sha256": "ff509267c7c8ddcdd430d5113d0ef6dafd122cd48e7cb5764beca563f2ad9cec"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "2e0d033c3c2642fc74af6c804fcaaef889c4bd222b724e2f3b9dd4accf890a8b",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-02T01:20:00Z",
+  "seq": 272,
+  "signer": "758189603fa8abd5"
+}
