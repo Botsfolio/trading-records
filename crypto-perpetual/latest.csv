@@ -1357,3 +1357,7 @@ bc6678f6eba8,294,2026-12-03T08:00:00Z,Order Block (long),s-428f95d5fb,Botsfolio,
 cc7f4ef49bfc,294,2026-12-03T08:00:00Z,Momentum Divergence,s-3ba95e6929,Botsfolio,user,a-a9700e5d93,ZEC,4h,long,close,t-9d7a931801,805.6492793048,0.187,0.06,0.01,,758189603fa8abd5
 8c5650bf87b6,294,2026-12-03T08:00:00Z,Wave Momentum,s-8102c18743,Botsfolio,user,a-2f42606650,ZEC,8h,long,close,t-fcf8906a0f,744.6423549537,0.281,0.06,0.01,,758189603fa8abd5
 82685c17971c,296,2026-12-03T09:35:00Z,User strategy,s-febec98c38,user,user,a-2f42606650,BTC,8h,short,open,t-d1624a1c50,56057.38,0.00216704,0.06,0.01,,758189603fa8abd5
+d579d68fb184,298,2026-12-03T12:00:00Z,Wave Momentum,s-187e4f0863,Botsfolio,user,a-b1b6482c3e,ETH,6h,long,close,t-01e3b82462,1511.2707910976,0.594,0.06,0.01,,758189603fa8abd5
+03752e1c45a4,298,2026-12-03T12:00:00Z,Break And Retest,s-a69d877353,Botsfolio,user,a-9c7ec1637e,HYPE,12h,long,close,t-74a59c1d3f,64.7869915952,3.31,0.06,0.01,,758189603fa8abd5
+50f01d625b08,298,2026-12-03T12:00:00Z,Momentum Divergence,s-644a2aeb2a,Botsfolio,user,a-83d9d5c677,ZEC,6h,long,close,t-965da0c7fb,767.3084299259,0.27,0.06,0.01,,758189603fa8abd5
+268df38198e8,298,2026-12-03T12:05:00Z,Order Block,s-0f9eaf4172,Botsfolio,user,a-a9700e5d93,ZEC,12h,long,open,t-3d4e8e228d,699.91,0.564,0.06,0.01,,758189603fa8abd5
