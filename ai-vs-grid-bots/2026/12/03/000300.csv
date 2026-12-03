@@ -1,0 +1,5 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,level,cash_usd,coin_qty,corrects,signer
+b450c262860b,300,2026-12-03,2026-12-03T13:29:00Z,grid_25,"Grid bot: 25% range, 50 grids",fill,BTC,buy,51695.23,0.0201998,1044.23,1.044233,14,14996.1,0.61156924,,758189603fa8abd5
+8c81a49414ff,300,2026-12-03,2026-12-03T13:45:00Z,grid_25,"Grid bot: 25% range, 50 grids",fill,BTC,sell,52226.08,0.0201998,1054.96,1.054956,14,16050,0.59136944,,758189603fa8abd5
+5b80890b5884,300,2026-12-03,2026-12-03T14:02:00Z,grid_25,"Grid bot: 25% range, 50 grids",fill,BTC,sell,52762.38,0.01999448,1054.96,1.054956,15,17103.9,0.57137496,,758189603fa8abd5
+0266e8281dd2,300,2026-12-03,2026-12-03T14:10:00Z,grid_25,"Grid bot: 25% range, 50 grids",fill,BTC,sell,53304.19,0.01979124,1054.96,1.054956,16,18157.81,0.55158372,,758189603fa8abd5
