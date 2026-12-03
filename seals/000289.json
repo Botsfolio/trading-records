@@ -1,0 +1,29 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "battle",
+      "path": "battle/2026/12/03/000289.csv",
+      "published": true,
+      "sha256": "b205fea82598c6d5f912abf7979e748280a598109b6c416cc4e3ea61f4e9a7df"
+    },
+    {
+      "group": "copy-trading-battle",
+      "path": "copy-trading-battle/2026/12/03/000289.csv",
+      "published": true,
+      "sha256": "6ca3d0607880a27731b2b3934fb5819058bec435ecb9a4da3aab884cc5f8f385"
+    },
+    {
+      "group": "gpt-battle",
+      "path": "gpt-battle/2026/12/03/000289.csv",
+      "published": true,
+      "sha256": "612421a12bf513861ab059f65481248ecc78eaca259a125c2a100ef639a78b22"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "93ab95f40518cd8952e09e4e6d827550bc7223812a31875f87f89dc29f722582",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-03T01:20:00Z",
+  "seq": 289,
+  "signer": "758189603fa8abd5"
+}

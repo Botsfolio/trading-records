@@ -2498,3 +2498,5 @@ f7a261cb6d13,284,2026-12-01,2026-12-02T00:00:00Z,binance,Copying Binance's top 1
 9a6a81172b67,284,2026-12-01,2026-12-02T00:00:00Z,hold,Holding,close,,,,,,,,,,38426.42,,,,,,758189603fa8abd5
 b2acc1246c28,284,2026-12-01,2026-12-02T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,39044.56,,,,,,758189603fa8abd5
 6680cc2d8092,284,2026-12-01,2026-12-02T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,31226.9,,,,,,758189603fa8abd5
+b82c2a9b1f8f,289,2026-11-30,,okx,Copying OKX's top 10,pick_day,1,3,https://www.okx.com/copy-trading/account/802192502018438605?tab=swap,,,,,,,,,0,704498,0,,758189603fa8abd5
+23340fca2f69,289,2026-12-01,,okx,Copying OKX's top 10,pick_day,1,3,https://www.okx.com/copy-trading/account/802192502018438605?tab=swap,,,,,,,,,0,704498,0,,758189603fa8abd5

@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+7ffdc2268c78,289,2026-12-02,2026-12-02,botsfolio_ai,Botsfolio AI,close,,,,,47108.54,,,,,,,,,758189603fa8abd5
+a394e95c32bf,289,2026-12-02,2026-12-02,hold,Holding BTC and ETH,close,,,,,37102.42,,,,,,,,,758189603fa8abd5
+ed49ed712d14,289,2026-12-02,2026-12-03T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+bebc0e48e2eb,289,2026-12-02,2026-12-03T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+ed0dc73da478,289,2026-12-02,2026-12-03T00:38:09Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins are below declining 20- and 50-day averages. Today's lower closes weaken the consolidation, with no confirmed upside breakout to justify re-entry.",,,,758189603fa8abd5
+a15ab243fa82,289,2026-12-02,2026-12-03T00:38:11Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins closed lower and remain in downtrends, with no confirmed reversal.",,8cc45b46bed4b3660174799b25a82501f6096c0f6f6ac77721eba955e6903cc7,,758189603fa8abd5
