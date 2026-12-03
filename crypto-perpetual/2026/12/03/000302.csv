@@ -1,0 +1,7 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+549993a779e1,302,2026-12-03T16:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,close,t-1ccbf61bd1,784.726221,0.128,0.06,0.01,,758189603fa8abd5
+c40b9714e6a1,302,2026-12-03T16:00:00Z,User strategy,s-febec98c38,user,user,a-2f42606650,BTC,8h,long,close,t-4f3b90be72,55105.7047900692,0.00175644,0.06,0.01,,758189603fa8abd5
+b0d226a7e395,302,2026-12-03T16:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,close,t-6a00c3903d,784.721853764,1.288,0.06,0.01,,758189603fa8abd5
+5e681cdbc293,302,2026-12-03T16:00:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,close,t-73ca349384,60.7567579669,9.68,0.06,0.01,,758189603fa8abd5
+a398904e5462,302,2026-12-03T16:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,close,t-ae2a27f108,784.721853764,1.288,0.06,0.01,,758189603fa8abd5
+29691edd2ef0,302,2026-12-03T16:05:00Z,Breaker Block,s-b258392aaf,Botsfolio,user,a-9c7ec1637e,HYPE,4h,short,open,t-3f70a4d544,65.94,15.16,0.06,0.01,,758189603fa8abd5
