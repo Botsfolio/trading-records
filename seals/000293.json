@@ -1,0 +1,35 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/03/000293.csv",
+      "published": true,
+      "sha256": "69455658919fef87850f1d80ec64a2157f885d23911836ba2784e7eb7e060cf2"
+    },
+    {
+      "group": "copy-trading-battle",
+      "path": "copy-trading-battle/2026/12/03/000293.csv",
+      "published": true,
+      "sha256": "fa3a8f18def23d0fecb1c3b37b78a0e85d9c2fc17dedee8211b697a536466445"
+    },
+    {
+      "group": "korea-stocks",
+      "path": "korea-stocks/2026/12/03/000293.csv",
+      "published": true,
+      "sha256": "12bf504bb53cf30758938e00c12659aec97edb6cc017b2e8e6fa7bdf17f53b86"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/03/000293.csv",
+      "published": true,
+      "sha256": "35c528e6bbc3c40542daae597b1224c9bfd9976acc9e774f63b18f6da9c549cc"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "675631df6d3ecb7a6cc57d4101280b4428460e391a463d2f8e63eedf06a2b17c",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-03T07:20:00Z",
+  "seq": 293,
+  "signer": "758189603fa8abd5"
+}
