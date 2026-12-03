@@ -1,0 +1,5 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+9c50fa37357f,308,2026-12-03,2026-12-03T21:00:00Z,us-500-2x,US 500 2x,close,etf,NYSEARCA:SPY,USD,,,,100000.48,,99967.58,99967.58,,,758189603fa8abd5
+fa1ff8a42047,308,2026-12-03,2026-12-03T21:00:00Z,us-duo-25x,US Duo 2.5x,close,etf,NYSEARCA:SPY,USD,,,,100012.14,,99967.58,100119.16,,,758189603fa8abd5
+df3b23e0d6fb,308,2026-12-03,2026-12-03T21:00:00Z,us-duo-2x,US Duo 2x,close,etf,NYSEARCA:SPY,USD,,,,100011.23,,99967.58,100119.16,,,758189603fa8abd5
+578fffb896c5,308,2026-12-03,2026-12-03T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,101919.81,,102786.72,100643.88,,,758189603fa8abd5
