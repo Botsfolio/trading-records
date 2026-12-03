@@ -1,5 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-f5867012ae01,42,2026-11-08T21:29:00Z,user_paper,u-1544ccaf91,,,crypto,ZEC,USD,sell,1223.49,0.01562444,0.06,0.01,,758189603fa8abd5
 f8d186132b6e,42,2026-11-08T21:29:00Z,user_paper,u-b2ec110472,,,crypto,ZEC,USD,sell,1223.49,0.05999877,0.06,0.01,,758189603fa8abd5
 fc438e429e52,42,2026-11-08T21:29:00Z,user_paper,u-468eb73e38,,,crypto,ZEC,USD,sell,1223.49,0.04162693,0.06,0.01,,758189603fa8abd5
 fe814d2abae2,42,2026-11-08T21:29:00Z,botsfolio_ai,Altcoin Trend Rider,https://botsfolio.com/crypto/watch/botsfolio-ai/portfolio/altcoin-trend-rider,,crypto,ZEC,USD,sell,1223.49,0.38249409,0.1,0,,758189603fa8abd5
@@ -499,3 +498,4 @@ bbf8f434ff29,285,2026-12-02,user_paper,u-91bad5b1e2,,Cycle Trader,crypto,RARE,US
 b78b934d8fef,287,2026-12-02T23:13:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.728,11.79398935,0.06,0.01,,758189603fa8abd5
 1439838c883b,290,2026-12-03T03:35:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.638,11.79398935,0.06,0.01,,758189603fa8abd5
 535ee0454ef3,290,2026-12-03T03:35:00Z,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,sell,2.638,12.92265072,0.06,0.01,,758189603fa8abd5
+5a27fc6b6b41,291,2026-12-03T05:17:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,VVV,USD,sell,22.36,1.03697754,0.06,0.01,,758189603fa8abd5
