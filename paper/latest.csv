@@ -1,6 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-d1eeec604828,42,2026-11-08T21:29:00Z,user_paper,u-6f48022fcc,,,crypto,ZEC,USD,sell,1223.49,0.00845247,0.02,0.01,,758189603fa8abd5
-e1bc0474b573,42,2026-11-08T21:29:00Z,user_paper,u-f57659daab,,,crypto,ZEC,USD,sell,1223.49,0.08815878,0.06,0.01,,758189603fa8abd5
 f5867012ae01,42,2026-11-08T21:29:00Z,user_paper,u-1544ccaf91,,,crypto,ZEC,USD,sell,1223.49,0.01562444,0.06,0.01,,758189603fa8abd5
 f8d186132b6e,42,2026-11-08T21:29:00Z,user_paper,u-b2ec110472,,,crypto,ZEC,USD,sell,1223.49,0.05999877,0.06,0.01,,758189603fa8abd5
 fc438e429e52,42,2026-11-08T21:29:00Z,user_paper,u-468eb73e38,,,crypto,ZEC,USD,sell,1223.49,0.04162693,0.06,0.01,,758189603fa8abd5
@@ -499,3 +497,5 @@ cc5857fc212b,284,2026-12-01,user_paper,u-9dd420ccf2,,Cycle Trader,crypto,ETH,USD
 bbf8f434ff29,285,2026-12-02,user_paper,u-91bad5b1e2,,Cycle Trader,crypto,RARE,USD,buy,0.01122,23223.11548789,0.06,0.01,,758189603fa8abd5
 5ad88a547157,287,2026-12-02T23:13:00Z,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,sell,2.728,12.92265072,0.06,0.01,,758189603fa8abd5
 b78b934d8fef,287,2026-12-02T23:13:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.728,11.79398935,0.06,0.01,,758189603fa8abd5
+1439838c883b,290,2026-12-03T03:35:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.638,11.79398935,0.06,0.01,,758189603fa8abd5
+535ee0454ef3,290,2026-12-03T03:35:00Z,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,sell,2.638,12.92265072,0.06,0.01,,758189603fa8abd5

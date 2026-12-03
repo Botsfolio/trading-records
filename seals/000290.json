@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/03/000290.csv",
+      "published": true,
+      "sha256": "3761ce43b8656be24561538579a9221b270fadb0b2b5e4dd36244da49e8b1a92"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "673f3d8237e0be627c51246f34ac62b20d8507d1a1440a4e372c45265aed7728",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-03T04:20:07Z",
+  "seq": 290,
+  "signer": "758189603fa8abd5"
+}
