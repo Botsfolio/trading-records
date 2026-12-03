@@ -1364,3 +1364,7 @@ d579d68fb184,298,2026-12-03T12:00:00Z,Wave Momentum,s-187e4f0863,Botsfolio,user,
 a00ddc917063,300,2026-12-03T14:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-1ccbf61bd1,776.36,0.128,0.06,0.01,,758189603fa8abd5
 e5c9bbad9018,300,2026-12-03T14:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-6a00c3903d,776.36,1.288,0.06,0.01,,758189603fa8abd5
 789b59fd0950,300,2026-12-03T14:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-ae2a27f108,776.36,1.288,0.06,0.01,,758189603fa8abd5
+a5b56e3a1285,301,2026-12-03T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-0c9e3c0527,841.38,0.863,0.06,0.01,,758189603fa8abd5
+7b0f9b12178f,301,2026-12-03T15:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-4cf2ed2616,63.15,15.83,0.06,0.01,,758189603fa8abd5
+e2e59a28de4b,301,2026-12-03T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-9e55edfe4a,841.38,0.863,0.06,0.01,,758189603fa8abd5
+98da3c51a451,301,2026-12-03T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-a93a98b681,841.38,0.086,0.06,0.01,,758189603fa8abd5
