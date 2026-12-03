@@ -1,0 +1,3 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+9715c7e6c4e4,292,2026-12-03T05:27:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DRV,USD,sell,0.37731,33.79666435,0.06,0.01,,758189603fa8abd5
+ebd9190b8f05,292,2026-12-03T06:02:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DRV,USD,sell,0.36373,35.88666236,0.06,0.01,,758189603fa8abd5

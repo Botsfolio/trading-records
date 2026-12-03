@@ -1,0 +1,8 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+c461b9d89d0b,292,2026-12-03T05:21:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,open,t-5d0c5a5d75,58856.59,0.00387819,0.06,0.01,,758189603fa8abd5
+64e721afd5f2,292,2026-12-03T06:00:00Z,Wave Momentum,s-43e3d3c8a3,Botsfolio,user,a-9c7ec1637e,ZEC,6h,long,close,t-0249c8756e,809.6948388889,0.18,0.06,0.01,,758189603fa8abd5
+89bcf206d721,292,2026-12-03T06:00:00Z,Mitigation Block (long),s-c7e20ba1cd,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,6h,long,close,t-119332d6b6,70.1854990002,8.97245168,0.06,0.01,,758189603fa8abd5
+0d91ea23a8ba,292,2026-12-03T06:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,close,t-be88110daa,740.89213,0.062,0.06,0.01,,758189603fa8abd5
+16bf8eed74e0,292,2026-12-03T06:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,close,t-cbc27d1f20,741.0612121256,0.621,0.06,0.01,,758189603fa8abd5
+8d66b93e5342,292,2026-12-03T06:00:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,close,t-e0c95dc846,741.0612121256,0.621,0.06,0.01,,758189603fa8abd5
+34f5e37c638d,292,2026-12-03T06:00:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,close,t-ee5bb02e9e,57251.4983733333,0.006,0.06,0.01,,758189603fa8abd5
