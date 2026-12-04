@@ -1,0 +1,6 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,level,cash_usd,coin_qty,corrects,signer
+e5b9709c9e68,310,2026-12-03,2026-12-03,botsfolio,Botsfolio AI,close,,,,,50000,,,,,,758189603fa8abd5
+b6ad9922b46b,310,2026-12-03,2026-12-03T23:27:00Z,grid_25,"Grid bot: 25% range, 50 grids",fill,BTC,buy,52762.38,0.01979124,1044.23,1.044233,16,17285.01,0.57137496,,758189603fa8abd5
+223533442e7d,310,2026-12-03,2026-12-04T00:00:00Z,grid_25,"Grid bot: 25% range, 50 grids",close,,,,,47426.6,,,,,,758189603fa8abd5
+88fc637e5176,310,2026-12-03,2026-12-04T00:00:00Z,grid_50,"Grid bot: 50% range, 20 grids",close,,,,,48182.45,,,,,,758189603fa8abd5
+59b3be7ec276,310,2026-12-03,2026-12-04T00:00:00Z,hold,Holding bitcoin,close,,,,,44107.14,,,,,,758189603fa8abd5
