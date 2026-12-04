@@ -1,0 +1,5 @@
+row_id,seal,time_utc,portfolio,strategy,asset_type,instrument,currency,side,price,quantity,exchange,fee_pct,corrects,signer
+489085f1b038,329,2026-12-04T21:27:00Z,r-8159ace0a4,Cycle Trader,crypto,BTC,USD,buy,48013.38,0.00038778,coinbase,0.5,,758189603fa8abd5
+59594a77f332,329,2026-12-04T21:27:00Z,r-fe99da5890,Cycle Trader,crypto,BTC,USD,buy,48013.38,0.00019024,coinbase,0.5,,758189603fa8abd5
+ea70c741f6e3,329,2026-12-04T21:27:00Z,r-d18a47987e,Cycle Trader,crypto,BTC,USDC,buy,48013.38,0.0022398,kraken,0.4,,758189603fa8abd5
+f99daf5517b5,329,2026-12-04T21:27:00Z,r-b5fa514791,Cycle Trader,crypto,BTC,USDC,buy,48013.37,0.0011199,kraken,0.4,,758189603fa8abd5

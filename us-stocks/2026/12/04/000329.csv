@@ -1,0 +1,9 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+41519743a89b,329,2026-12-04,2026-12-04T21:00:00Z,us-500-2x,US 500 2x,close,etf,NYSEARCA:SPY,USD,,,,99602.7,,98466.4,98466.4,,,758189603fa8abd5
+9b7a77cca99f,329,2026-12-04,2026-12-04T21:00:00Z,us-duo-25x,US Duo 2.5x,close,etf,NYSEARCA:SPY,USD,,,,99775.77,,98466.4,98044.62,,,758189603fa8abd5
+7901e1f2c3a2,329,2026-12-04,2026-12-04T21:00:00Z,us-duo-2x,US Duo 2x,close,etf,NYSEARCA:SPY,USD,,,,99829.72,,98466.4,98044.62,,,758189603fa8abd5
+2e3d53bc26b7,329,2026-12-04,2026-12-04T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,100383.95,,101243.21,98321.7,,,758189603fa8abd5
+80df66bddda6,329,2026-12-04,2026-12-04T21:00:00Z,us-nexus,US Nexus,trade,etf,NASDAQ:IBIT,USD,buy,27.55,272,7493.6,3.7468,,,,,758189603fa8abd5
+c770f14a387e,329,2026-12-04,2026-12-04T21:00:00Z,us-tech-day-trader,US Tech Day Trader,close,etf,NASDAQ:QQQ,USD,,,,100031.83,,99035.69,99035.69,,,758189603fa8abd5
+8a19840f7892,329,2026-12-04,2026-12-04T21:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,99965.96,,99035.69,99035.69,,,758189603fa8abd5
+0dfd39926411,329,2026-12-04,2026-12-04T21:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,100029.18,,99035.69,99035.69,,,758189603fa8abd5
