@@ -1394,3 +1394,5 @@ d5d209465b50,319,2026-12-04T12:00:00Z,Order Block,s-0f9eaf4172,Botsfolio,user,a-
 6ebf31c87596,326,2026-12-04T19:00:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,close,t-e3e88db443,49543.3001649114,0.0089932,0.06,0.01,,758189603fa8abd5
 4567bc3fbeba,327,2026-12-04T20:05:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-a9be30930b,BTC,4h,long,open,t-69bf5f459c,48616.6,0.02,0.06,0.01,,758189603fa8abd5
 aef56502d062,327,2026-12-04T20:05:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,open,t-70c531af3a,48616.6,0.02,0.06,0.01,,758189603fa8abd5
+172670db90ac,330,2026-12-04T23:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-20e1f3f378,915.69,0.468,0.06,0.01,,758189603fa8abd5
+4325d0eb222c,330,2026-12-04T23:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,open,t-4db9a86dc7,915.69,0.046,0.06,0.01,,758189603fa8abd5
