@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+d5d209465b50,319,2026-12-04T12:00:00Z,Order Block,s-0f9eaf4172,Botsfolio,user,a-a9700e5d93,ZEC,12h,long,close,t-3d4e8e228d,877.1310087518,0.564,0.06,0.01,,758189603fa8abd5
+29b95802c173,319,2026-12-04T12:05:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,open,t-a45a213c00,62.74,5.2,0.06,0.01,,758189603fa8abd5
