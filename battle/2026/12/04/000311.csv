@@ -1,0 +1,11 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+b17291d16d5f,311,2026-12-03,2026-12-03T05:45:00Z,claude_fable,claude-fable-5-1,trade,BTC,sell,57094.29,0.11260418,6429.06,,,,,,,,,758189603fa8abd5
+51044ff0ee4c,311,2026-12-03,2026-12-03T05:45:00Z,claude_fable,claude-fable-5-1,trade,ETH,sell,1599.84,1.34081003,2145.08,,,,,,,,,758189603fa8abd5
+cab660341e1f,311,2026-12-03,2026-12-03T05:45:00Z,claude_opus,claude-opus-5-5,trade,BTC,sell,56894.31,0.14776251,8406.85,,,,,,,,,758189603fa8abd5
+e9862d1d0299,311,2026-12-03,2026-12-03T05:45:00Z,claude_opus,claude-opus-5-5,trade,ETH,sell,1594.84,2.63917553,4209.06,,,,,,,,,758189603fa8abd5
+6ef30e6f00ce,311,2026-12-03,2026-12-04T00:00:00Z,claude_fable,claude-fable-5-1,close,,,,,44824.56,,,,,,,,,758189603fa8abd5
+bba7eb0ba98f,311,2026-12-03,2026-12-04T00:00:00Z,claude_fable,claude-fable-5-1,trade,ETH,buy,1611.76,1.39074056,2241.54,,,,,,,,,758189603fa8abd5
+8e8ef7cf880f,311,2026-12-03,2026-12-04T00:00:00Z,claude_fable,claude-fable-5-1,trade,BTC,buy,52758.01,0.12746178,6724.63,,,,,,,,,758189603fa8abd5
+b485c52bd9a1,311,2026-12-03,2026-12-04T00:00:00Z,claude_opus,claude-opus-5-5,close,,,,,43831.9,,,,,,,,,758189603fa8abd5
+3b8eda5a2252,311,2026-12-03,2026-12-04T00:38:02Z,claude_fable,claude-fable-5-1,decision,,,,,,0.15,0.05,50500,1465,"Stops took me to cash before today's crash; BTC and ETH then printed record-volume capitulation candles closing well off their lows (50.7k / 1,477), so I re-enter a small 15% BTC / 5% ETH probe with stops just under those lows, risking about 1% of the portfolio. A stop hit sends me back to cash; I add only on a daily close above today's highs (~59.5k / 1,670).",,4f5f31938ec0f956165879518b013f01995f6fa0fda6664a393ecd0906adde00,,758189603fa8abd5
+5813ddd8628b,311,2026-12-03,2026-12-04T00:38:03Z,claude_opus,claude-opus-5-5,decision,,,,,,0,0,,,"Both stops were hit today on a huge-volume breakdown, and BTC closed near its lows well below the Nov 25 base, so I'm staying fully in cash. ETH's long lower wick is interesting, but I'll wait for a new base before re-entering.",,dba19697db37c9b1d63fcf738652563f8c79cd036cb7bc83c9533cd94f048114,,758189603fa8abd5

@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+1eb91fde10de,311,2026-12-03,2026-12-03,botsfolio_ai,Botsfolio AI,close,,,,,46396.8,,,,,,,,,758189603fa8abd5
+01ab51f122c0,311,2026-12-03,2026-12-03,hold,Holding BTC and ETH,close,,,,,34764.66,,,,,,,,,758189603fa8abd5
+1d8aeafde4d5,311,2026-12-03,2026-12-04T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+b392d6bf2e45,311,2026-12-03,2026-12-04T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+b859d9cbd507,311,2026-12-03,2026-12-04T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. BTC broke below its prior lows on exceptionally heavy volume, and ETH's intraday recovery has not confirmed a reversal.",,7f856dabf7b0749512ffb6ae28c5c791fd7e726f9cb4e188a1e25354ae50977f,,758189603fa8abd5
+b8d5eb873e90,311,2026-12-03,2026-12-04T01:08:02Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: BTC broke below recent lows on surging volume, while ETH remains in a downtrend despite its intraday recovery. Wait for stabilization and stronger reversal evidence before re-entering.",,,,758189603fa8abd5
