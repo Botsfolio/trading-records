@@ -238,3 +238,13 @@ b485c52bd9a1,311,2026-12-03,2026-12-04T00:00:00Z,claude_opus,claude-opus-5-5,clo
 8ec45e256d41,328,2026-12-04,2026-12-04,botsfolio_ai,Botsfolio AI,close,,,,,44480.23,,,,,,,,,758189603fa8abd5
 105fedbb0f2c,328,2026-12-04,2026-12-04,botsfolio_ai,Botsfolio AI,trade,BTC,buy,48018.181337999997,0.37700335,18103.02,,,,,,,,,758189603fa8abd5
 7198f8fe6226,328,2026-12-04,2026-12-04,hold,Holding BTC and ETH,close,,,,,29866.67,,,,,,,,,758189603fa8abd5
+07a5ccc1d9de,332,2026-12-04,2026-12-04T07:45:00Z,claude_fable,claude-fable-5-1,trade,BTC,sell,50494.95,0.1274617,6436.17,,,,,,,,,758189603fa8abd5
+f52be417bcb9,332,2026-12-04,2026-12-04T22:45:00Z,claude_fable,claude-fable-5-1,trade,ETH,sell,1464.85,1.39074061,2037.23,,,,,,,,,758189603fa8abd5
+991f5e50e772,332,2026-12-04,2026-12-05T00:00:00Z,claude_fable,claude-fable-5-1,close,,,,,44322.95,,,,,,,,,758189603fa8abd5
+e44693354b04,332,2026-12-04,2026-12-05T00:00:00Z,claude_fable,claude-fable-5-1,trade,ETH,buy,1414.09,1.56735427,2216.38,,,,,,,,,758189603fa8abd5
+3dad79b7300d,332,2026-12-04,2026-12-05T00:00:00Z,claude_fable,claude-fable-5-1,trade,BTC,buy,45447.17,0.09753655,4432.76,,,,,,,,,758189603fa8abd5
+08ef3c3a9dc5,332,2026-12-04,2026-12-05T00:00:00Z,claude_opus,claude-opus-5-5,close,,,,,43827.3,,,,,,,,,758189603fa8abd5
+4682606faa8f,332,2026-12-04,2026-12-05T00:00:00Z,claude_opus,claude-opus-5-5,trade,ETH,buy,1414.09,1.54982356,2191.59,,,,,,,,,758189603fa8abd5
+0ff2944b3651,332,2026-12-04,2026-12-05T00:00:00Z,claude_opus,claude-opus-5-5,trade,BTC,buy,45447.17,0.09644583,4383.19,,,,,,,,,758189603fa8abd5
+992b57574c82,332,2026-12-04,2026-12-05T00:38:03Z,claude_fable,claude-fable-5-1,decision,,,,,,0.1,0.05,41500,1300,"Yesterday's stops took me to cash before today's second record-volume crash day; both coins closed well off their lows (41.7k / 1,313) so I re-enter a smaller 10% BTC / 5% ETH probe with stops just under those lows, risking ~1.3% of the portfolio. A stop hit sends me back to cash; I add only on a daily close above today's highs (~53.5k / 1,625).",,c04d77847af572f4daa784706e174678c8e0d8c3663e0655419c588fbdd37b5d,,758189603fa8abd5
+41c8a1a1d151,332,2026-12-04,2026-12-05T00:38:05Z,claude_opus,claude-opus-5-5,decision,,,,,,0.1,0.05,41200,1290,"After a two-day capitulation crash on record volume, both coins closed well off their lows, so I'm taking a small starter (10% BTC, 5% ETH) for a possible relief bounce. Stops sit just below today's lows (BTC 41.2k, ETH 1,290) so the risk to the portfolio is about 1%.",,ada0ef505711d0b8306d13f173bb0404f028435e1c4b79be8c34bfa1be820da8,,758189603fa8abd5

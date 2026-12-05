@@ -212,3 +212,9 @@ b392d6bf2e45,311,2026-12-03,2026-12-04T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,480
 b859d9cbd507,311,2026-12-03,2026-12-04T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. BTC broke below its prior lows on exceptionally heavy volume, and ETH's intraday recovery has not confirmed a reversal.",,7f856dabf7b0749512ffb6ae28c5c791fd7e726f9cb4e188a1e25354ae50977f,,758189603fa8abd5
 b8d5eb873e90,311,2026-12-03,2026-12-04T01:08:02Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: BTC broke below recent lows on surging volume, while ETH remains in a downtrend despite its intraday recovery. Wait for stabilization and stronger reversal evidence before re-entering.",,,,758189603fa8abd5
 0780635b7a29,328,2026-12-04,2026-12-04,botsfolio_ai,Botsfolio AI,trade,BTC,buy,48018.181337999997,0.38702721,18584.34,,,,,,,,,758189603fa8abd5
+8b2abcab41bc,332,2026-12-04,2026-12-04,botsfolio_ai,Botsfolio AI,close,,,,,45662.89,,,,,,,,,758189603fa8abd5
+1c96065e59b4,332,2026-12-04,2026-12-04,hold,Holding BTC and ETH,close,,,,,30229.58,,,,,,,,,758189603fa8abd5
+bc850f8b88a0,332,2026-12-04,2026-12-05T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+168aafa1317f,332,2026-12-04,2026-12-05T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+183b1e617ff6,332,2026-12-04,2026-12-05T00:38:07Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins plunged to new lows on heavy volume, with no confirmed reversal. Wait for stabilization rather than buy into an accelerating selloff.",,99a41ea74e719878ee7e824d8914de15906a890e12038096d26ee102eae8fcba,,758189603fa8abd5
+a1b1d70a826f,332,2026-12-04,2026-12-05T00:38:10Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins fell sharply on heavy volume, and neither has confirmed a reversal.",,accce2fd196a9b6c8d72d2f69f59e94daf872c2a995b87c6c2b42129230ac80d,,758189603fa8abd5

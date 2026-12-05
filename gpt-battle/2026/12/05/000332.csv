@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+8b2abcab41bc,332,2026-12-04,2026-12-04,botsfolio_ai,Botsfolio AI,close,,,,,45662.89,,,,,,,,,758189603fa8abd5
+1c96065e59b4,332,2026-12-04,2026-12-04,hold,Holding BTC and ETH,close,,,,,30229.58,,,,,,,,,758189603fa8abd5
+bc850f8b88a0,332,2026-12-04,2026-12-05T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+168aafa1317f,332,2026-12-04,2026-12-05T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+183b1e617ff6,332,2026-12-04,2026-12-05T00:38:07Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins plunged to new lows on heavy volume, with no confirmed reversal. Wait for stabilization rather than buy into an accelerating selloff.",,99a41ea74e719878ee7e824d8914de15906a890e12038096d26ee102eae8fcba,,758189603fa8abd5
+a1b1d70a826f,332,2026-12-04,2026-12-05T00:38:10Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins fell sharply on heavy volume, and neither has confirmed a reversal.",,accce2fd196a9b6c8d72d2f69f59e94daf872c2a995b87c6c2b42129230ac80d,,758189603fa8abd5
