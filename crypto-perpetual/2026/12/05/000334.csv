@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+afdbd59bd1e9,334,2026-12-05T04:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-a9be30930b,BTC,4h,long,close,t-69bf5f459c,47736.16324,0.02,0.06,0.01,,758189603fa8abd5
+6f3c7dbc98af,334,2026-12-05T04:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,close,t-70c531af3a,47736.16324,0.02,0.06,0.01,,758189603fa8abd5
