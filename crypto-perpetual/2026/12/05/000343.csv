@@ -1,0 +1,4 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+2639ac6e103d,343,2026-12-05T20:05:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,open,t-159352b34b,43194.7,0.005,0.06,0.01,,758189603fa8abd5
+cb8a46d09633,343,2026-12-05T20:05:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-56051d3501,826.8,0.518,0.06,0.01,,758189603fa8abd5
+668a82874dc5,343,2026-12-05T20:05:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-a9be30930b,BTC,4h,long,open,t-eef50a8e82,43194.7,0.005,0.06,0.01,,758189603fa8abd5
