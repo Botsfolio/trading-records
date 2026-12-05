@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+528918a4ff25,337,2026-12-05T08:00:00Z,User strategy,s-febec98c38,user,user,a-2f42606650,BTC,8h,long,close,t-4f677179cc,50730.1290150126,0.03053155,0.06,0.01,,758189603fa8abd5
+155816add48e,337,2026-12-05T08:00:00Z,Momentum Divergence,s-3ba95e6929,Botsfolio,user,a-a9700e5d93,ZEC,4h,long,close,t-75a95de96a,833.2529002249,0.249,0.06,0.01,,758189603fa8abd5
