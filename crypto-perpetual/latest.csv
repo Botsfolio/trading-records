@@ -1409,3 +1409,5 @@ afdbd59bd1e9,334,2026-12-05T04:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,
 6f3c7dbc98af,334,2026-12-05T04:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,close,t-70c531af3a,47736.16324,0.02,0.06,0.01,,758189603fa8abd5
 528918a4ff25,337,2026-12-05T08:00:00Z,User strategy,s-febec98c38,user,user,a-2f42606650,BTC,8h,long,close,t-4f677179cc,50730.1290150126,0.03053155,0.06,0.01,,758189603fa8abd5
 155816add48e,337,2026-12-05T08:00:00Z,Momentum Divergence,s-3ba95e6929,Botsfolio,user,a-a9700e5d93,ZEC,4h,long,close,t-75a95de96a,833.2529002249,0.249,0.06,0.01,,758189603fa8abd5
+14bd474e4653,339,2026-12-05T11:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-fe4d320bc6,58.9432480805,8.94,0.06,0.01,,758189603fa8abd5
+2337bef62263,339,2026-12-05T11:07:00Z,Mitigation Block (long),s-cecb6e06af,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,8h,long,open,t-339cefd712,819.85,0.14394482,0.06,0.01,,758189603fa8abd5
