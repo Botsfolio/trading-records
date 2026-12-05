@@ -1,8 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-259935a97229,66,2026-11-11T22:43:00Z,user_paper,u-b2ec110472,,,crypto,QNT,USD,sell,171.345,1.556004,0.06,0.01,,758189603fa8abd5
-2c4c0dee3874,66,2026-11-11T22:48:00Z,user_paper,u-27f9ba4ae5,,,crypto,RENDER,USD,sell,1.55065,112.98137711,0.06,0.01,,758189603fa8abd5
-e7d81f06277e,66,2026-11-11T23:18:00Z,user_paper,u-9f28a4cfa8,,,crypto,INJ,USD,sell,7.6355,3.35721738,0.06,0.01,,758189603fa8abd5
-0e508adcb9f2,67,2026-11-12T00:00:00Z,user_paper,u-747753b998,,,crypto,BTC,USD,buy,73927.630000000005,0.00150192,0.06,0.01,,758189603fa8abd5
 13217e24f275,67,2026-11-12T00:00:00Z,user_paper,u-64f48b268a,,,crypto,BTC,USD,buy,73927.630000000005,0.0037548,0.06,0.01,,758189603fa8abd5
 421a296ac4b4,67,2026-11-12T00:00:00Z,user_paper,u-9f28a4cfa8,,,crypto,FET,USD,buy,0.14857,90.2011906,0.06,0.01,,758189603fa8abd5
 5c48ddc704f2,67,2026-11-12T00:00:00Z,user_paper,u-7f38754ca3,,,crypto,NEAR,USD,buy,3.5918,6.18260111,0.06,0.01,,758189603fa8abd5
@@ -499,3 +495,7 @@ f686bd1596c5,328,2026-12-04,user_paper,u-bf56a1f7de,,Cycle Trader,crypto,BTC,USD
 fd8bd5566b15,328,2026-12-04,user_paper,u-22c71add65,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.03791021,0.06,0.01,,758189603fa8abd5
 fe78737aeb70,328,2026-12-04,user_paper,u-9d116cda8a,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.03779444,0.07,0.01,,758189603fa8abd5
 ffa3ece815d1,328,2026-12-04,user_paper,u-620f926ab9,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.01560971,0.06,0.01,,758189603fa8abd5
+30eec67e5692,344,2026-12-05,user_paper,u-5e103aa8aa,,Cycle Trader,crypto,ETH,USD,buy,1315.25,0.56983463,0.06,0.01,,758189603fa8abd5
+7485b6776979,344,2026-12-05,user_paper,u-35ab1c05b8,,Cycle Trader,crypto,BTC,USD,buy,43146.830000000002,0.04342584,0.06,0.01,,758189603fa8abd5
+ddfdd109c4c1,344,2026-12-05,user_paper,u-5e103aa8aa,,Cycle Trader,crypto,BTC,USD,buy,43146.830000000002,0.01737034,0.06,0.01,,758189603fa8abd5
+e610391ab5f5,344,2026-12-05,user_paper,u-35ab1c05b8,,Cycle Trader,crypto,ETH,USD,buy,1315.25,1.42458658,0.06,0.01,,758189603fa8abd5
