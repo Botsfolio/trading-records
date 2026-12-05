@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "congress-battle",
+      "path": "congress-battle/2026/12/05/000335.csv",
+      "published": true,
+      "sha256": "d44d7639e4711138e4e7607b9ba920a84e583827aae2ab38e8366aacfbaea410"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "f2ca9d7e98bdcf398c1cb43c47d297ab8e84ae47007ca297e7f24b2960d3dd4d",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-05T06:20:00Z",
+  "seq": 335,
+  "signer": "758189603fa8abd5"
+}

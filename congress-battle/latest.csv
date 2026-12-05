@@ -1,0 +1,183 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+543a6158675d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,TMO,buy,,,,,20035340,William R. Keating,2026-12-01,1001,,758189603fa8abd5
+683c40ab08a6,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MU,buy,,,,,20035484,John J Mr McGuire,2026-11-01,1001,,758189603fa8abd5
+382d4f02c29d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MU,buy,,,,,20035484,John J Mr McGuire,2026-11-01,1001,,758189603fa8abd5
+f58789c84b30,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MU,buy,,,,,20035484,John J Mr McGuire,2026-11-01,1001,,758189603fa8abd5
+5fbcee88b6e4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,TXN,buy,,,,,20035591,Thomas H. Kean,2026-10-30,1001,,758189603fa8abd5
+1fff9f267428,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,T,buy,,,,,20035727,David J. Taylor,2026-10-29,1001,,758189603fa8abd5
+2fff43671fdf,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LRCX,buy,,,,,20035727,David J. Taylor,2026-10-29,1001,,758189603fa8abd5
+b65d2d0aa7dc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035727,David J. Taylor,2026-10-29,1001,,758189603fa8abd5
+43ef5009f715,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035727,David J. Taylor,2026-10-29,1001,,758189603fa8abd5
+d0884cf9a686,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,DDOG,buy,,,,,20035757,Jonathan Jackson,2026-11-13,1001,,758189603fa8abd5
+541e6171c88b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,EL,buy,,,,,20035757,Jonathan Jackson,2026-11-13,1001,,758189603fa8abd5
+360ff5bf0b3a,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,AMAT,buy,,,,,20035770,Josh Gottheimer,2026-11-05,1001,,758189603fa8abd5
+2a72f5fb2fd9,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ABT,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+201d97ad0e44,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ACN,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+d41e5eacb342,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ACN,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+6d487271d519,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ACN,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+0ff32a2df9de,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ACN,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+bb35592bda90,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,APD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+66aae5cabd9c,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ABNB,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+3601a6e65626,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ABNB,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+cef104d40d80,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GOOG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+c8f53faec5ac,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,AME,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+86389f5adc56,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,T,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+e304ca8efbe1,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,AVGO,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+3922f2ffd251,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,SCHW,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+b5c7afb169cd,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CVX,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+e2c0c9372c0d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,C,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+f5041c1c92c3,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,C,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+ac6b341d5b29,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,COST,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+f824d9751bfe,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CCI,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+0d472eedc6c4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,EME,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+d6bf31e2593d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,FLEX,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+493a5369932f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,FLEX,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+93ea88bc8cc2,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GIS,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+4829e0b90daf,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GIS,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+429c8f915f0d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GIS,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+8b90219dac19,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GIS,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+ecafb5da01f6,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,HD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+0adf104673a2,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ISRG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+8f18df07b528,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,KLAC,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+6c38c47ac781,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LOW,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+63d12d16a50b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LYB,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+142bc8ad436b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MRSH,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+dc54e72c4d0c,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MRSH,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+4dc81d5dd7ba,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MRVL,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+cd7d92bbc2cc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MCD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+cc036e52244b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MCD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+e0ce832ebfd8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MCD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+91a19058f022,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MU,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+9987cb5d0241,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MSFT,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+2475fca22d64,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NKE,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+435a352e0d09,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+e0da5e2e15f4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ORCL,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+452239045e15,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLTR,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+0ff975e16ed8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PEP,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+f56cba4c2746,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PFE,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+a6675f465d91,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+7b9ffa0202a0,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+2f29d23cd35d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+e901c7aafc3d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+88cb2059e402,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+389b11556a50,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+1d81796d663d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+3c1d4ae4b822,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+b66889941bf1,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+5915de37f2b4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PLD,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+61fd1eac8d5e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PSA,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+5be198f69a14,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NOW,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+63ff90c2cd45,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,SO,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+c247eafd93e8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,TGT,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+f4b36da38e56,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,TSLA,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+ea2f65fe8f4f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,TXN,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+f5dc7b5382dd,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,UNP,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+47767995e6e4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,UPS,buy,,,,,20035776,Harriet Hageman,2026-11-23,15001,,758189603fa8abd5
+ee8171e37a43,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,UPS,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+51201bfbff55,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,VZ,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+c661e0a1592e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,WM,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+58eb18cfe766,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,WM,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+22818ca08819,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,WM,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+4fc8513142fc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,WM,buy,,,,,20035776,Harriet Hageman,2026-11-23,1001,,758189603fa8abd5
+9b389b076680,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20035778,Maria Elvira Salazar,2026-11-05,1001,,758189603fa8abd5
+b3d599e4ba37,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20035778,Maria Elvira Salazar,2026-11-05,1001,,758189603fa8abd5
+e8bcda1e2931,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035778,Maria Elvira Salazar,2026-11-05,1001,,758189603fa8abd5
+9b580c4d9121,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PG,buy,,,,,20035778,Maria Elvira Salazar,2026-11-05,1001,,758189603fa8abd5
+b4c1ba2bff7a,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ARE,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+dccc9d0db120,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LNT,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+1b4379e38a7e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CF,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+503d3cb6b9d8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CSCO,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+7046c358508a,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CMS,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+d7d3da9c7186,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,CMCSA,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+5128ef38527c,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,EIX,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+7bf946860e82,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LLY,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+4e388cc324d0,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,FIS,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+224ea82dd967,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,FOXA,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+1306d180df5d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PODD,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+5cca1ecea10f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LITE,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+16beda00ff5f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,META,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+025978abff2d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MRNA,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+3468afc03535,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ON,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+edf79663dd2d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,NOW,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+23b4b1952d1b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,COO,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+66fc2e17639e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,WFC,buy,,,,,20035788,Gilbert Cisneros,2026-11-10,1001,,758189603fa8abd5
+c9a7843588d1,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,IBKR,buy,,,,,20035811,Byron Donalds,2026-11-16,1001,,758189603fa8abd5
+4d9cef3097f3,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,IBKR,buy,,,,,20035811,Byron Donalds,2026-11-16,1001,,758189603fa8abd5
+cca6fb97e1f7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,KO,buy,,,,,20035826,Lloyd Doggett,2026-11-11,1001,,758189603fa8abd5
+e3ef5732d8ca,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GOOGL,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+72dcca9f824f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,GOOGL,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+2d08ec5d6446,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,T,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+4aaab8f74375,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,T,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+a45ba00d3179,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,AVGO,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+28539c6163c3,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ETN,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+a6e33d0f2b2d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,ETN,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+73fa1f5082bc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LRCX,buy,,,,,20035831,David J. Taylor,2026-11-12,1001,,758189603fa8abd5
+96d30d1e3ef7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,MSFT,buy,,,,,20036855,Michael Rulli,2026-11-18,1001,,758189603fa8abd5
+7672369ffd50,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,AAPL,buy,,,,,20036891,Ed Case,2026-11-21,1001,,758189603fa8abd5
+b0542c8569ba,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LRCX,buy,,,,,20037919,David J. Taylor,2026-11-29,1001,,758189603fa8abd5
+b70088b34551,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,LLY,buy,,,,,20037952,Harriet Hageman,2026-12-03,1001,,758189603fa8abd5
+8b98bcaededa,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PEP,buy,,,,,20037952,Harriet Hageman,2026-12-03,15001,,758189603fa8abd5
+eee57dbfc434,335,2026-12-04,2026-12-04T19:55:57Z,reader,House member's purchase,purchase,PEP,buy,,,,,20037952,Harriet Hageman,2026-12-03,1001,,758189603fa8abd5
+d56b7e6f6b24,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20024921,David Kustoff,2026-11-09,,,758189603fa8abd5
+116b8b1f9980,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035014,Thomas Suozzi,2026-11-09,,,758189603fa8abd5
+362a5235c812,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035340,William R. Keating,2026-12-01,,,758189603fa8abd5
+1a4478c767f7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035484,John J Mr McGuire,2026-11-01,,,758189603fa8abd5
+3a3e668a308e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035525,Sheri Biggs,2026-10-27,,,758189603fa8abd5
+5dfdb93508f4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035563,Pete Sessions,2026-10-27,,,758189603fa8abd5
+3728ab4d2dea,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035591,Thomas H. Kean,2026-10-30,,,758189603fa8abd5
+cca48983af80,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035601,Debbie Dingell,2026-12-02,,,758189603fa8abd5
+89315da30efc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035662,Daniel Meuser,2026-11-05,,,758189603fa8abd5
+4d47b90c5d4b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035689,Suzan K. DelBene,2026-10-28,,,758189603fa8abd5
+659c2b714e32,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035710,Kevin Hern,2026-10-28,,,758189603fa8abd5
+64b662d385a6,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035714,Jodey Arrington,2026-10-27,,,758189603fa8abd5
+44a72d74a019,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035715,Max Miller,2026-10-27,,,758189603fa8abd5
+71e19569b9fa,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035727,David J. Taylor,2026-10-29,,,758189603fa8abd5
+389c10f15e81,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035734,Carol Devine Miller,2026-10-30,,,758189603fa8abd5
+ff91b1d63a9a,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035743,Donald Sternoff Beyer,2026-11-01,,,758189603fa8abd5
+77c8e598f631,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035751,Ann Wagner,2026-11-02,,,758189603fa8abd5
+48b498eb4ae5,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035757,Jonathan Jackson,2026-11-13,,,758189603fa8abd5
+2ac401c6c0bc,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035763,Robert E. Latta,2026-11-03,,,758189603fa8abd5
+6048ff0c23b7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035765,Mike Kelly,2026-11-04,,,758189603fa8abd5
+14812e27480d,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035770,Josh Gottheimer,2026-11-05,,,758189603fa8abd5
+d3abe27a9883,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035775,John J Mr McGuire,2026-11-06,,,758189603fa8abd5
+b9ed7e1594eb,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035776,Harriet Hageman,2026-11-23,,,758189603fa8abd5
+aa0b75550ae3,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035778,Maria Elvira Salazar,2026-11-05,,,758189603fa8abd5
+b71f1f2fe5d7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035779,Suzan K. DelBene,2026-11-13,,,758189603fa8abd5
+3180103a2f35,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035780,Nancy Pelosi,2026-11-06,,,758189603fa8abd5
+6e2129fc6fc4,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20035786,Scott H. Peters,2026-11-13,,,758189603fa8abd5
+198855b727b7,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035788,Gilbert Cisneros,2026-11-10,,,758189603fa8abd5
+e29c4d33de1f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035806,Julie Johnson,2026-11-10,,,758189603fa8abd5
+e413c3d9cd67,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035807,James French Hill,2026-11-13,,,758189603fa8abd5
+6495625b25b0,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035811,Byron Donalds,2026-11-16,,,758189603fa8abd5
+2f186138b61f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035821,Richard W. Allen,2026-11-11,,,758189603fa8abd5
+231c1ac561db,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035826,Lloyd Doggett,2026-11-11,,,758189603fa8abd5
+d43681d4bb8e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20035831,David J. Taylor,2026-11-12,,,758189603fa8abd5
+e3220bf052ea,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036844,Thomas H. Kean,2026-11-19,,,758189603fa8abd5
+638301a57dab,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036848,Daniel Meuser,2026-11-24,,,758189603fa8abd5
+da24af901195,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036849,Steve Cohen,2026-11-18,,,758189603fa8abd5
+6fa747648137,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036855,Michael Rulli,2026-11-18,,,758189603fa8abd5
+18f7b247a0d0,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20036857,Suzan K. DelBene,2026-11-27,,,758189603fa8abd5
+1e918a756c16,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036864,Terri A. Sewell,2026-11-18,,,758189603fa8abd5
+b30274ab39e1,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036875,Kevin Hern,2026-11-24,,,758189603fa8abd5
+63f5e039a62b,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20036879,Sheri Biggs,2026-12-03,,,758189603fa8abd5
+9fb5cfccf7e8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036883,Jennifer McClellan,2026-11-20,,,758189603fa8abd5
+eea5b2ee122f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036891,Ed Case,2026-11-21,,,758189603fa8abd5
+99651b64fe73,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20036908,Robert For Onder,2026-11-24,,,758189603fa8abd5
+6f4fa95bbee1,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20037919,David J. Taylor,2026-11-29,,,758189603fa8abd5
+a76843ff54c3,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,read,,,,,,20037952,Harriet Hageman,2026-12-03,,,758189603fa8abd5
+8a7c9a562271,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20037954,Max Miller,2026-12-03,,,758189603fa8abd5
+5ad8877f1d19,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20037956,Thomas Suozzi,2026-12-03,,,758189603fa8abd5
+e9a9db417746,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,empty,,,,,,20037958,Sam T. Liccardo,2026-12-03,,,758189603fa8abd5
+86ce5cc298f8,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,paper,,,,,,9116389,Diana Harshbarger,2026-10-27,,,758189603fa8abd5
+37aaaddaad3f,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,paper,,,,,,9116390,Diana Harshbarger,2026-10-27,,,758189603fa8abd5
+d87f75b86772,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,paper,,,,,,9116391,Diana Harshbarger,2026-10-27,,,758189603fa8abd5
+347fad4a3300,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,paper,,,,,,9116399,Rohit Khanna,2026-11-05,,,758189603fa8abd5
+052d88270e0e,335,2026-12-04,2026-12-04T19:55:57Z,reader,House trade report,report,paper,,,,,,9116403,"Charles J. ""Chuck"" Fleischmann",2026-11-10,,,758189603fa8abd5
+cc165c1fc883,335,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,TQQQ,buy,49.39,0,0,,,,,,,758189603fa8abd5
+b32a29d832a8,335,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,UPRO,buy,121.89,23.051689,2809.77,,,,,,,758189603fa8abd5
+5e27e280a3b2,335,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,USD,,,,47190.23,,,,,,,758189603fa8abd5
+4ea49e4d1366,335,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,QLD,buy,72.42,0,0,,,,,,,758189603fa8abd5
+5a348db5deea,335,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,SSO,buy,61.97,55.594667,3445.2,,,,,,,758189603fa8abd5
+ecc7b70da5c7,335,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,USD,,,,46554.8,,,,,,,758189603fa8abd5
+e9d6c2c69002,335,2026-12-04,2026-12-04T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,start,USD,,,,50000,,,,,,,758189603fa8abd5
+3c6504266d45,335,2026-12-04,2026-12-04T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,start,USD,,,,50000,,,,,,,758189603fa8abd5

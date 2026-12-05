@@ -44,6 +44,8 @@ A track record has to prove that trades were made in advance at prices the marke
 | `crypto-perpetual/YYYY/MM/DD/*.csv` | Those positions, one file per seal |
 | [`ai-vs-grid-bots/latest.csv`](https://raw.githubusercontent.com/botsfolio/trading-records/main/ai-vs-grid-bots/latest.csv) | Every row of the Botsfolio AI vs grid bots battle, from its start: every grid fill and every close |
 | `ai-vs-grid-bots/YYYY/MM/DD/*.csv` | That battle, one file per seal |
+| [`congress-battle/latest.csv`](https://raw.githubusercontent.com/botsfolio/trading-records/main/congress-battle/latest.csv) | Every row of the Botsfolio AI vs Congress battle, from its start: each House report read, every trade and every close |
+| `congress-battle/YYYY/MM/DD/*.csv` | That battle, one file per seal |
 | `seals/*.json` | One seal per batch: when it was made, the SHA-256 of each file, and the SHA-256 of the seal before it |
 | `seals/*.json.sig` | Botsfolio's Ed25519 signature on that seal |
 | `seals/*.json.ots` | An OpenTimestamps proof that the seal existed by a Bitcoin block |
@@ -148,6 +150,16 @@ Four players on bitcoin with $50,000 each of paper money from the close of Novem
 - `start` rows are each bot's first buy at the start close (the grids whose whole range is at or above the start price). `fill` rows are every grid fill after that, at the level's price: `level` is the grid number counting from the bottom and `fee_usd` the fee on it. `cash_usd` and `coin_qty` are the bot's cash and bitcoin right after it.
 - Botsfolio AI is its public Bitcoin Cycle Trader paper portfolio, scaled to $50,000 at the start close. `start` rows show what it held there and its cash as `instrument` `USD`; its trades after that are the portfolio's trades scaled by the same factor.
 - `close` rows are each player's value at a close, once every player has that day: a grid's cash plus its bitcoin at the last minute's close before 00:00 UTC, holding's bitcoin at that price and Botsfolio AI's value less Botsfolio's real-money fee on what it traded each month. Holding buys at the start close with one 0.10% fee.
+
+## Botsfolio AI vs Congress battle
+
+Fourteen players with $50,000 each of paper money from the US close of December 4, 2026, for a year: six ways of copying the stock purchases members of the US House of Representatives disclose, the two real funds that copy Congress (NANC and GOP), the S&P 500 (SPY) and the Nasdaq-100 (QQQ) held, and four Botsfolio AI US paper portfolios. The standings: https://botsfolio.com/battle/ai-vs-congress. `player` is one of `duo2x`, `duo25x`, `tdmax`, `td3x`, `everyone`, `clusters`, `committee`, `dip`, `big`, `best`, `nanc`, `gop`, `spy` and `qqq`.
+
+- `report` rows are each House trade report (Periodic Transaction Report) the battle's reader found on the House Clerk's list, at the time it first saw it: `doc` is the Clerk's document number (the report is at https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/YEAR/DOC.pdf), `member` who filed it, `filed` its filing date and `instrument` whether it was read (`read`, or `paper` for a scanned report a machine can't read).
+- `purchase` rows are the stock purchases in those reports that the copy rules can use (S&P 500 stocks), with `amount_from` the bottom of the range the member reported. A purchase joins the copies at the first close after the report was first seen, and at the copies' next weekly reset.
+- `start` and `trade` rows are every trade of the copy and held players at a close, in shares (fractional) at the close price, with the 0.05% cost on it as `fee_usd`. The copies reset to their rule's targets at the first close of each week; the held funds put dividends back in.
+- Botsfolio AI's four players are its US Duo 2x, US Duo 2.5x, US Tech Day Trader Max and US Tech Day Trader 3x paper portfolios, scaled to $50,000 at the start close: `start` rows are what each held there (cash as `instrument` `USD`), `trade` rows the portfolio's trades after that, scaled by the same factor.
+- `close` rows are each player's value at a US close, once every player has that day.
 
 ## How to verify
 
