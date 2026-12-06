@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+cbcc8bb47aaf,347,2026-12-05,2026-12-05,botsfolio_ai,Botsfolio AI,close,,,,,41754.7,,,,,,,,,758189603fa8abd5
+3e2d2688c4d3,347,2026-12-05,2026-12-05,hold,Holding BTC and ETH,close,,,,,28502.97,,,,,,,,,758189603fa8abd5
+31d2304afd98,347,2026-12-05,2026-12-06T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+b8ee5bdf6b80,347,2026-12-05,2026-12-06T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48020.88,,,,,,,,,758189603fa8abd5
+b569d6cf9376,347,2026-12-05,2026-12-06T00:38:06Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: BTC and ETH made fresh lows and closed lower again on heavy volume. Neither shows a confirmed reversal, so wait for stabilization before re-entering.",,,,758189603fa8abd5
+6b437c495340,347,2026-12-05,2026-12-06T00:38:07Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins made new lows on heavy volume, with no confirmed reversal.",,058160d10469da04e4e931d112f7d1846413a8039b4d8aad662e2f2c16de9a9a,,758189603fa8abd5
