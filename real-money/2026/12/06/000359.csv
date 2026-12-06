@@ -1,0 +1,3 @@
+row_id,seal,time_utc,portfolio,strategy,asset_type,instrument,currency,side,price,quantity,exchange,fee_pct,corrects,signer
+b59ffd6cddd8,359,2026-12-06T21:10:00Z,r-34f030cfb0,Cycle Trader,crypto,BTC,USD,buy,46576.1,0.00055273,kraken,0.4,,758189603fa8abd5
+5548f04a00c4,359,2026-12-06T21:11:00Z,r-34f030cfb0,Cycle Trader,crypto,ETH,USD,buy,1445.12,0.01778821,kraken,0.8,,758189603fa8abd5
