@@ -1,0 +1,2 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+e24947825eee,361,2026-12-06T23:05:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,open,t-3371b18d3a,45769.66,0.00643349,0.06,0.01,,758189603fa8abd5
