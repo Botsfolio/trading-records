@@ -1,0 +1,11 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+25293e9460d6,379,2026-12-07,user_paper,u-59b1e0fa56,,Cycle Trader,crypto,BTC,USD,buy,47603.349999999999,0.09840103,0.06,0.01,,758189603fa8abd5
+2ee5b87bffcb,379,2026-12-07,user_paper,u-e5675c5529,,Cycle Trader,crypto,FIGHT,USD,buy,0.02349,159.24223378,0.06,0.01,,758189603fa8abd5
+38509ea41ff3,379,2026-12-07,user_paper,u-e14f42fce3,,Cycle Trader,crypto,VVV,USD,buy,24.6574,0.54385152,0.06,0.01,,758189603fa8abd5
+537d8c563ab3,379,2026-12-07,user_paper,u-5ed6b9a5f1,,Cycle Trader,crypto,ETH,USD,buy,1457.02,1.2859724,0.06,0.01,,758189603fa8abd5
+56ec7f512231,379,2026-12-07,user_paper,u-59b1e0fa56,,Cycle Trader,crypto,ETH,USD,buy,1457.02,3.21493099,0.06,0.01,,758189603fa8abd5
+5c96ef5a3329,379,2026-12-07,user_paper,u-5ed6b9a5f1,,Cycle Trader,crypto,BTC,USD,buy,47603.349999999999,0.03936041,0.06,0.01,,758189603fa8abd5
+5ec4005a7448,379,2026-12-07,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DIEM,USD,buy,1913.43,0.00705115,0.06,0.01,,758189603fa8abd5
+9a957724e423,379,2026-12-07,user_paper,u-b0354d5d02,,Cycle Trader,crypto,STRK,USD,buy,0.052,213.52564103,0.06,0.01,,758189603fa8abd5
+a3d6553a7dcf,379,2026-12-07,user_paper,u-43729aa007,,Cycle Trader,crypto,BTC,USD,buy,47603.349999999999,0.00101886,0.5,0.01,,758189603fa8abd5
+b4cc20347a56,379,2026-12-07,user_paper,u-43729aa007,,Cycle Trader,crypto,ETH,USD,buy,1457.02,0.03328806,0.5,0.01,,758189603fa8abd5
