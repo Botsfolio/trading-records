@@ -1,0 +1,9 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+4609ee07a0c2,363,2026-12-06,2026-12-06,botsfolio_ai,Botsfolio AI,close,,,,,44498.39,,,,,,,,,758189603fa8abd5
+d70f5bf67df5,363,2026-12-06,2026-12-06,hold,Holding BTC and ETH,close,,,,,30721.19,,,,,,,,,758189603fa8abd5
+9feb47a4d185,363,2026-12-06,2026-12-07T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+6a3b6fd90035,363,2026-12-06,2026-12-07T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48010.79,,,,,,,,,758189603fa8abd5
+99ae010304b2,363,2026-12-06,2026-12-07T00:00:00Z,gpt_sol,gpt-6-sol,trade,ETH,buy,1430.95,3.35587547,4802.09,,,,,,,,,758189603fa8abd5
+cc91027812f2,363,2026-12-06,2026-12-07T00:00:00Z,gpt_sol,gpt-6-sol,trade,BTC,buy,46395.15,0.20700828,9604.18,,,,,,,,,758189603fa8abd5
+9c5dbc48b81f,363,2026-12-06,2026-12-07T00:38:04Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins are still below declining 20- and 50-day averages. Today's sharp rebound came on lighter volume than the selloff, so wait for follow-through before re-entering.",,720228c56c726a6ee94f244e46c4cfc141b7c2ef9c32eb5da74047bbceee5e2a,,758189603fa8abd5
+f5dfb4cd1c34,363,2026-12-06,2026-12-07T00:38:04Z,gpt_sol,gpt-6-sol,decision,,,,,,0.2,0.1,40500,1230,Opened small positions after both coins rebounded and closed above yesterday’s highs. Kept most funds in cash and placed stops below the recent lows because the broader downtrend remains intact.,,46f1e354574b60dd4c62e3c6062dbf135683126375e34a2706a9e50c42ffe2b6,,758189603fa8abd5

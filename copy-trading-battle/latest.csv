@@ -2664,3 +2664,6 @@ c14ec6efaf20,353,2026-12-04,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2
 288f834e322f,353,2026-12-04,2026-12-05T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46253.3,,,,,4f9f2a0bfdf0,758189603fa8abd5
 bb5dab9d02dc,353,2026-12-05,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,134604.33,2707094.38,0.04972281,a46984c66573,758189603fa8abd5
 ddfaf6f346f8,353,2026-12-05,2026-12-06T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,47801.22,,,,,ec3d78e9e2c7,758189603fa8abd5
+cb5b094b2aea,363,2026-12-04,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,9,https://app.hyperliquid.xyz/vaults/0x5661a070eb13c7c55ac3210b2447d4bea426cbf5,,,,,,,,,164475.1,1600508.4,0.10276429,8467ce52f86b,758189603fa8abd5
+47ad1fd28917,363,2026-12-04,2026-12-05T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46363.83,,,,,288f834e322f,758189603fa8abd5
+0de6fd72192a,363,2026-12-05,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,9,https://app.hyperliquid.xyz/vaults/0x5661a070eb13c7c55ac3210b2447d4bea426cbf5,,,,,,,,,31513.89,1804369.11,0.01746532,fa8020cb8607,758189603fa8abd5
