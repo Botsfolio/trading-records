@@ -1642,3 +1642,7 @@ bbc8ee673809,380,2026-12-07,2026-12-07T21:00:00Z,everyone,Copy everyone,trade,WY
 8bdd6db114c8,380,2026-12-07,2026-12-07T21:00:00Z,spy,S&P 500,close,,,,,49498.65,,,,,,,758189603fa8abd5
 876aaf78c245,380,2026-12-07,2026-12-07T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50005.47,,,,,,,758189603fa8abd5
 2c28e503b9cc,380,2026-12-07,2026-12-07T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50005.47,,,,,,,758189603fa8abd5
+487c84e935a9,381,2026-12-07,2026-12-07T22:25:00Z,reader,House member's purchase,purchase,PG,buy,,,,,20037960,Lloyd Doggett,2026-12-04,1001,,758189603fa8abd5
+46c90b3e1dd9,381,2026-12-07,2026-12-07T22:25:00Z,reader,House trade report,report,read,,,,,,20035057,Greg Steube,2026-12-04,,,758189603fa8abd5
+4c177127a4e5,381,2026-12-07,2026-12-07T22:25:00Z,reader,House trade report,report,read,,,,,,20037960,Lloyd Doggett,2026-12-04,,,758189603fa8abd5
+475eee95eb8b,381,2026-12-07,2026-12-07T22:25:00Z,reader,House trade report,report,read,,,,,,20037961,Mike Kelly,2026-12-04,,,758189603fa8abd5
