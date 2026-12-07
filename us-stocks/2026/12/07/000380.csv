@@ -1,0 +1,11 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+07a82e06f46b,380,2026-12-07,2026-12-07T21:00:00Z,us-500-2x,US 500 2x,close,etf,NYSEARCA:SPY,USD,,,,99344.48,,97527.83,97527.83,,,758189603fa8abd5
+9f486911ab47,380,2026-12-07,2026-12-07T21:00:00Z,us-duo-25x,US Duo 2.5x,close,etf,NYSEARCA:SPY,USD,,,,99622.77,,97527.83,96810.8,,,758189603fa8abd5
+f1540932b84b,380,2026-12-07,2026-12-07T21:00:00Z,us-duo-2x,US Duo 2x,close,etf,NYSEARCA:SPY,USD,,,,99706.68,,97527.83,96810.8,,,758189603fa8abd5
+6f34db6aaf1a,380,2026-12-07,2026-12-07T21:00:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,close,etf,NASDAQ:QQQ,USD,,,,50005.47,,49795.92,49795.92,,,758189603fa8abd5
+7e3562e01106,380,2026-12-07,2026-12-07T21:00:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,30003.28,,29877.55,29877.55,,,758189603fa8abd5
+0b38aabdaea0,380,2026-12-07,2026-12-07T21:00:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,25002.73,,24897.96,24897.96,,,758189603fa8abd5
+bcb6e6748511,380,2026-12-07,2026-12-07T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,99102.67,,100278.17,96907.35,,,758189603fa8abd5
+ad790054b0a7,380,2026-12-07,2026-12-07T21:00:00Z,us-tech-day-trader,US Tech Day Trader,close,etf,NASDAQ:QQQ,USD,,,,100042.77,,97487.74,97487.74,,,758189603fa8abd5
+991e14a40b45,380,2026-12-07,2026-12-07T21:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,99976.89,,97487.74,97487.74,,,758189603fa8abd5
+89639336799c,380,2026-12-07,2026-12-07T21:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,100040.12,,97487.74,97487.74,,,758189603fa8abd5
