@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/08/000398.csv",
+      "published": true,
+      "sha256": "0f69d41c6c17a00c36515caa916cf73c53c990333281d83d0a87329a29c974bf"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "26cb88057c4d39c9644f958e847aa7ed2d54c281c2026ab0ea9345886bf6a9da",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-08T18:20:00Z",
+  "seq": 398,
+  "signer": "758189603fa8abd5"
+}
