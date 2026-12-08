@@ -1,5 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-b047c3552564,70,2026-11-12T10:54:00Z,user_paper,u-1aea0a50c0,,,crypto,PEPE,USD,sell,0.000004395,13942160.15424038,0.06,0.01,,758189603fa8abd5
 fc3fc4d320bf,70,2026-11-12T10:54:00Z,user_paper,u-9f28a4cfa8,,,crypto,PEPE,USD,sell,0.000004395,5525502.65509265,0.06,0.01,,758189603fa8abd5
 ffc02e3719fd,70,2026-11-12T10:54:00Z,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/watch/botsfolio-ai/portfolio/memecoin-trend-rider,,crypto,PEPE,USD,sell,0.000004395,43997395.53755537,0.1,0,,758189603fa8abd5
 0b719c343650,71,2026-11-12T11:52:00Z,user_paper,u-7bc5dbca84,,,crypto,NEAR,USD,sell,3.4264,14.82215198,0.06,0.01,,758189603fa8abd5
@@ -499,3 +498,4 @@ a3d6553a7dcf,379,2026-12-07,user_paper,u-43729aa007,,Cycle Trader,crypto,BTC,USD
 b4cc20347a56,379,2026-12-07,user_paper,u-43729aa007,,Cycle Trader,crypto,ETH,USD,buy,1457.02,0.03328806,0.5,0.01,,758189603fa8abd5
 867e4703a4bb,384,2026-12-08T02:04:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,VVV,USD,sell,23.4995,0.54385152,0.06,0.01,,758189603fa8abd5
 f75593828714,384,2026-12-08T02:05:00Z,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DIEM,USD,sell,1836,0.00705115,0.06,0.01,,758189603fa8abd5
+febac05c5619,386,2026-12-08T03:19:00Z,user_paper,u-e5675c5529,,Cycle Trader,crypto,FIGHT,USD,sell,0.022135,159.24223378,0.06,0.01,,758189603fa8abd5
