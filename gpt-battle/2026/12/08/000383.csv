@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+251f07ee20a5,383,2026-12-07,2026-12-07,botsfolio_ai,Botsfolio AI,close,,,,,44844.54,,,,,,,,,758189603fa8abd5
+f11ec582ab77,383,2026-12-07,2026-12-07,hold,Holding BTC and ETH,close,,,,,31168.52,,,,,,,,,758189603fa8abd5
+fe15b62fbbbb,383,2026-12-07,2026-12-08T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+1e55184f2392,383,2026-12-07,2026-12-08T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48256.66,,,,,,,,,758189603fa8abd5
+0b1a569c8e9d,383,2026-12-07,2026-12-08T00:38:04Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,Remain 100% in cash: both coins are still below declining 20- and 50-day averages. The two-day rebound has lighter volume than the selloff and does not yet confirm a trend reversal.,,604095b4662dacca5a2b6691046d45c03c5879259b1e6be1bc57e4e17faac860,,758189603fa8abd5
+eec312b0e51b,383,2026-12-07,2026-12-08T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0.2,0.1,42750,1310,"Held the small positions as the rebound continued, but the broader downtrend remains intact. Raised one-day stops to just below the rebound’s initial lows.",,94728cc4a7e37037c21d5b0967057a10fcb397291c9f8fa331296251a478744f,,758189603fa8abd5

@@ -1,18 +1,18 @@
 {
-  "bitcoin_proof": "seals/000382.json.ots",
+  "bitcoin_proof": "seals/000383.json.ots",
   "how_to_verify": "https://botsfolio.com/track-record/verify",
   "newest_anchored": {
-    "bitcoin_block": 979204,
-    "block_url": "https://mempool.space/block/979204",
-    "seal": "seals/000380.json",
-    "seal_sha256": "135327cd407699362f4a68cdc1beb3531e0351d9bda96501fab10d8988efbdd1",
-    "seq": 380
+    "bitcoin_block": 979217,
+    "block_url": "https://mempool.space/block/979217",
+    "seal": "seals/000382.json",
+    "seal_sha256": "f4712b4f70680a9826a0ae886c546aad167f22231d182ec1b5e2bb260c13443b",
+    "seq": 382
   },
   "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
-  "seal": "seals/000382.json",
-  "seal_sha256": "f4712b4f70680a9826a0ae886c546aad167f22231d182ec1b5e2bb260c13443b",
-  "sealed_at": "2026-12-08T00:20:00Z",
-  "seq": 382,
-  "signature": "seals/000382.json.sig",
+  "seal": "seals/000383.json",
+  "seal_sha256": "76f5c7b99c0dbdebfd3b7eca17820a96d6b50fc5ed6bcdad63214201489fe00b",
+  "sealed_at": "2026-12-08T01:20:00Z",
+  "seq": 383,
+  "signature": "seals/000383.json.sig",
   "signer": "758189603fa8abd5"
 }
