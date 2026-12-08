@@ -1,0 +1,2 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+9f9c5ccf3332,382,2026-12-08T00:00:00Z,Fair Value Gap (long),s-77d3a6c996,Botsfolio,Botsfolio AI,a-44c16e9159,ZEC,1d,long,close,t-64df72b695,723.0536581149,0.45264737,0.06,0.01,,758189603fa8abd5
