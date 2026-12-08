@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+d20e29b73285,388,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,UPRO,buy,121.89,23.062566,2811.1,,,,,,b32a29d832a8,758189603fa8abd5
+3e32a0f67717,388,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,USD,,,,15.05,,,,,,5e27e280a3b2,758189603fa8abd5
+9e96dbfe2845,388,2026-12-04,2026-12-04T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,start,BIL,buy,91.44,515.899584,47173.86,,,,,,,758189603fa8abd5
+f7adbdd6ff25,388,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,SSO,buy,61.97,55.620546,3446.81,,,,,,5a348db5deea,758189603fa8abd5
+e8c518e5be20,388,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,USD,,,,0.78,,,,,,ecc7b70da5c7,758189603fa8abd5
+8bb8e69ff9a2,388,2026-12-04,2026-12-04T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,start,BIL,buy,91.44,509.10338,46552.41,,,,,,,758189603fa8abd5
