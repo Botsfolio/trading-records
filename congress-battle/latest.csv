@@ -1666,3 +1666,6 @@ e7885f6fa760,402,2026-12-08,2026-12-08T21:00:00Z,qqq,Nasdaq-100,close,,,,,49617.
 dccd7ca57e98,402,2026-12-08,2026-12-08T21:00:00Z,spy,S&P 500,close,,,,,49719.67,,,,,,,758189603fa8abd5
 b8a1240e0c27,402,2026-12-08,2026-12-08T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50000,,,,,,,758189603fa8abd5
 ada1a609376f,402,2026-12-08,2026-12-08T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50000,,,,,,,758189603fa8abd5
+da15fa5950a1,403,2026-12-08,2026-12-08T22:25:00Z,reader,House member's purchase,purchase,SPGI,buy,,,,,20037987,Carol Devine Miller,2026-12-07,15001,,758189603fa8abd5
+77f217e72240,403,2026-12-08,2026-12-08T22:25:00Z,reader,House trade report,report,read,,,,,,20037942,Daniel Goldman,2026-12-07,,,758189603fa8abd5
+91d89e697f3a,403,2026-12-08,2026-12-08T22:25:00Z,reader,House trade report,report,read,,,,,,20037987,Carol Devine Miller,2026-12-07,,,758189603fa8abd5
