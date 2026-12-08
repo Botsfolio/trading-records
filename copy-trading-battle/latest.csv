@@ -2735,3 +2735,6 @@ cf1153e31e9b,389,2026-12-07,2026-12-07,botsfolio,Botsfolio AI: bitcoin and ether
 25d3951d952b,389,2026-12-07,2026-12-08T00:00:00Z,hold,Holding,close,,,,,,,,,,31672.53,,,,,,758189603fa8abd5
 0739a7a1b063,389,2026-12-07,2026-12-08T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46614.18,,,,,,758189603fa8abd5
 ab8c33228d06,389,2026-12-07,2026-12-08T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,41631.69,,,,,,758189603fa8abd5
+36af3a761b4f,399,2026-12-06,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,9,https://app.hyperliquid.xyz/vaults/0x5661a070eb13c7c55ac3210b2447d4bea426cbf5,,,,,,,,,-29575.7,1864867.94,-0.01585941,b2c840010ae9,758189603fa8abd5
+8fad2cb05781,399,2026-12-06,2026-12-07T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,47030.26,,,,,460fec77c411,758189603fa8abd5
+2c015b6fbd91,399,2026-12-07,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,9,https://app.hyperliquid.xyz/vaults/0x5661a070eb13c7c55ac3210b2447d4bea426cbf5,,,,,,,,,-7452.42,1794849.65,-0.00415211,1202724a4547,758189603fa8abd5
