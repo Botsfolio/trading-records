@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+4959183f7ee9,405,2026-12-08,2026-12-08,botsfolio_ai,Botsfolio AI,close,,,,,44625.78,,,,,,,,,758189603fa8abd5
+9f8ad3b368c5,405,2026-12-08,2026-12-08,hold,Holding BTC and ETH,close,,,,,30980.89,,,,,,,,,758189603fa8abd5
+2042f36e4893,405,2026-12-08,2026-12-09T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+fdbb1e892a54,405,2026-12-08,2026-12-09T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48186.88,,,,,,,,,758189603fa8abd5
+a67ee2ad5a3e,405,2026-12-08,2026-12-09T00:38:10Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins remain below declining 20- and 50-day averages. Today's lower closes stalled the rebound, so wait for stronger recovery evidence before re-entering.",,edc4671a4c2db3836ef74995b084d165fb9db43ab33ae781709555ba4136f5c3,,758189603fa8abd5
+9fe96a2890bc,405,2026-12-08,2026-12-09T00:38:11Z,gpt_sol,gpt-6-sol,decision,,,,,,0.2,0.1,44800,1350,Held small BTC and ETH positions while keeping most of the portfolio in cash. Tightened one-day stops because the rebound has stalled and the broader downtrend remains intact.,,,,758189603fa8abd5
