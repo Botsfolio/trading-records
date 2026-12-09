@@ -1,0 +1,23 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/09/000404.csv",
+      "published": true,
+      "sha256": "198a60b3cf2057ef7bea263fa088b8ba7a9d060f90e09032055aaf5afe81a77b"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/09/000404.csv",
+      "published": true,
+      "sha256": "70134b0f22bea1187f424bade9e0b04913349c617aaea14f81275d850aa8d3fe"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "430be0f1dcd242ab3691557b6cbfd5d1372cde07d497e338d4f98568d7ed2c07",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-09T00:20:00Z",
+  "seq": 404,
+  "signer": "758189603fa8abd5"
+}
