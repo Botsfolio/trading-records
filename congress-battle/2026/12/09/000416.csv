@@ -1,0 +1,35 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+3391ff938765,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MMM,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+de2d0d697665,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MMM,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+27eadaa491df,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AMZN,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+5d799e4e3440,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AMZN,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+1bb09884f081,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AAPL,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+f2aa79b4960c,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AAPL,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+20a7e141c3e1,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,GEHC,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+dfcab0ff67e7,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,GEHC,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+5f1f9c864a15,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MRVL,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+7aecd9c1b291,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,META,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+72491da02b7d,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,META,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+fa3192880f3f,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MSFT,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+4f96e5b4d4a7,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+736a577818ce,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+b53fc1e3b98b,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+cbfb1fb9154f,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,PFE,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+66836b80406e,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,PFE,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+51fb4c870210,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,GWW,buy,,,,,20037940,Maria Elvira Salazar,2026-12-08,1001,,758189603fa8abd5
+8009622c009e,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AMZN,buy,,,,,20037974,John J Mr McGuire,2026-12-08,1001,,758189603fa8abd5
+008f52907f23,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,AVGO,buy,,,,,20037974,John J Mr McGuire,2026-12-08,1001,,758189603fa8abd5
+69f130c950e7,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MU,buy,,,,,20037974,John J Mr McGuire,2026-12-08,1001,,758189603fa8abd5
+6d94511a3268,416,2026-12-09,2026-12-09T20:25:00Z,reader,House member's purchase,purchase,MSFT,buy,,,,,20037974,John J Mr McGuire,2026-12-08,1001,,758189603fa8abd5
+c6637f275fa6,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,read,,,,,,20037940,Maria Elvira Salazar,2026-12-08,,,758189603fa8abd5
+1f96e6f801bd,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,read,,,,,,20037974,John J Mr McGuire,2026-12-08,,,758189603fa8abd5
+3173aa0f2377,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,empty,,,,,,20037975,Steve Cohen,2026-12-08,,,758189603fa8abd5
+8701c848489b,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116421,Harold Dallas Rogers,2026-12-03,,,758189603fa8abd5
+0e74d7af2d52,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116422,Harold Dallas Rogers,2026-12-03,,,758189603fa8abd5
+8c563b10612e,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116423,Harold Dallas Rogers,2026-12-03,,,758189603fa8abd5
+1ec338d5e85a,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116425,Tony Wied,2026-12-04,,,758189603fa8abd5
+d93443a1a6f8,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116426,Sam T. Liccardo,2026-11-30,,,758189603fa8abd5
+d2c7e2a128b1,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116427,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
+ea8300ce87dc,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116428,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
+ec650ef4f2d4,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116429,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
+9c6a7db475af,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116430,Diana Harshbarger,2026-11-23,,,758189603fa8abd5

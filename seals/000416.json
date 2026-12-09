@@ -1,0 +1,35 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/09/000416.csv",
+      "published": true,
+      "sha256": "087ddcf78853c0013dda73167652d8c9b410dbd714f8d84e748aec538b87c19e"
+    },
+    {
+      "group": "battle",
+      "path": "battle/2026/12/09/000416.csv",
+      "published": true,
+      "sha256": "ab680fa03c8035e3ac240e129d7564620ccf9dc66a5be3f93bfe732ca2db46d7"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/09/000416.csv",
+      "published": true,
+      "sha256": "d6fe2e2fd2f9ccb4c207b0d5ac142872f25ed4bbe5f90238319528499187daf0"
+    },
+    {
+      "group": "congress-battle",
+      "path": "congress-battle/2026/12/09/000416.csv",
+      "published": true,
+      "sha256": "3667367a276f70e69c75e19f89231d25a1bba63f912a325a08446adc49611f18"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "742ec5e46857e8c20174e1ec76270625fccc2b0e991289a8f62feb910a17847d",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-09T21:20:00Z",
+  "seq": 416,
+  "signer": "758189603fa8abd5"
+}
