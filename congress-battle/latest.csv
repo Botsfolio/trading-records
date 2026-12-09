@@ -1707,3 +1707,17 @@ d2c7e2a128b1,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,repor
 ea8300ce87dc,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116428,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
 ec650ef4f2d4,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116429,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
 9c6a7db475af,416,2026-12-09,2026-12-09T20:25:00Z,reader,House trade report,report,paper,,,,,,9116430,Diana Harshbarger,2026-11-23,,,758189603fa8abd5
+731eb0e251af,417,2026-12-09,2026-12-09T21:00:00Z,best,Best traders,close,,,,,49639.1,,,,,,,758189603fa8abd5
+c6319c783719,417,2026-12-09,2026-12-09T21:00:00Z,big,Big bets,close,,,,,49988.65,,,,,,,758189603fa8abd5
+a7f606e5663f,417,2026-12-09,2026-12-09T21:00:00Z,clusters,Cluster buys,close,,,,,49701.81,,,,,,,758189603fa8abd5
+56c95ce5951c,417,2026-12-09,2026-12-09T21:00:00Z,committee,Committee link,close,,,,,50392.1,,,,,,,758189603fa8abd5
+8c4c8dec6bac,417,2026-12-09,2026-12-09T21:00:00Z,dip,Dip buys,close,,,,,49926.5,,,,,,,758189603fa8abd5
+d5a2aec3b51d,417,2026-12-09,2026-12-09T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,close,,,,,49971.66,,,,,,,758189603fa8abd5
+079e14d8b600,417,2026-12-09,2026-12-09T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,close,,,,,49979.12,,,,,,,758189603fa8abd5
+e394adf7f035,417,2026-12-09,2026-12-09T21:00:00Z,everyone,Copy everyone,close,,,,,49822.05,,,,,,,758189603fa8abd5
+132d275292f9,417,2026-12-09,2026-12-09T21:00:00Z,gop,GOP (Republicans' trades),close,,,,,49330.81,,,,,,,758189603fa8abd5
+34d9431cd991,417,2026-12-09,2026-12-09T21:00:00Z,nanc,NANC (Democrats' trades),close,,,,,49594.1,,,,,,,758189603fa8abd5
+4bd754d761e0,417,2026-12-09,2026-12-09T21:00:00Z,qqq,Nasdaq-100,close,,,,,49920.03,,,,,,,758189603fa8abd5
+e7f6cd8cc6fd,417,2026-12-09,2026-12-09T21:00:00Z,spy,S&P 500,close,,,,,49746.44,,,,,,,758189603fa8abd5
+5748967353a9,417,2026-12-09,2026-12-09T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,49687.35,,,,,,,758189603fa8abd5
+8d91b5c2f290,417,2026-12-09,2026-12-09T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,49620.84,,,,,,,758189603fa8abd5
