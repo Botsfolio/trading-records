@@ -2772,3 +2772,7 @@ bc02f1032023,407,2026-12-08,2026-12-08,botsfolio_alts,Botsfolio AI: altcoins,clo
 da10b403f072,407,2026-12-08,2026-12-09T00:00:00Z,hold,Holding,close,,,,,,,,,,31425.43,,,,,,758189603fa8abd5
 9bd110f98393,407,2026-12-08,2026-12-09T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46640.85,,,,,,758189603fa8abd5
 a1f4c4a748c4,407,2026-12-08,2026-12-09T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,43304.49,,,,,,758189603fa8abd5
+36d727763f45,414,2026-12-07,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,-101749.38,2303997.64,-0.0441621,70f31d8c7a19,758189603fa8abd5
+402bebdba20d,414,2026-12-07,2026-12-08T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46593.57,,,,,0739a7a1b063,758189603fa8abd5
+e250a601d077,414,2026-12-08,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,16209.77,1784401.53,0.00908415,ba8439b99d06,758189603fa8abd5
+15e7fd7afb87,414,2026-12-08,2026-12-09T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46645.81,,,,,9bd110f98393,758189603fa8abd5
