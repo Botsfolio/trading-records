@@ -1457,3 +1457,5 @@ e2a603919e23,397,2026-12-08T16:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-
 0e5e7cc497b7,408,2026-12-09T11:00:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,close,t-3371b18d3a,48878.0440792667,0.00643349,0.06,0.01,,758189603fa8abd5
 637534bcb3d9,409,2026-12-09T12:00:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,close,t-50c76ed52e,60.7781312239,11.21,0.06,0.01,,758189603fa8abd5
 3fd1fad0fd1b,409,2026-12-09T12:05:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,open,t-7c9fdccdf8,61.36,8.27,0.06,0.01,,758189603fa8abd5
+ad22ef149644,412,2026-12-09T16:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,open,t-021a70fbfd,779.53,0.093,0.06,0.01,,758189603fa8abd5
+8ef8263d0667,412,2026-12-09T16:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-a1c9685005,779.53,0.931,0.06,0.01,,758189603fa8abd5
