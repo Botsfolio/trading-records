@@ -1,0 +1,41 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/10/000437.csv",
+      "published": true,
+      "sha256": "00636da7012de3dc9d7290e988114f91ef661acd2c9826fefb9cc70edb162bbc"
+    },
+    {
+      "group": "battle",
+      "path": "battle/2026/12/10/000437.csv",
+      "published": true,
+      "sha256": "175c1fa2f7d461b5cc7f5c7f4dcb00f8dcca77b106d7d6f41e605cd961094bd7"
+    },
+    {
+      "group": "us-stocks",
+      "path": "us-stocks/2026/12/10/000437.csv",
+      "published": true,
+      "sha256": "f1c2085d22c9719b7dafc993b90f036f81b5d025b258237d5c2a711c7df649fc"
+    },
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/10/000437.csv",
+      "published": true,
+      "sha256": "ddcb3312c674ec945b7b4d0e77e105f681671fdf8b9b9e2fe9370df3a74193e5"
+    },
+    {
+      "group": "congress-battle",
+      "path": "congress-battle/2026/12/10/000437.csv",
+      "published": true,
+      "sha256": "40d7b5fcd478ab325d193bbd1e7e5e6c886f1a4a291601737028402db5c4b4b4"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "4bdba43a6be31bfc971bc785d5fbe11e5f668c70142c34b941818419f9d2a883",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-10T21:20:00Z",
+  "seq": 437,
+  "signer": "758189603fa8abd5"
+}
