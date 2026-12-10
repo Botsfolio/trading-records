@@ -1483,3 +1483,4 @@ feebb80a7778,432,2026-12-10T14:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user
 b20eb0aa2e32,434,2026-12-10T16:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,close,t-05e7b56fc6,764.7090094286,0.07,0.06,0.01,,758189603fa8abd5
 589bce482e8d,434,2026-12-10T16:00:00Z,Liquidity Level,s-df105126a1,Botsfolio,user,a-a9be30930b,ZEC,4h,long,close,t-4dd31f2657,783.1002093286,1.126,0.06,0.01,,758189603fa8abd5
 1fe89b1da37f,434,2026-12-10T16:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-cdb97553c9,764.7775970909,0.704,0.06,0.01,,758189603fa8abd5
+4a0d930ad363,435,2026-12-10T17:05:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-313d618d5e,761.86,1.312,0.06,0.01,,758189603fa8abd5
