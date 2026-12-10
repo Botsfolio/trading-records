@@ -244,3 +244,10 @@ eec312b0e51b,383,2026-12-07,2026-12-08T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,
 fdbb1e892a54,405,2026-12-08,2026-12-09T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,48186.88,,,,,,,,,758189603fa8abd5
 a67ee2ad5a3e,405,2026-12-08,2026-12-09T00:38:10Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins remain below declining 20- and 50-day averages. Today's lower closes stalled the rebound, so wait for stronger recovery evidence before re-entering.",,edc4671a4c2db3836ef74995b084d165fb9db43ab33ae781709555ba4136f5c3,,758189603fa8abd5
 9fe96a2890bc,405,2026-12-08,2026-12-09T00:38:11Z,gpt_sol,gpt-6-sol,decision,,,,,,0.2,0.1,44800,1350,Held small BTC and ETH positions while keeping most of the portfolio in cash. Tightened one-day stops because the rebound has stalled and the broader downtrend remains intact.,,,,758189603fa8abd5
+c72b5a48ddd8,420,2026-12-09,2026-12-09,botsfolio_ai,Botsfolio AI,close,,,,,46128.73,,,,,,,,,758189603fa8abd5
+523be09f3472,420,2026-12-09,2026-12-09,hold,Holding BTC and ETH,close,,,,,32900.77,,,,,,,,,758189603fa8abd5
+8427718dd114,420,2026-12-09,2026-12-10T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+57c9bb74068a,420,2026-12-09,2026-12-10T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,49111.88,,,,,,,,,758189603fa8abd5
+ebcfcd0ad3c5,420,2026-12-09,2026-12-10T00:00:00Z,gpt_sol,gpt-6-sol,trade,BTC,buy,50444.03,0.08510779,4293.18,,,,,,,,,758189603fa8abd5
+d4aced123a26,420,2026-12-09,2026-12-10T00:38:05Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,Remain 100% in cash: today's strong rebound leaves both coins below declining 20- and 50-day averages. Wait for a sustained recovery rather than chase the bounce.,,,,758189603fa8abd5
+9036599ae4a1,420,2026-12-09,2026-12-10T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0.3,0.1,45800,1390,Added modestly to BTC after it closed above the rebound’s prior highs; held ETH near 10%. Raised one-day stops while keeping 60% in cash because the broader downtrend remains intact.,,096a5243e6277b359960698ae1f8e712d684f4bb0cf2f1553a5d7b3f71ff3d90,,758189603fa8abd5
