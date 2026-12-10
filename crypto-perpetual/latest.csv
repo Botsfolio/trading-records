@@ -1478,3 +1478,5 @@ ed87013e48b6,423,2026-12-10T05:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-
 68166befb6e4,426,2026-12-10T08:05:00Z,Liquidity Level,s-df105126a1,Botsfolio,user,a-a9be30930b,ZEC,4h,long,open,t-4dd31f2657,800.86,1.126,0.06,0.01,,758189603fa8abd5
 fdbf1a6bacb0,430,2026-12-10T12:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-46b396a543,62.6133150825,15.87,0.06,0.01,,758189603fa8abd5
 135f113fc068,430,2026-12-10T12:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-9546d9b111,63.61,15.72,0.06,0.01,,758189603fa8abd5
+feebb80a7778,432,2026-12-10T14:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-9546d9b111,64.1971546514,15.72,0.06,0.01,,758189603fa8abd5
+44aa40a0eefc,432,2026-12-10T14:05:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,open,t-cb581d5e50,48119.2,0.02317974,0.06,0.01,,758189603fa8abd5
