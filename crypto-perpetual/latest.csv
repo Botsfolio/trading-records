@@ -1488,3 +1488,4 @@ ae900ce49c63,436,2026-12-10T18:00:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user
 6068657cb568,437,2026-12-10T20:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-3cef724d4f,774.49,0.753,0.06,0.01,,758189603fa8abd5
 84aaceb24ee8,437,2026-12-10T20:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-43b98d3418,774.49,0.753,0.06,0.01,,758189603fa8abd5
 0808e6075da8,437,2026-12-10T20:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-5d930b0d0e,774.49,0.075,0.06,0.01,,758189603fa8abd5
+c46e2f8fb435,439,2026-12-10T23:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-313d618d5e,747.4692869268,1.312,0.06,0.01,,758189603fa8abd5
