@@ -1,0 +1,17 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+48577698e7b3,438,2026-12-10,2026-12-10T21:00:00Z,best,Best traders,close,,,,,48299.47,,,,,,,758189603fa8abd5
+f3c68b8f9f4d,438,2026-12-10,2026-12-10T21:00:00Z,big,Big bets,close,,,,,48568.63,,,,,,,758189603fa8abd5
+4674c363ef3d,438,2026-12-10,2026-12-10T21:00:00Z,clusters,Cluster buys,close,,,,,48486.59,,,,,,,758189603fa8abd5
+70200f1fc35c,438,2026-12-10,2026-12-10T21:00:00Z,committee,Committee link,close,,,,,49257.92,,,,,,,758189603fa8abd5
+8c6efddc97de,438,2026-12-10,2026-12-10T21:00:00Z,dip,Dip buys,close,,,,,48542.26,,,,,,,758189603fa8abd5
+a46d491546fb,438,2026-12-10,2026-12-10T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,close,,,,,49732.19,,,,,,,758189603fa8abd5
+95cf1c0cde4b,438,2026-12-10,2026-12-10T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,trade,BIL,sell,91.48,4.512241,412.78,0.2064,,,,,,758189603fa8abd5
+e913b88a8b0c,438,2026-12-10,2026-12-10T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,trade,UPRO,buy,109.4,3.509521,383.94,0.192,,,,,,758189603fa8abd5
+a5ebf7c85a7f,438,2026-12-10,2026-12-10T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,close,,,,,49783.42,,,,,,,758189603fa8abd5
+5e8996fd4bf3,438,2026-12-10,2026-12-10T21:00:00Z,everyone,Copy everyone,close,,,,,48388.98,,,,,,,758189603fa8abd5
+115d754743e3,438,2026-12-10,2026-12-10T21:00:00Z,gop,GOP (Republicans' trades),close,,,,,47779.95,,,,,,,758189603fa8abd5
+bd5076967bb0,438,2026-12-10,2026-12-10T21:00:00Z,nanc,NANC (Democrats' trades),close,,,,,47880.94,,,,,,,758189603fa8abd5
+b642dd8dbc4d,438,2026-12-10,2026-12-10T21:00:00Z,qqq,Nasdaq-100,close,,,,,48309.46,,,,,,,758189603fa8abd5
+a9007614e620,438,2026-12-10,2026-12-10T21:00:00Z,spy,S&P 500,close,,,,,48287.85,,,,,,,758189603fa8abd5
+b32fb53831f9,438,2026-12-10,2026-12-10T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50637.77,,,,,,,758189603fa8abd5
+6a755ceca32a,438,2026-12-10,2026-12-10T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50897.42,,,,,,,758189603fa8abd5
