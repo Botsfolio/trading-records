@@ -1,0 +1,35 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "us-stocks",
+      "path": "us-stocks/2026/12/10/000434.csv",
+      "published": true,
+      "sha256": "af5c9f60b7461366a28f13db9d8e340f96e917d6c122361679acac50e1d19848"
+    },
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/10/000434.csv",
+      "published": true,
+      "sha256": "9bbb40616adcc43638586329e85fa77a297a8868c12ab4947595fcad69867057"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/10/000434.csv",
+      "published": true,
+      "sha256": "e6de6bf488955a00591647b3427e3bcfad20c8f09bbf54e7547b5bca89eab92c"
+    },
+    {
+      "group": "congress-battle",
+      "path": "congress-battle/2026/12/10/000434.csv",
+      "published": true,
+      "sha256": "c825064a95371666bfa810ee5d6d52e36b6c1855ba2f25ae5b0bbcee226c0319"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "646b3c8bb83f54f24270ad39e59d7186592c13cf9326e53908953a25aaa89184",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-10T16:20:00Z",
+  "seq": 434,
+  "signer": "758189603fa8abd5"
+}

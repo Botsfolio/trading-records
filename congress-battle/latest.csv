@@ -1721,3 +1721,5 @@ e394adf7f035,417,2026-12-09,2026-12-09T21:00:00Z,everyone,Copy everyone,close,,,
 e7f6cd8cc6fd,417,2026-12-09,2026-12-09T21:00:00Z,spy,S&P 500,close,,,,,49746.44,,,,,,,758189603fa8abd5
 5748967353a9,417,2026-12-09,2026-12-09T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,49687.35,,,,,,,758189603fa8abd5
 8d91b5c2f290,417,2026-12-09,2026-12-09T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,49620.84,,,,,,,758189603fa8abd5
+0add12a04a03,434,2026-12-10,2026-12-10T16:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,SQQQ,buy,47.47,714.978034,33940.01,6.0773,,,,,,758189603fa8abd5
+e2c012d953ad,434,2026-12-10,2026-12-10T16:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,641.1,191.506952,122775.11,1.6278,,,,,,758189603fa8abd5
