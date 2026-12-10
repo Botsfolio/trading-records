@@ -1,0 +1,23 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "india-stocks",
+      "path": "india-stocks/2026/12/10/000429.csv",
+      "published": true,
+      "sha256": "2328eafcfe6c7fcd4910a46da29616d5f19366cfaf1d34266b74ec936e935b8c"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/10/000429.csv",
+      "published": true,
+      "sha256": "657dc3d1d616ecfc37ce312bac45e50664233946bd9b2ba76951d3ccad8916dc"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "9ea3d2359da319644ba419aaccc7f57e6741c8b2f166dfff88b9295499371af5",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-10T11:20:00Z",
+  "seq": 429,
+  "signer": "758189603fa8abd5"
+}
