@@ -1747,3 +1747,8 @@ b32fb53831f9,438,2026-12-10,2026-12-10T21:00:00Z,td3x,Botsfolio AI: US Tech Day 
 6a755ceca32a,438,2026-12-10,2026-12-10T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50897.42,,,,,,,758189603fa8abd5
 1be939d01ced,450,2026-12-11,2026-12-11T16:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,buy,45.88,1137.260372,52177.51,9.6667,,,,,,758189603fa8abd5
 2da35e972da9,450,2026-12-11,2026-12-11T16:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,buy,640.24,320.511635,205204.37,2.7243,,,,,,758189603fa8abd5
+5ad52c0fe0ed,451,2026-12-11,2026-12-11T17:25:00Z,reader,House member's purchase,purchase,JPM,buy,,,,,20038015,David J. Taylor,2026-12-10,1001,,758189603fa8abd5
+7b3fface5c20,451,2026-12-11,2026-12-11T17:25:00Z,reader,House member's purchase,purchase,JPM,buy,,,,,20038015,David J. Taylor,2026-12-10,1001,,758189603fa8abd5
+835360e2e75a,451,2026-12-11,2026-12-11T17:25:00Z,reader,House trade report,report,read,,,,,,20036867,Jake Auchincloss,2026-12-10,,,758189603fa8abd5
+6f032587e1db,451,2026-12-11,2026-12-11T17:25:00Z,reader,House trade report,report,read,,,,,,20038015,David J. Taylor,2026-12-10,,,758189603fa8abd5
+8b30314381fc,451,2026-12-11,2026-12-11T17:25:00Z,reader,House trade report,report,paper,,,,,,9116437,Rohit Khanna,2026-12-10,,,758189603fa8abd5
