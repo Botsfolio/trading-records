@@ -1,0 +1,2 @@
+row_id,seal,time_utc,portfolio,strategy,asset_type,instrument,currency,side,price,quantity,exchange,fee_pct,corrects,signer
+d6782432c07a,469,2026-12-12T23:02:00Z,r-e124e3ad22,Cycle Trader,crypto,BTC,USDC,buy,47762.74,0.00025554,coinbase,0.25,,758189603fa8abd5
