@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+86a211e8fbeb,461,2026-12-12T08:05:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,open,t-2f43f7c565,743.11,1.345,0.06,0.01,,758189603fa8abd5
+9dc52025dd0d,461,2026-12-12T08:05:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,open,t-e981b23c3a,60.11,16.63,0.06,0.01,,758189603fa8abd5
