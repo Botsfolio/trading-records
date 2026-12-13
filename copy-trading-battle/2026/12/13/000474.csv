@@ -1,0 +1,35 @@
+row_id,seal,close_day,time_utc,player,name,kind,round,rank,trader_url,picked_ret30_pct,profit_share_pct,instrument,side,price,quantity,value_usd,fees_usd,pnl_usd,balance_usd,day_return,corrects,signer
+119987918e7d,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,3,https://www.binance.com/en/copy-trading/lead-details/5324565621480218113,,,,,,,,,0,1279.92,0,,758189603fa8abd5
+b146031b965d,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,4,https://www.binance.com/en/copy-trading/lead-details/5332067842563776256,,,,,,,,,-1447.14,11569.19,-0.12508607,,758189603fa8abd5
+269e5a91a49d,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,8,https://www.binance.com/en/copy-trading/lead-details/5314358031811366145,,,,,,,,,317.95,10671.16,0.02979537,,758189603fa8abd5
+7303e2f16280,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,1,https://www.binance.com/en/copy-trading/lead-details/5325116132822474240,,,,,,,,,-1126.59,30425.83,-0.03702748,,758189603fa8abd5
+35d32c70d188,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,6,https://www.binance.com/en/copy-trading/lead-details/5300231732463629056,,,,,,,,,295.83,13344.12,0.02216918,,758189603fa8abd5
+c830561cd47f,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,7,https://www.binance.com/en/copy-trading/lead-details/5340699084960865024,,,,,,,,,-0.52,5709.81,-0.00009177,,758189603fa8abd5
+0eb6fa4e5bc5,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,9,https://www.binance.com/en/copy-trading/lead-details/5255472941337985280,,,,,,,,,-153.39,18111.54,-0.00846932,,758189603fa8abd5
+9705e4de842b,474,2026-12-12,,binance,Copying Binance's top 10,pick_day,2,10,https://www.binance.com/en/copy-trading/lead-details/5290945173333838593,,,,,,,,,0,3005.97,0,,758189603fa8abd5
+5ed981efe4e6,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,7,https://app.hyperliquid.xyz/vaults/0xffce2c2d59f30f26ba8b4b1c980480f12a245047,,,,,,,,,-360.9,13979.08,-0.02581712,,758189603fa8abd5
+05469a104f28,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,8,https://app.hyperliquid.xyz/vaults/0x32f739e8acf185ca4b117070babbf66c14c8238f,,,,,,,,,-49.74,21246.91,-0.00234092,,758189603fa8abd5
+49e2b62cc5d5,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,9,https://app.hyperliquid.xyz/vaults/0x5661a070eb13c7c55ac3210b2447d4bea426cbf5,,,,,,,,,-388.59,1879977.47,-0.0002067,,758189603fa8abd5
+ba330864901c,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,10,https://app.hyperliquid.xyz/vaults/0x6c0ce3f9ef94a038a6f13daf4a88fc3c93da8800,,,,,,,,,0,16347.35,0,,758189603fa8abd5
+8c06edf4d642,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,1,https://app.hyperliquid.xyz/vaults/0x7d97f7cb48ecc966d75a746b811ca93f1fd6e7ef,,,,,,,,,-8585.26,263096.39,-0.03263163,,758189603fa8abd5
+9d55230ad747,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,2,https://app.hyperliquid.xyz/vaults/0xa7f152a5f79bb5483c079610203d8fc03fd77c8e,,,,,,,,,462.15,202216.37,0.00228543,,758189603fa8abd5
+082c2065cbb8,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,3,https://app.hyperliquid.xyz/vaults/0x08e0f532b2940fb10683d80a8d7034fbce5a3aff,,,,,,,,,-40.26,20066.45,-0.00200643,,758189603fa8abd5
+be97e6ba5346,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,-32057.16,1737965.3,-0.01844522,,758189603fa8abd5
+dc9c96f279e8,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,5,https://app.hyperliquid.xyz/vaults/0x8981f57f17d5fb2679dacbb8b7745651de961474,,,,,,,,,-123.93,20567.01,-0.00602581,,758189603fa8abd5
+a3733fba4a46,474,2026-12-12,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,6,https://app.hyperliquid.xyz/vaults/0xae8da1fcab050318c5c1f015cb8f9a510d0e3254,,,,,,,,,0.98,65924.26,0.00001491,,758189603fa8abd5
+6e550977e32e,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,2,https://www.okx.com/copy-trading/account/C09B95C6F6477540?tab=swap,,,,,,,,,0,508152.76,0,,758189603fa8abd5
+d02ca4fd5b97,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,3,https://www.okx.com/copy-trading/account/890590855323813400?tab=swap,,,,,,,,,15639,130537.7,0.11980448,,758189603fa8abd5
+8bd05289fce6,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,4,https://www.okx.com/copy-trading/account/81BF1BF3D18DA13F?tab=swap,,,,,,,,,10089.63,293128.85,0.03442046,,758189603fa8abd5
+313146f42b4e,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,5,https://www.okx.com/copy-trading/account/757CC8A7D7FAC010?tab=swap,,,,,,,,,-5107.69,239107.7,-0.02136145,,758189603fa8abd5
+89b4f9c1a033,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,6,https://www.okx.com/copy-trading/account/811997770117827919?tab=swap,,,,,,,,,0,280657.32,0,,758189603fa8abd5
+8e7b6fe2795d,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,7,https://www.okx.com/copy-trading/account/792427085649551867?tab=swap,,,,,,,,,-630.07,123888.05,-0.00508582,,758189603fa8abd5
+294b72c176fb,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,8,https://www.okx.com/copy-trading/account/0E59266AC1409761?tab=swap,,,,,,,,,-2030.04,395165.3,-0.00513719,,758189603fa8abd5
+ccc0b73e7e8b,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,1,https://www.okx.com/copy-trading/account/89CB0185A6F9BB72?tab=swap,,,,,,,,,-13215.54,317237.89,-0.04165815,,758189603fa8abd5
+ab932be5b9e5,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,9,https://www.okx.com/copy-trading/account/55602C91445B3CCA?tab=swap,,,,,,,,,4414.24,94352.05,0.04678475,,758189603fa8abd5
+910e8fc30e89,474,2026-12-12,,okx,Copying OKX's top 10,pick_day,2,10,https://www.okx.com/copy-trading/account/7E27C9B14BB5D378?tab=swap,,,,,,,,,13207.49,72093.67,0.18319899,,758189603fa8abd5
+f425abd7f889,474,2026-12-12,2026-12-12,botsfolio,Botsfolio AI: bitcoin and ether,close,,,,,,,,,,44902.1,99.9,,,,,758189603fa8abd5
+c9fa19a27f36,474,2026-12-12,2026-12-12,botsfolio_alts,Botsfolio AI: altcoins,close,,,,,,,,,,48334.78,51.9,,,,,758189603fa8abd5
+61b205c8aa10,474,2026-12-12,2026-12-13T00:00:00Z,binance,Copying Binance's top 10,close,,,,,,,,,,16047.02,,,,,,758189603fa8abd5
+d0f3f9534185,474,2026-12-12,2026-12-13T00:00:00Z,hold,Holding,close,,,,,,,,,,31787.25,,,,,,758189603fa8abd5
+bd98b4886b78,474,2026-12-12,2026-12-13T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46334.89,,,,,,758189603fa8abd5
+038fb400a2d4,474,2026-12-12,2026-12-13T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,43324.87,,,,,,758189603fa8abd5
