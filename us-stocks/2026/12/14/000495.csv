@@ -1,0 +1,13 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+748333a39c32,495,2026-12-14,2026-12-14T17:30:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,sell,26370.25,1,52740.5,1.25,,,short,,758189603fa8abd5
+3dc35f9deae9,495,2026-12-14,2026-12-14T17:30:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,sell,26370.25,1,52740.5,1.25,,,short,,758189603fa8abd5
+5f3d2bf10ea5,495,2026-12-14,2026-12-14T17:30:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,sell,26370.25,1,52740.5,1.25,,,short,,758189603fa8abd5
+bb7d81fd1e6a,495,2026-12-14,2026-12-14T17:30:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,sell,635.18,103,65423.54,0.8755,,,short,,758189603fa8abd5
+5b41079dad7b,495,2026-12-14,2026-12-14T17:30:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:SQQQ,USD,buy,48.65,1440,70056,12.24,,,,,758189603fa8abd5
+5979604842ce,495,2026-12-14,2026-12-14T17:30:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,sell,635.18,400,254072,3.4,,,short,,758189603fa8abd5
+df4449eab83a,495,2026-12-14,2026-12-14T18:00:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,buy,26408.75,1,52817.5,1.25,,,cover,,758189603fa8abd5
+e27f0a0f8a08,495,2026-12-14,2026-12-14T18:00:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,buy,26408.75,1,52817.5,1.25,,,cover,,758189603fa8abd5
+d831a3645257,495,2026-12-14,2026-12-14T18:00:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,buy,26408.75,1,52817.5,1.25,,,cover,,758189603fa8abd5
+ebb76a77da47,495,2026-12-14,2026-12-14T18:00:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,buy,636.02,103,65510.06,0.8755,,,cover,,758189603fa8abd5
+da17b09e4416,495,2026-12-14,2026-12-14T18:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:SQQQ,USD,sell,48.4601,1440,69782.54,12.24,,,,,758189603fa8abd5
+b5f607c8b505,495,2026-12-14,2026-12-14T18:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,buy,636.02,400,254408,3.4,,,cover,,758189603fa8abd5
