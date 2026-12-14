@@ -1,0 +1,4 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_krw,fee_krw,tax_krw,hold_value_krw,note,corrects,signer
+a0bd4bf4c74e,487,2026-12-14,2026-12-14T06:30:00Z,korea-200,Korea 200,close,etf,KRX:102110,KRW,,,,9912991,,,9419060.05,,,758189603fa8abd5
+2655c44917aa,487,2026-12-14,2026-12-14T06:30:00Z,korea-tech,Korea Tech,close,etf,KRX:139260,KRW,,,,9938265,,,9369290.15,,,758189603fa8abd5
+e86e20bb7ff9,487,2026-12-14,2026-12-14T06:30:00Z,korea-top-10,Korea Top 10,close,etf,KRX:292150,KRW,,,,9910156,,,9511024.18,,,758189603fa8abd5
