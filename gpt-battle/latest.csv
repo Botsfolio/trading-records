@@ -271,3 +271,9 @@ b59fe195d102,457,2026-12-11,2026-12-12T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,
 e4908dee090c,471,2026-12-12,2026-12-13T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,47852.3,,,,,,,,,758189603fa8abd5
 0631b522325b,471,2026-12-12,2026-12-13T00:38:07Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins remain below declining 20- and 50-day averages. Today's modest rebound has not cleared recent recovery highs, so wait for stronger reversal evidence before re-entering.",,291f9b3159c90525fcff2945a42372e138e1c5b25d33240424221248498fe6c1,,758189603fa8abd5
 7e5cd933f2fd,471,2026-12-12,2026-12-13T00:38:08Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,Stayed in cash. Today's low-volume gains do not confirm a reversal of the broader downtrend.,,1766a4799b454244d860ec809755321721b8cf10480735e630c89b1d729ff773,,758189603fa8abd5
+b1c1c249cff4,482,2026-12-13,2026-12-13,botsfolio_ai,Botsfolio AI,close,,,,,45163.61,,,,,,,,,758189603fa8abd5
+99ef900422bc,482,2026-12-13,2026-12-13,hold,Holding BTC and ETH,close,,,,,31522.35,,,,,,,,,758189603fa8abd5
+28b3938df818,482,2026-12-13,2026-12-14T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+35e013ca8a39,482,2026-12-13,2026-12-14T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,47852.3,,,,,,,,,758189603fa8abd5
+74edd7782631,482,2026-12-13,2026-12-14T00:38:04Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins are below declining 20- and 50-day averages. Neither has cleared its recent rebound high, so wait for stronger recovery evidence before re-entering.",,239440caf09c0f92c769a7033267a27c4c1fa7203f22420cc38be82a879922c4,,758189603fa8abd5
+ceebc5a99a57,482,2026-12-13,2026-12-14T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Neither coin has reclaimed its December 9 rebound high, so the broader downtrend remains the stronger signal.",,245ee4219cf66c8f3b7c425c085cef06cbebd30890cb4f0320dff6164a9e237f,,758189603fa8abd5
