@@ -1,0 +1,3 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+cb0630cf9342,493,2026-12-14,2026-12-14T16:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,sell,47,1105.238963,51946.23,9.3945,,,,,,758189603fa8abd5
+61d1b4383df9,493,2026-12-14,2026-12-14T16:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,645.505,320.011616,206569.1,2.7201,,,,,,758189603fa8abd5
