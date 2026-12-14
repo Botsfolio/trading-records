@@ -1525,3 +1525,8 @@ ec391e2a90fa,476,2026-12-13T09:05:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-
 aa84556a601b,478,2026-12-13T12:07:00Z,Break And Retest (short),s-70e43077a2,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,12h,short,open,t-324cc671bb,57.48,9.58562166,0.06,0.01,,758189603fa8abd5
 2026fd9151fd,479,2026-12-13T13:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-369eb821d4,61.1,16.36,0.06,0.01,,758189603fa8abd5
 cb7f01bf155a,480,2026-12-13T21:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-369eb821d4,61.8909881174,16.36,0.06,0.01,,758189603fa8abd5
+fa3399297a7d,484,2026-12-14T03:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-9bf27b48e5,712.4607589755,1.347,0.06,0.01,,758189603fa8abd5
+49336773cded,484,2026-12-14T03:00:00Z,Order Block,s-81459a5e97,Botsfolio,user,a-4ca7057cd4,ZEC,1h,long,close,t-bb49311160,712.4226976119,0.134,0.06,0.01,,758189603fa8abd5
+e76079c17978,484,2026-12-14T03:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-337d8a5d25,718.52,1.391,0.06,0.01,,758189603fa8abd5
+d66f4a676bf9,484,2026-12-14T03:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-8c70ab91b2,718.52,1.391,0.06,0.01,,758189603fa8abd5
+9efc9f73913b,484,2026-12-14T03:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-ae858e9e1c,718.52,0.139,0.06,0.01,,758189603fa8abd5
