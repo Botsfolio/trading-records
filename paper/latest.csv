@@ -1,11 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-19a8359cf612,72,2026-11-12T13:08:00Z,user_paper,u-c80dd6c55a,,,crypto,BTC,USD,sell,72559.434999999998,0.01040246,0.06,0.01,,758189603fa8abd5
-19d48a80df70,72,2026-11-12T13:08:00Z,botsfolio_ai,Crypto Cycle Trader,https://botsfolio.com/crypto/watch/botsfolio-ai/portfolio/crypto-cycle-trader,,crypto,BTC,USD,sell,72559.434999999998,0.00416933,0.1,0,,758189603fa8abd5
-20872fe080b7,72,2026-11-12T13:08:00Z,user_paper,u-9f28a4cfa8,,,crypto,FET,USD,sell,0.143485,90.2011906,0.06,0.01,,758189603fa8abd5
-20aaf114f45b,72,2026-11-12T13:08:00Z,user_paper,u-791db2f10e,,,crypto,BTC,USD,sell,72559.434999999998,0.00683288,0.06,0.01,,758189603fa8abd5
-20ea9fc58e4a,72,2026-11-12T13:08:00Z,user_paper,u-39f574d9f8,,,crypto,BTC,USD,sell,72559.434999999998,0.00359655,0.06,0.01,,758189603fa8abd5
-253bd9a44b87,72,2026-11-12T13:08:00Z,user_paper,u-942972935e,,,crypto,BTC,USD,sell,72559.434999999998,0.00334027,0.06,0.01,,758189603fa8abd5
-256fd61acde7,72,2026-11-12T13:08:00Z,user_paper,u-32be9e529c,,,crypto,BTC,USD,sell,72559.434999999998,0.00341401,0.06,0.01,,758189603fa8abd5
 26b29143ce0e,72,2026-11-12T13:08:00Z,user_paper,u-98c6345d50,,,crypto,BTC,USD,sell,72559.434999999998,0.00133919,0.06,0.01,,758189603fa8abd5
 26d903706d9e,72,2026-11-12T13:08:00Z,user_paper,u-c79321470c,,,crypto,BTC,USD,sell,72559.434999999998,0.00027247,0.06,0.01,,758189603fa8abd5
 2d1448c04a95,72,2026-11-12T13:08:00Z,user_paper,u-747753b998,,,crypto,BTC,USD,sell,72559.434999999998,0.00150192,0.06,0.01,,758189603fa8abd5
@@ -499,3 +492,10 @@ d620f42cef3f,467,2026-12-12,user_paper,u-4d67868cba,,Cycle Trader,crypto,BTC,USD
 fa667bde8f0d,467,2026-12-12,user_paper,u-4d67868cba,,Cycle Trader,crypto,ETH,USD,buy,1462.69,1.28098743,0.06,0.01,,758189603fa8abd5
 4b5a1c5fa73b,480,2026-12-13,user_paper,u-0003fef707,,Cycle Trader,crypto,BTC,USD,buy,47935.43,0.03908774,0.06,0.01,,758189603fa8abd5
 844a90dafea1,480,2026-12-13,user_paper,u-0003fef707,,Cycle Trader,crypto,ETH,USD,buy,1476.81,1.26873972,0.06,0.01,,758189603fa8abd5
+52bedc7f4496,497,2026-12-14,user_paper,u-b0354d5d02,,Cycle Trader,crypto,STRK,USD,buy,0.0409,65.91654513,0.06,0.01,,758189603fa8abd5
+64b5afcf532b,497,2026-12-14,user_paper,u-1aea0a50c0,,Cycle Trader,crypto,PEPE,USD,buy,0.00000354,25030098.08143045,0.06,0.01,,758189603fa8abd5
+68e81b5deb7b,497,2026-12-14,user_paper,u-ca53bc8c1c,,Cycle Trader,crypto,PEPE,USD,buy,0.00000354,2352401.1299435,0.06,0.01,,758189603fa8abd5
+8875ada194b4,497,2026-12-14,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/memecoin-trend-rider,Trend Rider,crypto,PEPE,USD,buy,0.00000354,78914537.29620752,0.1,0,,758189603fa8abd5
+db5c6234b0c5,497,2026-12-14,user_paper,u-9f28a4cfa8,,Cycle Trader,crypto,PEPE,USD,buy,0.00000354,9919831.06463667,0.06,0.01,,758189603fa8abd5
+eb2c0f4f9039,497,2026-12-14,user_paper,u-cb0b3b62a6,,Trend Rider,crypto,PEPE,USD,buy,0.00000354,2380759.4555128,0.06,0.01,,758189603fa8abd5
+70b3635fa21e,497,2026-12-14T20:48:00Z,user_paper,u-b0354d5d02,,Cycle Trader,crypto,STRK,USD,sell,0.04067,65.91654513,0.06,0.01,,758189603fa8abd5
