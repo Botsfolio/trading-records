@@ -2514,3 +2514,21 @@ f922135cf6f4,498,2026-12-14,2026-12-14T21:00:00Z,qqq,Nasdaq-100,close,,,,,48248.
 f4c7113d963c,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,read,,,,,,20037936,Jonathan Jackson,2026-12-14,,,758189603fa8abd5
 be06c90ed8c0,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20037982,Suzan K. DelBene,2026-12-14,,,758189603fa8abd5
 0ae22f5aaca5,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20038041,Rudy C. Yakym,2026-12-14,,,758189603fa8abd5
+393954f56c4f,518,2026-12-15,2026-12-15T20:50:00Z,duo25x,Botsfolio AI: US Duo 2.5x,trade,UPRO,sell,103.61,26.572087,2753.13,1.3766,,,,,,758189603fa8abd5
+1e36c629da2a,518,2026-12-15,2026-12-15T20:50:00Z,duo25x,Botsfolio AI: US Duo 2.5x,trade,BIL,buy,91.525,30.582969,2799.11,1.3995,,,,,,758189603fa8abd5
+0b0a76ce4d36,518,2026-12-15,2026-12-15T20:50:00Z,duo2x,Botsfolio AI: US Duo 2x,trade,SSO,sell,55.67,55.620546,3096.4,1.5482,,,,,,758189603fa8abd5
+9bf1f12bc54f,518,2026-12-15,2026-12-15T20:50:00Z,duo2x,Botsfolio AI: US Duo 2x,trade,BIL,buy,91.525,33.572762,3072.75,1.5364,,,,,,758189603fa8abd5
+7e90b1adfd58,518,2026-12-15,2026-12-15T21:00:00Z,best,Best traders,close,,,,,47003.42,,,,,,,758189603fa8abd5
+843371e26da5,518,2026-12-15,2026-12-15T21:00:00Z,big,Big bets,close,,,,,47609.87,,,,,,,758189603fa8abd5
+0b6b71a7d247,518,2026-12-15,2026-12-15T21:00:00Z,clusters,Cluster buys,close,,,,,47805.79,,,,,,,758189603fa8abd5
+cf1797352201,518,2026-12-15,2026-12-15T21:00:00Z,committee,Committee link,close,,,,,47903.58,,,,,,,758189603fa8abd5
+7a018fdb0c61,518,2026-12-15,2026-12-15T21:00:00Z,dip,Dip buys,close,,,,,47559.09,,,,,,,758189603fa8abd5
+8fa24c9032ad,518,2026-12-15,2026-12-15T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,close,,,,,49601.28,,,,,,,758189603fa8abd5
+11a12d5f21a0,518,2026-12-15,2026-12-15T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,close,,,,,49692.49,,,,,,,758189603fa8abd5
+51f37a808760,518,2026-12-15,2026-12-15T21:00:00Z,everyone,Copy everyone,close,,,,,47375.28,,,,,,,758189603fa8abd5
+1f455b172057,518,2026-12-15,2026-12-15T21:00:00Z,gop,GOP (Republicans' trades),close,,,,,47029.54,,,,,,,758189603fa8abd5
+e9f87aad7566,518,2026-12-15,2026-12-15T21:00:00Z,nanc,NANC (Democrats' trades),close,,,,,47064.25,,,,,,,758189603fa8abd5
+c8d300d71644,518,2026-12-15,2026-12-15T21:00:00Z,qqq,Nasdaq-100,close,,,,,47845.92,,,,,,,758189603fa8abd5
+279ed9f62a3d,518,2026-12-15,2026-12-15T21:00:00Z,spy,S&P 500,close,,,,,47263.07,,,,,,,758189603fa8abd5
+ff491fe4da30,518,2026-12-15,2026-12-15T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50511.67,,,,,,,758189603fa8abd5
+be070aac8a29,518,2026-12-15,2026-12-15T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50747.94,,,,,,,758189603fa8abd5
