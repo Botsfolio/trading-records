@@ -1,0 +1,3 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+78d296d3c40a,508,2026-12-15T12:00:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user,a-a08f4dd02e,BTC,6h,long,close,t-2a1aacf8f3,44851.8259390476,0.021,0.06,0.01,,758189603fa8abd5
+456f852170cd,508,2026-12-15T12:05:00Z,Breaker Block,s-b258392aaf,Botsfolio,user,a-9c7ec1637e,HYPE,4h,short,open,t-3450e08815,60.99,14.23,0.06,0.01,,758189603fa8abd5
