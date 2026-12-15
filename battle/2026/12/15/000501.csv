@@ -1,0 +1,9 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+d112764db7d9,501,2026-12-14,2026-12-14T22:30:00Z,claude_fable,claude-fable-5-1,trade,ETH,sell,1389.86,3.09339572,4299.39,,,,,,,,,758189603fa8abd5
+a284fe5f393b,501,2026-12-14,2026-12-14T22:30:00Z,claude_opus,claude-opus-5-5,trade,ETH,sell,1394.86,2.91839655,4070.75,,,,,,,,,758189603fa8abd5
+fd081825b49a,501,2026-12-14,2026-12-14T22:45:00Z,claude_fable,claude-fable-5-1,trade,BTC,sell,45495.45,0.09253001,4209.69,,,,,,,,,758189603fa8abd5
+91862e618de2,501,2026-12-14,2026-12-14T22:45:00Z,claude_opus,claude-opus-5-5,trade,BTC,sell,45495.45,0.09050939,4117.77,,,,,,,,,758189603fa8abd5
+98da434e4209,501,2026-12-14,2026-12-15T00:00:00Z,claude_fable,claude-fable-5-1,close,,,,,43641.17,,,,,,,,,758189603fa8abd5
+433740703fa3,501,2026-12-14,2026-12-15T00:00:00Z,claude_opus,claude-opus-5-5,close,,,,,42710.12,,,,,,,,,758189603fa8abd5
+c79f90d760f1,501,2026-12-14,2026-12-15T00:38:01Z,claude_fable,claude-fable-5-1,decision,,,,,,0,0,,,"Both stops fired today as BTC and ETH broke below the post-crash base lows on rising volume and closed near their lows, so I stay fully in cash. I re-enter only on a daily close back above the 12/9 highs (~51.1k / 1,541) or a fresh capitulation candle that closes well off its low, as the 12/5 low (40.8k / 1,242) retest is now the likely next stop.",,fe529bcca672d2c578751d1505a240ddfbdd94281691be69c65d00e938a20015,,758189603fa8abd5
+5eae7cf18418,501,2026-12-14,2026-12-15T00:38:02Z,claude_opus,claude-opus-5-5,decision,,,,,,0,0,,,"Both stops were hit as BTC and ETH broke below their post-crash ranges and closed near the day's lows, so I'm fully in cash. I'll wait for a clear higher low or a reclaim of the range before buying again.",,cce82134a215423c0a9ef79a1df5d0c6491de132952608802b608ff71f68ee48,,758189603fa8abd5

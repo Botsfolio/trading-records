@@ -1,0 +1,7 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+ade7ba07c40f,501,2026-12-14,2026-12-14,botsfolio_ai,Botsfolio AI,close,,,,,44214.82,,,,,,,,,758189603fa8abd5
+0b2d61e1398a,501,2026-12-14,2026-12-14,hold,Holding BTC and ETH,close,,,,,29978.01,,,,,,,,,758189603fa8abd5
+0328b5ec3d6d,501,2026-12-14,2026-12-15T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+f99aa8da3a0c,501,2026-12-14,2026-12-15T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,47852.3,,,,,,,,,758189603fa8abd5
+e1cbf3f42c57,501,2026-12-14,2026-12-15T00:38:04Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: today's sharp declines weakened the rebound, and both coins remain below declining 20- and 50-day averages. Wait for sustained recovery evidence before re-entering.",,f82a31691ca47b80a0e038627e1d3e25f8f254f0478400498920abc831b0c1bd,,758189603fa8abd5
+947337d935e4,501,2026-12-14,2026-12-15T00:38:05Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0,,,"Stayed in cash. Both coins fell sharply today, and the broader downtrend remains intact.",,818aa8444fc99dc60c70a6738a58321a02405ad6d3d1ac903d4980430493362b,,758189603fa8abd5
