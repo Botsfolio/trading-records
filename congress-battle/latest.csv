@@ -2509,3 +2509,8 @@ f922135cf6f4,498,2026-12-14,2026-12-14T21:00:00Z,qqq,Nasdaq-100,close,,,,,48248.
 2b3773e79b1a,498,2026-12-14,2026-12-14T21:00:00Z,spy,S&P 500,close,,,,,47871.21,,,,,,,758189603fa8abd5
 65be45e5344c,498,2026-12-14,2026-12-14T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50511.67,,,,,,,758189603fa8abd5
 7ec0125b7dd2,498,2026-12-14,2026-12-14T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50747.94,,,,,,,758189603fa8abd5
+1e8e2d867083,513,2026-12-15,2026-12-15T16:25:00Z,reader,House member's purchase,purchase,PANW,buy,,,,,20037936,Jonathan Jackson,2026-12-14,50001,,758189603fa8abd5
+705b6f4b6b05,513,2026-12-15,2026-12-15T16:25:00Z,reader,House member's purchase,purchase,PANW,buy,,,,,20037936,Jonathan Jackson,2026-12-14,15001,,758189603fa8abd5
+f4c7113d963c,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,read,,,,,,20037936,Jonathan Jackson,2026-12-14,,,758189603fa8abd5
+be06c90ed8c0,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20037982,Suzan K. DelBene,2026-12-14,,,758189603fa8abd5
+0ae22f5aaca5,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20038041,Rudy C. Yakym,2026-12-14,,,758189603fa8abd5

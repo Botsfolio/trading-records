@@ -1,0 +1,6 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+1e8e2d867083,513,2026-12-15,2026-12-15T16:25:00Z,reader,House member's purchase,purchase,PANW,buy,,,,,20037936,Jonathan Jackson,2026-12-14,50001,,758189603fa8abd5
+705b6f4b6b05,513,2026-12-15,2026-12-15T16:25:00Z,reader,House member's purchase,purchase,PANW,buy,,,,,20037936,Jonathan Jackson,2026-12-14,15001,,758189603fa8abd5
+f4c7113d963c,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,read,,,,,,20037936,Jonathan Jackson,2026-12-14,,,758189603fa8abd5
+be06c90ed8c0,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20037982,Suzan K. DelBene,2026-12-14,,,758189603fa8abd5
+0ae22f5aaca5,513,2026-12-15,2026-12-15T16:25:00Z,reader,House trade report,report,empty,,,,,,20038041,Rudy C. Yakym,2026-12-14,,,758189603fa8abd5
