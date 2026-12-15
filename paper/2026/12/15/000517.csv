@@ -1,0 +1,23 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+00023da2c390,517,2026-12-15,user_paper,u-e5fbbcac35,,Cycle Trader,crypto,HYPE,USD,buy,63.86,1.65540065,0.06,0.01,,758189603fa8abd5
+201e61356856,517,2026-12-15,user_paper,u-e14f42fce3,,Cycle Trader,crypto,DRV,USD,buy,0.30839,43.70984868,0.06,0.01,,758189603fa8abd5
+2a710fc9e53d,517,2026-12-15,user_paper,u-77935d2cc6,,Cycle Trader,crypto,HYPE,USD,buy,63.86,8.69349619,0.06,0.01,,758189603fa8abd5
+3a7fe941e1e4,517,2026-12-15,user_paper,u-1aea0a50c0,,Cycle Trader,crypto,PEPE,USD,buy,0.00000349,16801157.55563053,0.06,0.01,,758189603fa8abd5
+4cad929c3917,517,2026-12-15,user_paper,u-316028f1e4,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.2173374,0.06,0.01,,758189603fa8abd5
+585eb5020ace,517,2026-12-15,user_paper,u-629f6b03d9,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.10004834,0.06,0.01,,758189603fa8abd5
+62e2d97d3def,517,2026-12-15,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/memecoin-trend-rider,Trend Rider,crypto,PEPE,USD,buy,0.00000349,52965347.25318485,0.1,0,,758189603fa8abd5
+67528e1ff644,517,2026-12-15,user_paper,u-1e05c9c96d,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.28683617,0.06,0.01,,758189603fa8abd5
+74ebe7395308,517,2026-12-15,user_paper,u-ca53bc8c1c,,Cycle Trader,crypto,PEPE,USD,buy,0.00000349,1579021.46006954,0.06,0.01,,758189603fa8abd5
+75730aeb1b23,517,2026-12-15,user_paper,u-006ec24d62,,Cycle Trader,crypto,HYPE,USD,buy,63.86,1.08668702,0.06,0.01,,758189603fa8abd5
+87b6e93a7b5f,517,2026-12-15,user_paper,u-70c6551eb7,,Cycle Trader,crypto,HYPE,USD,buy,63.86,1.24192803,0.06,0.01,,758189603fa8abd5
+8cd3a8d0813c,517,2026-12-15,user_paper,u-9f28a4cfa8,,Cycle Trader,crypto,PEPE,USD,buy,0.00000349,6658569.37915259,0.06,0.01,,758189603fa8abd5
+98250e567759,517,2026-12-15,user_paper,u-4b529a974e,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.2173374,0.06,0.01,,758189603fa8abd5
+9ed630637b40,517,2026-12-15,user_paper,u-6efcd5de77,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.08693496,0.06,0.01,,758189603fa8abd5
+a0f49456d843,517,2026-12-15,user_paper,u-7bc5dbca84,,Cycle Trader,crypto,HYPE,USD,buy,63.86,1.05343638,0.06,0.01,,758189603fa8abd5
+a483ce9f21bd,517,2026-12-15,user_paper,u-e5675c5529,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.1086687,0.06,0.01,,758189603fa8abd5
+aacbf46fd524,517,2026-12-15,user_paper,u-e3d30d8659,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.08693496,0.06,0.01,,758189603fa8abd5
+acaba8430637,517,2026-12-15,user_paper,u-b0354d5d02,,Cycle Trader,crypto,STRK,USD,buy,0.04392,61.36010913,0.06,0.01,,758189603fa8abd5
+d5d227b015c0,517,2026-12-15,user_paper,u-320c8c5b3f,,Cycle Trader,crypto,HYPE,USD,buy,63.86,0.09649781,0.06,0.01,,758189603fa8abd5
+e84103d19251,517,2026-12-15,user_paper,u-59b1e0fa56,,Cycle Trader,crypto,HYPE,USD,buy,63.86,10.86687024,0.06,0.01,,758189603fa8abd5
+ee7634367ccd,517,2026-12-15,user_paper,u-c729de41d7,,Cycle Trader,crypto,HYPE,USD,buy,63.86,1.08668702,0.06,0.01,,758189603fa8abd5
+fd6836decc27,517,2026-12-15,user_paper,u-cb0b3b62a6,,Trend Rider,crypto,PEPE,USD,buy,0.00000349,1598056.65099662,0.06,0.01,,758189603fa8abd5
