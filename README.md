@@ -97,13 +97,20 @@ Six players each start with $50,000 at the November 2, 2026 daily close: Botsfol
 
 Each row's `kind`:
 
-- `close`: a player's value after the close, in `value_usd`. Botsfolio AI's values are after Botsfolio's fee, and `fees_usd` is that fee so far. A close counts once every player has that day, as on the battle page. Binance and OKX days end at 16:00 UTC.
+- `close`: a player's value after the close, in `value_usd`. Botsfolio AI's values are after Botsfolio's fee, and `fees_usd` is that fee so far. A close counts once every player has that day and every copier's picks have it settled, as on the battle page. OKX days end at 16:00 UTC; Binance's and Hyperliquid's at 00:00 UTC.
 - `start`: what each Botsfolio AI player held at the start close: each coin's `quantity` at that close's `price`, and its cash (`instrument` is `USD`). It is a public paper portfolio's own holding scaled to $50,000, and its trades are that portfolio's trades scaled by the same factor.
 - `trade`: a Botsfolio AI fill after the start. `price` includes the portfolio's slippage. Botsfolio AI's trades show what it did, never why, and its same-time trades in one coin are one row.
 - `pick`: one trader a copier copies for one round: `round`, `rank`, `trader_url` (the trader's public page on its platform), `picked_ret30_pct` (its 30-day return when picked) and `profit_share_pct` (the share of gains the trader takes).
-- `pick_day`: one pick's day as the battle counted it: `pnl_usd` (the trader's profit that day), `balance_usd` (the balance it started the day with) and `day_return` (the first over the second; a gain above 200% is bad data and counts as 0, a loss never counts as more than -100%). A copier's value is its money split equally across its picks, each grown by its daily returns, less the trader's share of that pick's gain in the round.
+- `pick_day`: one pick's settled day: `pnl_usd` (the trader's profit that day), `balance_usd` (the balance it started the day with) and `day_return` (the first over the second; a gain above 200% is bad data and counts as 0, a loss never counts as more than -100%). Both 0 is a day the platform gave no settled figure for, counted as flat. A copier's value is its money split equally across its picks, each grown by its daily returns, less the trader's share of that pick's gain in the round. A round's money goes in on the first day that began no more than two hours before its picks were taken. A day already under way when they were picked doesn't count; its `pick_day` rows are only listed. Round 2 was picked at 00:40 UTC on December 4, so its money waited in cash on December 3 for every copier. On OKX it also waited through December 4, whose OKX day began at 16:00 UTC on December 3. A pick that closes stays where its last day left it.
 
-The first file covers every day from the start up to its seal. A copier's days are read again for a week after they happen, so a later reading can change one: if a value moves by more than 0.01%, a correction row replaces it.
+The first file covers every day from the start up to its seal. A copier's day goes into the file only once it has settled: two reads of it give the same figures, at least five hours apart and after the platform's wait (an hour after the day ends for OKX and Hyperliquid, 12 hours for Binance). A Binance read also has to match every day already settled. A settled day never changes. A day still unsettled three days after it ended goes in as having no figure.
+
+Correction of December 2026: one batch of correction rows went out with the switch to settled days. It replaced two things:
+
+- Binance pick days from November 3 that had been read while Binance's chart was a day or two behind, about half of them. Each had carried the day before's result. They now hold Binance's own figure for each date, read when its chart was in step.
+- Round 2's days that had begun before its picks were taken: December 3 for every copier and OKX's December 4. Their results were already in the 30-day returns the picks were chosen by. They no longer count.
+
+So every Binance close from November 3 moved once, as did every copier's close from December 3.
 
 ## Botsfolio AI vs GPT battle
 
