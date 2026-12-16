@@ -1,5 +1,5 @@
 {
-  "bitcoin_proof": "seals/000532.json.ots",
+  "bitcoin_proof": "seals/000533.json.ots",
   "how_to_verify": "https://botsfolio.com/track-record/verify",
   "newest_anchored": {
     "bitcoin_block": 980444,
@@ -9,10 +9,10 @@
     "seq": 530
   },
   "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
-  "seal": "seals/000532.json",
-  "seal_sha256": "d7f366745c11e9a3a6e5249179b4ab1075af9841169765d6d78da3925027ff00",
-  "sealed_at": "2026-12-16T19:20:09Z",
-  "seq": 532,
-  "signature": "seals/000532.json.sig",
+  "seal": "seals/000533.json",
+  "seal_sha256": "86bb7b14df85399f390b5e0b6c8223c1c5335adb5b2e6a5ba340841145456530",
+  "sealed_at": "2026-12-16T21:20:00Z",
+  "seq": 533,
+  "signature": "seals/000533.json.sig",
   "signer": "758189603fa8abd5"
 }

@@ -222,3 +222,15 @@ bb99e98f1298,518,2026-12-15,2026-12-15T21:00:00Z,us-nasdaq-futures-day-trader-3x
 653f64bfa2ff,518,2026-12-15,2026-12-15T21:00:00Z,us-tech-day-trader,US Tech Day Trader,close,etf,NASDAQ:QQQ,USD,,,,100483.2,,94819.6,94819.6,,,758189603fa8abd5
 43c4526c42e2,518,2026-12-15,2026-12-15T21:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,100955.8,,94819.6,94819.6,,,758189603fa8abd5
 2aeb983f82dc,518,2026-12-15,2026-12-15T21:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,101492.19,,94819.6,94819.6,,,758189603fa8abd5
+4fa6f110480a,533,2026-12-16,2026-12-16T20:30:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,buy,26631.75,1,53263.5,1.25,,,,,758189603fa8abd5
+46b449caef29,533,2026-12-16,2026-12-16T20:30:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,buy,26631.75,2,106527,2.5,,,,,758189603fa8abd5
+35356c56d3eb,533,2026-12-16,2026-12-16T20:30:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,buy,26631.75,2,106527,2.5,,,,,758189603fa8abd5
+0b7fb59ea6a0,533,2026-12-16,2026-12-16T20:30:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,buy,641.57,164,105217.48,1.394,,,,,758189603fa8abd5
+75cf864d8a73,533,2026-12-16,2026-12-16T20:30:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:TQQQ,USD,buy,46.0095,2257,103843.44,19.1845,,,,,758189603fa8abd5
+8607a6ae8486,533,2026-12-16,2026-12-16T20:30:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,buy,641.57,638,409321.66,5.423,,,,,758189603fa8abd5
+e9e173bbae7e,533,2026-12-16,2026-12-16T20:55:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,sell,26615.5,1,53231,1.25,,,,,758189603fa8abd5
+d052259587ae,533,2026-12-16,2026-12-16T20:55:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,sell,26615.5,2,106462,2.5,,,,,758189603fa8abd5
+fc2f5d494dcb,533,2026-12-16,2026-12-16T20:55:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,sell,26615.5,2,106462,2.5,,,,,758189603fa8abd5
+1439db2eb8fa,533,2026-12-16,2026-12-16T20:55:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,sell,641.24,164,105163.36,1.394,,,,,758189603fa8abd5
+341691173c71,533,2026-12-16,2026-12-16T20:55:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:TQQQ,USD,sell,45.95,2257,103709.15,19.1845,,,,,758189603fa8abd5
+b9fcbe9e1d0b,533,2026-12-16,2026-12-16T20:55:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,sell,641.24,638,409111.12,5.423,,,,,758189603fa8abd5

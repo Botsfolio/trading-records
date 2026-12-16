@@ -2557,3 +2557,7 @@ bcdec452f418,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,
 fd3643659cc7,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20037978,Josh Gottheimer,2026-12-15,,,758189603fa8abd5
 e85de1f96523,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20038026,Gilbert Cisneros,2026-12-15,,,758189603fa8abd5
 75b5a85b11dc,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20038054,William R. Timmons,2026-12-15,,,758189603fa8abd5
+442a3c875046,533,2026-12-16,2026-12-16T20:30:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,buy,46.0095,1129.25502,51956.46,9.5987,,,,,,758189603fa8abd5
+bbbb968153ca,533,2026-12-16,2026-12-16T20:30:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,buy,641.57,319.01158,204668.26,2.7116,,,,,,758189603fa8abd5
+e5631ef7c8e6,533,2026-12-16,2026-12-16T20:55:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,sell,45.95,1129.25502,51889.27,9.5987,,,,,,758189603fa8abd5
+cf418a1f598d,533,2026-12-16,2026-12-16T20:55:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,641.24,319.01158,204562.99,2.7116,,,,,,758189603fa8abd5
