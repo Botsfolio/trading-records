@@ -223,7 +223,7 @@ def check(root: Path, *, site_key: str | None = None, read_blocks: bool = True) 
     from cryptography.hazmat.primitives import serialization
 
     problems: list[str] = []
-    pem = (root / "public-key.pem").read_text()
+    pem = (root / "public-key.pem").read_text(encoding="utf-8")
     public = serialization.load_pem_public_key(pem.encode())
     signer = key_fingerprint(public.public_bytes(serialization.Encoding.Raw, serialization.PublicFormat.Raw))
     if site_key is not None and site_key.strip() != pem.strip():
@@ -245,7 +245,7 @@ def check(root: Path, *, site_key: str | None = None, read_blocks: bool = True) 
             problems.append(f"{name}: names a different key")
         previous = hashlib.sha256(raw).hexdigest()
         try:
-            public.verify(base64.b64decode((root / "seals" / f"{name}.sig").read_text()), raw)
+            public.verify(base64.b64decode((root / "seals" / f"{name}.sig").read_text(encoding="utf-8")), raw)
         except Exception:
             problems.append(f"{name}: the signature doesn't match")
         for f in seal.get("files", []):
@@ -280,7 +280,7 @@ def check(root: Path, *, site_key: str | None = None, read_blocks: bool = True) 
                  "ai-vs-grid-bots", "congress-battle"):
         latest = root / name / "latest.csv"
         if latest.exists():
-            for row in csv.DictReader(latest.read_text().splitlines()):
+            for row in csv.DictReader(latest.read_text(encoding="utf-8").splitlines()):
                 if not _same_row(sealed_rows.get(row["row_id"]), row):
                     problems.append(f"{name}/latest.csv: row {row['row_id']} isn't the sealed one")
     return {"problems": problems, "signer": signer, "seals": seals, "published": published, "held": held, "anchored": anchored,
@@ -304,7 +304,7 @@ def main() -> int:
 
     latest = root / "paper" / "latest.csv"
     if args.prices and latest.exists():
-        rows = [r for r in csv.DictReader(latest.read_text().splitlines()) if not r["corrects"]][-args.prices:]
+        rows = [r for r in csv.DictReader(latest.read_text(encoding="utf-8").splitlines()) if not r["corrects"]][-args.prices:]
         for row in rows:
             if (p := price_problem(row)) is not None:
                 problems.append(p)

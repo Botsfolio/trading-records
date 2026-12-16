@@ -3018,3 +3018,16 @@ d08fedf1a6a3,521,2026-12-15,2026-12-16T00:00:00Z,binance,Copying Binance's top 1
 dbd0c7cc7807,521,2026-12-15,2026-12-16T00:00:00Z,hold,Holding,close,,,,,,,,,,30404.66,,,,,,758189603fa8abd5
 fe5410ce22e7,521,2026-12-15,2026-12-16T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,47087.57,,,,,,758189603fa8abd5
 4dceb804142b,521,2026-12-15,2026-12-16T00:00:00Z,okx,Copying OKX's top 10,close,,,,,,,,,,40395.04,,,,,,758189603fa8abd5
+e9c7d3a1f8f2,524,2026-12-13,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,-9489.69,1699608.77,-0.00558345,12bb6d1820d0,758189603fa8abd5
+1a316a8067e2,524,2026-12-13,2026-12-14T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,46438.71,,,,,e4688eb77e55,758189603fa8abd5
+9e578276a086,524,2026-12-14,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,116535.41,1690237.56,0.06894617,1c6212dc7232,758189603fa8abd5
+aa1d2b150ec6,524,2026-12-14,2026-12-15T00:00:00Z,hyperliquid,Copying Hyperliquid's top 10,close,,,,,,,,,,47147.62,,,,,e4e909cf6dcd,758189603fa8abd5
+b2cc337f63ca,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,3,https://www.binance.com/en/copy-trading/lead-details/5324565621480218113,,,,,,,,,-52.64,1259.38,-0.04179822,,758189603fa8abd5
+34b9cba3bc0b,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,4,https://www.binance.com/en/copy-trading/lead-details/5332067842563776256,,,,,,,,,-8877.49,10180.23,-0.8720317,,758189603fa8abd5
+a56b1fab4e77,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,6,https://www.binance.com/en/copy-trading/lead-details/5300231732463629056,,,,,,,,,-102.3,13565.1,-0.00754107,,758189603fa8abd5
+a9dbaf66a3f1,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,7,https://www.binance.com/en/copy-trading/lead-details/5340699084960865024,,,,,,,,,-728.61,5601.86,-0.13006499,,758189603fa8abd5
+2c5342b2a7e9,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,8,https://www.binance.com/en/copy-trading/lead-details/5314358031811366145,,,,,,,,,390.85,19997.56,0.01954495,,758189603fa8abd5
+f4c50a63e8c9,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,9,https://www.binance.com/en/copy-trading/lead-details/5255472941337985280,,,,,,,,,-2069.24,14821.65,-0.13960939,,758189603fa8abd5
+b2b97265abcd,524,2026-12-15,,binance,Copying Binance's top 10,pick_day,2,10,https://www.binance.com/en/copy-trading/lead-details/5290945173333838593,,,,,,,,,0,2005.97,0,,758189603fa8abd5
+5aeac23eccd5,524,2026-12-15,,hyperliquid,Copying Hyperliquid's top 10,pick_day,2,4,https://app.hyperliquid.xyz/vaults/0xb1505ad1a4c7755e0eb236aa2f4327bfc3474768,,,,,,,,,50670.92,1753579.27,0.02889571,31e988b5f10e,758189603fa8abd5
+203707f61396,524,2026-12-15,2026-12-16T00:00:00Z,binance,Copying Binance's top 10,close,,,,,,,,,,11525.42,,,,,d08fedf1a6a3,758189603fa8abd5
