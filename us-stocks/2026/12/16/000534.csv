@@ -1,0 +1,13 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+872cdc5ea08e,534,2026-12-14,2026-12-14T20:50:00Z,us-duo-2x,US Duo 2x,trade,etf,NYSEARCA:BIL,USD,sell,91.5175,5,457.59,0.2288,,,cash,,758189603fa8abd5
+5a935e8003c3,534,2026-12-14,2026-12-14T20:50:00Z,us-duo-2x,US Duo 2x,trade,etf,NYSEARCA:SSO,USD,buy,57.15,12,685.8,0.3429,,,rebalance,,758189603fa8abd5
+892f75f18d75,534,2026-12-16,2026-12-16T21:00:00Z,us-500-2x,US 500 2x,close,etf,NYSEARCA:SPY,USD,,,,98516.43,,94148.15,94148.15,,,758189603fa8abd5
+a935131abd66,534,2026-12-16,2026-12-16T21:00:00Z,us-duo-25x,US Duo 2.5x,close,etf,NYSEARCA:SPY,USD,,,,99250.31,,94148.15,94731.61,,,758189603fa8abd5
+51f9ac1667a9,534,2026-12-16,2026-12-16T21:00:00Z,us-duo-2x,US Duo 2x,close,etf,NYSEARCA:SPY,USD,,,,99463.14,,94148.15,94731.61,,,758189603fa8abd5
+4b9390265736,534,2026-12-16,2026-12-16T21:00:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,close,etf,NASDAQ:QQQ,USD,,,,50335,,49396.98,49396.98,,,758189603fa8abd5
+ccc50e1c73ce,534,2026-12-16,2026-12-16T21:00:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,30195,,29638.19,29638.19,,,758189603fa8abd5
+e7078b4c22ed,534,2026-12-16,2026-12-16T21:00:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,25195,,24698.49,24698.49,,,758189603fa8abd5
+fe580f86382c,534,2026-12-16,2026-12-16T21:00:00Z,us-nexus,US Nexus,close,etf,NYSEARCA:SPY,USD,,,,95296.1,,96803.18,92852.49,,,758189603fa8abd5
+4548cdb20361,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader,US Tech Day Trader,close,etf,NASDAQ:QQQ,USD,,,,100426.29,,96697.74,96697.74,,,758189603fa8abd5
+03731d61080b,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,100783.14,,96697.74,96697.74,,,758189603fa8abd5
+1f14db0aa22b,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,101270.79,,96697.74,96697.74,,,758189603fa8abd5
