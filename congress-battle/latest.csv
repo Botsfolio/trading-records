@@ -2532,3 +2532,28 @@ c8d300d71644,518,2026-12-15,2026-12-15T21:00:00Z,qqq,Nasdaq-100,close,,,,,47845.
 279ed9f62a3d,518,2026-12-15,2026-12-15T21:00:00Z,spy,S&P 500,close,,,,,47263.07,,,,,,,758189603fa8abd5
 ff491fe4da30,518,2026-12-15,2026-12-15T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,50511.67,,,,,,,758189603fa8abd5
 be070aac8a29,518,2026-12-15,2026-12-15T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,50747.94,,,,,,,758189603fa8abd5
+55a1e7ecf285,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,MSFT,buy,,,,,20037978,Josh Gottheimer,2026-12-15,50001,,758189603fa8abd5
+e2b0556cb4ff,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,ACN,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+66442c9256c9,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,AMD,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+6886c0f0b313,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,APP,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+08964a98edee,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,BE,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+2f99c7bdaf60,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,COHR,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+21d58e287e49,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,COIN,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+b756954d4948,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,CMCSA,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+765484f44289,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,COST,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+6f551417888d,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,CRWD,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+0384fbdc8358,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,DELL,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+330746ec02e4,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,FDS,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+5335ba9aad8c,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,GIS,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+3d72217eabf1,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,IP,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+c181a5c5ef99,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,KLAC,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+30323783f00b,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,MOS,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+645358d306ca,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,OKTA,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+34cd168aac51,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,SKYD,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+bcdec452f418,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,TTWO,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+04a5ac91d01d,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,TSLA,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+7f8968d00e24,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,COO,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,15001,,758189603fa8abd5
+85f4011e4e2b,530,2026-12-16,2026-12-16T16:25:01Z,reader,House member's purchase,purchase,WDC,buy,,,,,20038026,Gilbert Cisneros,2026-12-15,1001,,758189603fa8abd5
+fd3643659cc7,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20037978,Josh Gottheimer,2026-12-15,,,758189603fa8abd5
+e85de1f96523,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20038026,Gilbert Cisneros,2026-12-15,,,758189603fa8abd5
+75b5a85b11dc,530,2026-12-16,2026-12-16T16:25:01Z,reader,House trade report,report,read,,,,,,20038054,William R. Timmons,2026-12-15,,,758189603fa8abd5
