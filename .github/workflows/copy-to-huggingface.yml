@@ -1,0 +1,42 @@
+# Rebuilds two Hugging Face datasets every day from public data only:
+#   botsfolio/ai-trading-live-records  (this trade log copied unchanged, plus contest standings and records)
+#   botsfolio/smc-ict-setups-live      (the setups published live, before their result)
+# It reads this repo and botsfolio.com's public feeds, writes nothing back to GitHub and needs one secret: HF_TOKEN
+# (a Hugging Face write token). Add this file as .github/workflows/copy-to-huggingface.yml.
+name: Copy to Hugging Face
+
+on:
+  schedule:
+    - cron: "30 2 * * *"   # 02:30 UTC, after the US close and the daily seals
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: trading-records
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "huggingface_hub>=1.0"
+      - name: Build and upload
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          HF_HUB_DISABLE_TELEMETRY: "1"
+        run: |
+          set -euo pipefail
+          base=https://huggingface.co/datasets/botsfolio
+          curl -fsSL -o live.py "$base/ai-trading-live-records/raw/main/tools/build_live_records.py"
+          curl -fsSL -o smc.py "$base/smc-ict-setups-live/raw/main/tools/build_smc_setups.py"
+          python live.py trading-records live
+          mkdir -p live/tools && cp live.py live/tools/build_live_records.py
+          python smc.py smc
+          mkdir -p smc/tools && cp smc.py smc/tools/build_smc_setups.py
+          hf upload botsfolio/ai-trading-live-records live . --repo-type dataset --commit-message "Daily rebuild $(date -u +%F)"
+          hf upload botsfolio/smc-ict-setups-live smc . --repo-type dataset --commit-message "Daily rebuild $(date -u +%F)"
