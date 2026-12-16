@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "india-stocks",
+      "path": "india-stocks/2026/12/16/000527.csv",
+      "published": true,
+      "sha256": "e92158bff0f577a215938657765cc8d3fd3a2f9f0ab11d047768da41933a37a5"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "b69d89c8788067948ab1de13bb998f760698275a577751ba96f5db59433101c0",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-16T11:20:00Z",
+  "seq": 527,
+  "signer": "758189603fa8abd5"
+}
