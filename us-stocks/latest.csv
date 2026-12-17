@@ -246,3 +246,13 @@ fe580f86382c,534,2026-12-16,2026-12-16T21:00:00Z,us-nexus,US Nexus,close,etf,NYS
 4548cdb20361,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader,US Tech Day Trader,close,etf,NASDAQ:QQQ,USD,,,,100426.29,,96697.74,96697.74,,,758189603fa8abd5
 03731d61080b,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,close,etf,NASDAQ:QQQ,USD,,,,100783.14,,96697.74,96697.74,,,758189603fa8abd5
 1f14db0aa22b,534,2026-12-16,2026-12-16T21:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,close,etf,NASDAQ:QQQ,USD,,,,101270.79,,96697.74,96697.74,,,758189603fa8abd5
+a50ad248e266,544,2026-12-17,2026-12-17T15:00:00Z,us-500-blend,US 500 Blend,trade,etf,NASDAQ:QQQ,USD,buy,657.49,307,201849.43,2.6095,,,,,758189603fa8abd5
+68a2ff670dde,544,2026-12-17,2026-12-17T15:00:00Z,us-duo-blend,US Duo Blend,trade,etf,NASDAQ:QQQ,USD,buy,657.49,79,51941.71,0.6715,,,,,758189603fa8abd5
+0e86c8abbba2,544,2026-12-17,2026-12-17T15:00:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,buy,27289.5,1,54579,1.25,,,,,758189603fa8abd5
+73d88320ec8c,544,2026-12-17,2026-12-17T15:00:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,buy,27289.5,2,109158,2.5,,,,,758189603fa8abd5
+94d562e89a10,544,2026-12-17,2026-12-17T15:00:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,buy,27289.5,2,109158,2.5,,,,,758189603fa8abd5
+c495f365dd3e,544,2026-12-17,2026-12-17T15:00:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,buy,657.49,159,104540.91,1.3515,,,,,758189603fa8abd5
+0ea3862d118f,544,2026-12-17,2026-12-17T15:00:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:TQQQ,USD,buy,49.42,2100,103782,17.85,,,,,758189603fa8abd5
+78af44e9aa9c,544,2026-12-17,2026-12-17T15:00:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,buy,657.49,622,408958.78,5.287,,,,,758189603fa8abd5
+32213b3addfd,544,2026-12-17,2026-12-17T15:00:00Z,us-trio,US Trio,trade,etf,NASDAQ:QQQ,USD,buy,657.49,245,161085.05,2.0825,,,,,758189603fa8abd5
+26d8cd0b0343,544,2026-12-17,2026-12-17T15:00:00Z,us-trio-direct,US Trio Direct,trade,etf,NASDAQ:QQQ,USD,buy,657.49,245,161085.05,2.0825,,,,,758189603fa8abd5

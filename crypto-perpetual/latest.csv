@@ -1575,3 +1575,7 @@ be2dbbfb0f35,541,2026-12-17T08:05:00Z,Wave Momentum,s-8102c18743,Botsfolio,user,
 b63924192f46,541,2026-12-17T08:05:00Z,Liquidity Level,s-df105126a1,Botsfolio,user,a-a9be30930b,ZEC,4h,long,open,t-ce2ebeae52,658.96,1.517,0.06,0.01,,758189603fa8abd5
 275fd22a5b0e,543,2026-12-17T11:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-b933e6322e,66.2431642199,15.28,0.06,0.01,,758189603fa8abd5
 561fc2491545,543,2026-12-17T11:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-0337d90004,66.23,15.09,0.06,0.01,,758189603fa8abd5
+60a9b633cb66,544,2026-12-17T15:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-0337d90004,66.0471520888,15.09,0.06,0.01,,758189603fa8abd5
+6cd0306a9cc3,544,2026-12-17T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-a9be30930b,ZEC,1h,short,open,t-49d406451f,681.33,0.613,0.06,0.01,,758189603fa8abd5
+0004b4298fd6,544,2026-12-17T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-bfec3353f3,681.33,0.613,0.06,0.01,,758189603fa8abd5
+0ff15c47a49b,544,2026-12-17T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-fdd175c68a,681.33,0.061,0.06,0.01,,758189603fa8abd5
