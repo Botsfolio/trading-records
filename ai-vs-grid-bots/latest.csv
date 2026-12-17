@@ -444,3 +444,7 @@ d090061b7ed3,514,2026-12-15,2026-12-15T18:07:00Z,grid_25,"Grid bot: 25% range, 5
 ce95ffb8a80c,520,2026-12-15,2026-12-16T00:00:00Z,grid_25,"Grid bot: 25% range, 50 grids",close,,,,,41900.63,,,,,,758189603fa8abd5
 6c3b362b57fd,520,2026-12-15,2026-12-16T00:00:00Z,grid_50,"Grid bot: 50% range, 20 grids",close,,,,,44802.85,,,,,,758189603fa8abd5
 3ce677d6bd70,520,2026-12-15,2026-12-16T00:00:00Z,hold,Holding bitcoin,close,,,,,36987.71,,,,,,758189603fa8abd5
+9a4a2b07a58c,536,2026-12-16,2026-12-16,botsfolio,Botsfolio AI,close,,,,,46552.52,,,,,,758189603fa8abd5
+31e521f71f72,536,2026-12-16,2026-12-17T00:00:00Z,grid_25,"Grid bot: 25% range, 50 grids",close,,,,,41666.33,,,,,,758189603fa8abd5
+6bc79fcc5601,536,2026-12-16,2026-12-17T00:00:00Z,grid_50,"Grid bot: 50% range, 20 grids",close,,,,,44655.51,,,,,,758189603fa8abd5
+1b92dfec4dd0,536,2026-12-16,2026-12-17T00:00:00Z,hold,Holding bitcoin,close,,,,,36774.11,,,,,,758189603fa8abd5
