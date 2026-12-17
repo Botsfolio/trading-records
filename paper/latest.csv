@@ -1,5 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-de22dcd6088c,78,2026-11-13T03:23:00Z,user_paper,u-3f9d24b615,,,crypto,ZEC,USD,sell,925.02,0.23230675,0.06,0.01,,758189603fa8abd5
 de62a46f40cd,78,2026-11-13T03:23:00Z,user_paper,u-aa4ece53e7,,,crypto,ZEC,USD,sell,925.02,0.16984716,0.06,0.01,,758189603fa8abd5
 e0f5eced1619,78,2026-11-13T03:23:00Z,user_paper,u-d4bcf5ee1e,,,crypto,ZEC,USD,sell,925.02,0.17750139,0.06,0.01,,758189603fa8abd5
 e155caab5587,78,2026-11-13T03:23:00Z,user_paper,u-b757234e81,,,crypto,ZEC,USD,sell,925.02,0.04616147,0.06,0.01,,758189603fa8abd5
@@ -499,3 +498,4 @@ fb02f9e2b1c8,549,2026-12-17,user_paper,u-0450163d13,,Cycle Trader,crypto,LTC,USD
 fcbc2d72e36f,549,2026-12-17,user_paper,u-483d55d0d8,,Cycle Trader,crypto,ETH,USD,buy,1488.87,0.10067702,0.06,0.01,,758189603fa8abd5
 fe59f41e142d,549,2026-12-17,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/memecoin-trend-rider,Trend Rider,crypto,PEPE,USD,buy,0.00000387,72463684.84875812,0.1,0,,758189603fa8abd5
 ff9ccae87099,549,2026-12-17,user_paper,u-1e05c9c96d,,Cycle Trader,crypto,HYPE,USD,buy,64.83,0.14107727,0.06,0.01,,758189603fa8abd5
+b11cf35bf140,551,2026-12-17T22:30:00Z,user_paper,u-b0354d5d02,,Cycle Trader,crypto,STRK,USD,sell,0.041255,63.1867626,0.06,0.01,,758189603fa8abd5
