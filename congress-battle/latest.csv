@@ -2584,3 +2584,5 @@ cba63494fadc,534,2026-12-16,2026-12-16T21:00:00Z,qqq,Nasdaq-100,close,,,,,48793.
 03022da3ba73,545,2026-12-17,2026-12-17T15:25:00Z,reader,House trade report,report,read,,,,,,20021826,Grace Meng,2026-12-16,,,758189603fa8abd5
 75b437906eaf,545,2026-12-17,2026-12-17T15:25:00Z,reader,House trade report,report,read,,,,,,20037968,Mark Messmer,2026-12-16,,,758189603fa8abd5
 6398583795ae,545,2026-12-17,2026-12-17T15:25:00Z,reader,House trade report,report,empty,,,,,,20038024,Scott H. Peters,2026-12-16,,,758189603fa8abd5
+d9b361de6628,549,2026-12-17,2026-12-17T20:55:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,sell,51.06,1050.7025,53648.87,8.931,,,,,,758189603fa8abd5
+4d1c955f4bde,549,2026-12-17,2026-12-17T20:55:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,665.12,311.01129,206859.83,2.6436,,,,,,758189603fa8abd5
