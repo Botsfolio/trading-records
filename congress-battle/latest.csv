@@ -2586,3 +2586,17 @@ cba63494fadc,534,2026-12-16,2026-12-16T21:00:00Z,qqq,Nasdaq-100,close,,,,,48793.
 6398583795ae,545,2026-12-17,2026-12-17T15:25:00Z,reader,House trade report,report,empty,,,,,,20038024,Scott H. Peters,2026-12-16,,,758189603fa8abd5
 d9b361de6628,549,2026-12-17,2026-12-17T20:55:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,sell,51.06,1050.7025,53648.87,8.931,,,,,,758189603fa8abd5
 4d1c955f4bde,549,2026-12-17,2026-12-17T20:55:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,665.12,311.01129,206859.83,2.6436,,,,,,758189603fa8abd5
+ab041d8c98c1,550,2026-12-17,2026-12-17T21:00:00Z,best,Best traders,close,,,,,48341.62,,,,,,,758189603fa8abd5
+33ea5285b2d5,550,2026-12-17,2026-12-17T21:00:00Z,big,Big bets,close,,,,,50366.09,,,,,,,758189603fa8abd5
+3afc90a47328,550,2026-12-17,2026-12-17T21:00:00Z,clusters,Cluster buys,close,,,,,49852.4,,,,,,,758189603fa8abd5
+100bef9e3a1c,550,2026-12-17,2026-12-17T21:00:00Z,committee,Committee link,close,,,,,49154.55,,,,,,,758189603fa8abd5
+5e1a4f788d37,550,2026-12-17,2026-12-17T21:00:00Z,dip,Dip buys,close,,,,,48986.71,,,,,,,758189603fa8abd5
+df55c2572cfd,550,2026-12-17,2026-12-17T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,close,,,,,49760.15,,,,,,,758189603fa8abd5
+0e64030993e3,550,2026-12-17,2026-12-17T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,close,,,,,49839.59,,,,,,,758189603fa8abd5
+a6be104841d2,550,2026-12-17,2026-12-17T21:00:00Z,everyone,Copy everyone,close,,,,,49014.55,,,,,,,758189603fa8abd5
+e9bdabb29a11,550,2026-12-17,2026-12-17T21:00:00Z,gop,GOP (Republicans' trades),close,,,,,49099.68,,,,,,,758189603fa8abd5
+3d9c2256cbc2,550,2026-12-17,2026-12-17T21:00:00Z,nanc,NANC (Democrats' trades),close,,,,,49242.09,,,,,,,758189603fa8abd5
+2bcab8fea0e7,550,2026-12-17,2026-12-17T21:00:00Z,qqq,Nasdaq-100,close,,,,,50966.25,,,,,,,758189603fa8abd5
+7ce90fba53a9,550,2026-12-17,2026-12-17T21:00:00Z,spy,S&P 500,close,,,,,49361.38,,,,,,,758189603fa8abd5
+4a16b86cd142,550,2026-12-17,2026-12-17T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,52130.58,,,,,,,758189603fa8abd5
+140622e42e71,550,2026-12-17,2026-12-17T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,53004.96,,,,,,,758189603fa8abd5
