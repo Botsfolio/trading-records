@@ -1,0 +1,3 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+09209c9713ea,540,2026-12-17T06:44:00Z,user_paper,u-e5675c5529,,Cycle Trader,crypto,FIGHT,USD,sell,0.03684,158.15078416,0.06,0.01,,758189603fa8abd5
+7c993b6a136c,540,2026-12-17T06:44:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,FIGHT,USD,sell,0.03684,1343.79116595,0.02,0.01,,758189603fa8abd5
