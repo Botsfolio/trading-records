@@ -1567,3 +1567,5 @@ e037cf53a08d,529,2026-12-16T16:00:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,
 6dc1770c0122,531,2026-12-16T18:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-0bc826b494,62.37,14.66,0.06,0.01,,758189603fa8abd5
 e3a917defecc,536,2026-12-17T00:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-0bc826b494,63.734250895,14.66,0.06,0.01,,758189603fa8abd5
 4b22e500bf0e,536,2026-12-17T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f42606650,BTC,1d,short,close,t-1562ce4178,43432.662400912,0.00285494,0.06,0.01,,758189603fa8abd5
+27ed43f52376,539,2026-12-17T04:20:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-a9be30930b,BTC,4h,long,open,t-50b0fa8427,44951.7,0.006,0.06,0.01,,758189603fa8abd5
+53a572044cb6,539,2026-12-17T04:20:00Z,Wave Momentum,s-e7232b5642,Botsfolio,user,a-9c7ec1637e,BTC,4h,long,open,t-920d75bf6e,44951.7,0.006,0.06,0.01,,758189603fa8abd5
