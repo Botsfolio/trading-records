@@ -1580,3 +1580,4 @@ b63924192f46,541,2026-12-17T08:05:00Z,Liquidity Level,s-df105126a1,Botsfolio,use
 0004b4298fd6,544,2026-12-17T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-ec3a19b772,ZEC,1h,short,open,t-bfec3353f3,681.33,0.613,0.06,0.01,,758189603fa8abd5
 0ff15c47a49b,544,2026-12-17T15:05:00Z,Breaker Block,s-52db3c90cf,Botsfolio,user,a-4ca7057cd4,ZEC,1h,short,open,t-fdd175c68a,681.33,0.061,0.06,0.01,,758189603fa8abd5
 929bf410f890,545,2026-12-17T16:05:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,open,t-da1a6c3ecf,65.55,15.22,0.06,0.01,,758189603fa8abd5
+4656f96a78d2,547,2026-12-17T18:05:00Z,Momentum Divergence,s-c9e8ccf231,Botsfolio,user,a-d5f8dc502d,BTC,6h,long,open,t-4637b7b4f3,46228.6,0.004,0.06,0.01,,758189603fa8abd5
