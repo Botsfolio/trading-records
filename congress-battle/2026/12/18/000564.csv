@@ -1,0 +1,6 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+928f62b33f3c,564,2026-12-18,2026-12-18T16:25:00Z,reader,House member's purchase,purchase,AKAM,buy,,,,,20038047,Thomas H. Kean,2026-12-17,1001,,758189603fa8abd5
+9d62b8cfc06e,564,2026-12-18,2026-12-18T16:25:00Z,reader,House trade report,report,empty,,,,,,20038013,Steve Cohen,2026-12-17,,,758189603fa8abd5
+400d41d3d6c2,564,2026-12-18,2026-12-18T16:25:00Z,reader,House trade report,report,read,,,,,,20038047,Thomas H. Kean,2026-12-17,,,758189603fa8abd5
+3faadbf67bb5,564,2026-12-18,2026-12-18T16:30:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,TQQQ,buy,52.95,1023.684435,54204.09,8.7013,,,,,,758189603fa8abd5
+fd6d2ca11efa,564,2026-12-18,2026-12-18T16:30:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,buy,673.77,318.511562,214603.54,2.7073,,,,,,758189603fa8abd5
