@@ -294,3 +294,13 @@ d550153bcef8,564,2026-12-18,2026-12-18T16:30:00Z,us-tech-day-trader,US Tech Day 
 1419b1754a73,564,2026-12-18,2026-12-18T16:30:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,buy,673.77,637,429191.49,5.4145,,,,,758189603fa8abd5
 063f52ed733f,564,2026-12-18,2026-12-18T16:30:00Z,us-trio,US Trio,trade,etf,NASDAQ:QQQ,USD,buy,673.77,251,169116.27,2.1335,,,,,758189603fa8abd5
 416bf386d874,564,2026-12-18,2026-12-18T16:30:00Z,us-trio-direct,US Trio Direct,trade,etf,NASDAQ:QQQ,USD,buy,673.77,251,169116.27,2.1335,,,,,758189603fa8abd5
+e22995fed291,568,2026-12-18,2026-12-18T20:55:00Z,us-500-blend,US 500 Blend,trade,etf,NASDAQ:QQQ,USD,sell,676.96,314,212565.44,2.669,,,,,758189603fa8abd5
+712530ffc42c,568,2026-12-18,2026-12-18T20:55:00Z,us-duo-blend,US Duo Blend,trade,etf,NASDAQ:QQQ,USD,sell,676.96,67,45356.32,0.5695,,,,,758189603fa8abd5
+92a8b7ba40f5,568,2026-12-18,2026-12-18T20:55:00Z,us-nasdaq-futures-day-trader,Nasdaq Futures Day Trader,trade,future,CME:MNQ,USD,sell,28096.5,1,56193,1.25,,,,,758189603fa8abd5
+fdd2f16c7e4c,568,2026-12-18,2026-12-18T20:55:00Z,us-nasdaq-futures-day-trader-3x,Nasdaq Futures Day Trader 3x,trade,future,CME:MNQ,USD,sell,28096.5,2,112386,2.5,,,,,758189603fa8abd5
+2b04cfec0045,568,2026-12-18,2026-12-18T20:55:00Z,us-nasdaq-futures-day-trader-max,Nasdaq Futures Day Trader Max,trade,future,CME:MNQ,USD,sell,28096.5,2,112386,2.5,,,,,758189603fa8abd5
+dfe8cbecbd1f,568,2026-12-18,2026-12-18T20:55:00Z,us-tech-day-trader,US Tech Day Trader,trade,etf,NASDAQ:QQQ,USD,sell,676.96,135,91389.6,1.1475,,,,,758189603fa8abd5
+56f57f92ee86,568,2026-12-18,2026-12-18T20:55:00Z,us-tech-day-trader-3x,US Tech Day Trader 3x,trade,etf,NASDAQ:TQQQ,USD,sell,53.69,2046,109849.74,17.391,,,,,758189603fa8abd5
+bece9c4e011d,568,2026-12-18,2026-12-18T20:55:00Z,us-tech-day-trader-max,US Tech Day Trader Max,trade,etf,NASDAQ:QQQ,USD,sell,676.96,637,431223.52,5.4145,,,,,758189603fa8abd5
+3bce8619846d,568,2026-12-18,2026-12-18T20:55:00Z,us-trio,US Trio,trade,etf,NASDAQ:QQQ,USD,sell,676.96,251,169916.96,2.1335,,,,,758189603fa8abd5
+7963e1ab2909,568,2026-12-18,2026-12-18T20:55:00Z,us-trio-direct,US Trio Direct,trade,etf,NASDAQ:QQQ,USD,sell,676.96,251,169916.96,2.1335,,,,,758189603fa8abd5

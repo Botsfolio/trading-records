@@ -1,0 +1,3 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+d8497afe1439,568,2026-12-18,2026-12-18,botsfolio_ai,Botsfolio AI,close,,,,,43241.91,,,,,,,,,758189603fa8abd5
+346c92e6251c,568,2026-12-18,2026-12-18,hold,Holding BTC and ETH,close,,,,,28795.26,,,,,,,,,758189603fa8abd5
