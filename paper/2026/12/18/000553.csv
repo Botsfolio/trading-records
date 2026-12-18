@@ -1,0 +1,2 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+edcf18c6d4aa,553,2026-12-18T00:26:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,PAXG,USD,sell,3665.46,0.01504992,0.02,0.01,,758189603fa8abd5
