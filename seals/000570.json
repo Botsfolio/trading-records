@@ -1,0 +1,17 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "us-stocks",
+      "path": "us-stocks/2026/12/18/000570.csv",
+      "published": true,
+      "sha256": "eaf2acf90bbf850bd61a3d2868a0a506a21e5ea53a2a1ec7792415d71dbea0fb"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "f0a34508f3bfe4f7d437a7bfc54848a4cb63f147b695647ad57506f4a39a425c",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-18T23:20:00Z",
+  "seq": 570,
+  "signer": "758189603fa8abd5"
+}

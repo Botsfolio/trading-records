@@ -1,0 +1,4 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+03c7bdf85f65,570,2026-12-18,2026-12-18T20:50:00Z,us-trio-direct,US Trio Direct,trade,etf,NYSEARCA:BIL,USD,sell,91.575,31,2838.82,1.4194,,,cash,,758189603fa8abd5
+5c667024763a,570,2026-12-18,2026-12-18T20:50:00Z,us-trio-direct,US Trio Direct,trade,etf,NYSEARCA:QLD,USD,buy,76.77,37,2840.49,1.4202,,,,,758189603fa8abd5
+c65729df4fd5,570,2026-12-18,2026-12-18T21:00:00Z,us-trio-direct,US Trio Direct,close,etf,NYSEARCA:SPY,USD,,,,102600.01,,101096.63,102113.07,,,758189603fa8abd5
