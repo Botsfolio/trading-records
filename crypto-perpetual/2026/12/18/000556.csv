@@ -1,0 +1,2 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+47852905461c,556,2026-12-18T04:00:00Z,Liquidity Level,s-df105126a1,Botsfolio,user,a-a9be30930b,ZEC,4h,long,close,t-ce2ebeae52,647.7203818378,1.517,0.06,0.01,,758189603fa8abd5
