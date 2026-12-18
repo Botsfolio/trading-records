@@ -1,0 +1,2 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+0b37791c8e1c,559,2026-12-18T07:35:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,PEARL,USD,sell,1.6061,32.97482502,0.02,0.01,,758189603fa8abd5
