@@ -1,8 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-97a140eb1479,83,2026-11-14T00:00:00Z,user_paper,u-320c8c5b3f,,,crypto,ETH,USD,buy,1928.28,0.02157148,0.06,0.01,,758189603fa8abd5
-9b309834039a,83,2026-11-14T00:00:00Z,user_paper,u-942972935e,,,crypto,ETH,USD,buy,1928.28,0.93667396,0.06,0.01,,758189603fa8abd5
-9cabd9116d8e,83,2026-11-14T00:00:00Z,user_paper,u-c729de41d7,,,crypto,ETH,USD,buy,1928.28,0.24292212,0.06,0.01,,758189603fa8abd5
-9e851f4417bb,83,2026-11-14T00:00:00Z,user_paper,u-768a023382,,,crypto,ETH,USD,buy,1928.28,0.96760041,0.06,0.01,,758189603fa8abd5
 9f7e643d19e8,83,2026-11-14T00:00:00Z,user_paper,u-565ef3b0c9,,,crypto,ETH,USD,buy,1928.28,0.9480414,0.06,0.01,,758189603fa8abd5
 a07224e29274,83,2026-11-14T00:00:00Z,user_paper,u-a057cbca26,,,crypto,ETH,USD,buy,1928.28,0.96760041,0.06,0.01,,758189603fa8abd5
 a0a7f81dcc13,83,2026-11-14T00:00:00Z,user_paper,u-5b48a0d58c,,,crypto,ETH,USD,buy,1928.28,0.9716885,0.06,0.01,,758189603fa8abd5
@@ -499,3 +495,7 @@ f247bc5076d2,568,2026-12-18,user_paper,u-c729de41d7,,Cycle Trader,crypto,HYPE,US
 f323528428ff,568,2026-12-18,user_paper,u-59b1e0fa56,,Cycle Trader,crypto,HYPE,USD,buy,65.32,5.29886023,0.06,0.01,,758189603fa8abd5
 f539b84be323,568,2026-12-18,user_paper,u-e5fbbcac35,,Cycle Trader,crypto,HYPE,USD,buy,65.32,0.80719991,0.06,0.01,,758189603fa8abd5
 fd7050c72ed6,568,2026-12-18,user_paper,u-77935d2cc6,,Cycle Trader,crypto,HYPE,USD,buy,65.32,4.23908818,0.06,0.01,,758189603fa8abd5
+07a89977c39d,580,2026-12-19,user_paper,u-7d0209cc2b,,Cycle Trader,crypto,BTC,USD,buy,47015.870000000003,0.00265682,0.06,0.01,,758189603fa8abd5
+61801ec1cc72,580,2026-12-19,user_paper,u-492f81c7c4,,Cycle Trader,crypto,BTC,USD,buy,47015.870000000003,0.00398522,0.06,0.01,,758189603fa8abd5
+c2148cde1ac1,580,2026-12-19,user_paper,u-7d0209cc2b,,Cycle Trader,crypto,ETH,USD,buy,1548.68,0.0806574,0.06,0.01,,758189603fa8abd5
+e9910912c5dc,580,2026-12-19,user_paper,u-492f81c7c4,,Cycle Trader,crypto,ETH,USD,buy,1548.68,0.1209861,0.06,0.01,,758189603fa8abd5

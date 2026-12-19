@@ -1,0 +1,5 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+07a89977c39d,580,2026-12-19,user_paper,u-7d0209cc2b,,Cycle Trader,crypto,BTC,USD,buy,47015.870000000003,0.00265682,0.06,0.01,,758189603fa8abd5
+61801ec1cc72,580,2026-12-19,user_paper,u-492f81c7c4,,Cycle Trader,crypto,BTC,USD,buy,47015.870000000003,0.00398522,0.06,0.01,,758189603fa8abd5
+c2148cde1ac1,580,2026-12-19,user_paper,u-7d0209cc2b,,Cycle Trader,crypto,ETH,USD,buy,1548.68,0.0806574,0.06,0.01,,758189603fa8abd5
+e9910912c5dc,580,2026-12-19,user_paper,u-492f81c7c4,,Cycle Trader,crypto,ETH,USD,buy,1548.68,0.1209861,0.06,0.01,,758189603fa8abd5
