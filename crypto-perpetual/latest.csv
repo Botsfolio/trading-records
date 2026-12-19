@@ -1604,3 +1604,7 @@ f27a43254470,561,2026-12-18T13:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user
 8cba00c0c52b,576,2026-12-19T12:00:00Z,Break And Retest (short),s-70e43077a2,Botsfolio,Botsfolio AI,a-44c16e9159,SOL,12h,short,close,t-324cc671bb,59.6935889154,9.58562166,0.06,0.01,,758189603fa8abd5
 fc3de7b08b50,576,2026-12-19T12:00:00Z,Fair Value Gap,s-bb8e2bed11,Botsfolio,user,a-a9be30930b,ZEC,1h,long,close,t-fde8c057e4,672.643049384,1.474,0.06,0.01,,758189603fa8abd5
 eccbb2753e4f,577,2026-12-19T15:05:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,open,t-eb68672585,66.05,15.14,0.06,0.01,,758189603fa8abd5
+3a7f1ab786d8,579,2026-12-19T18:00:00Z,Fair Value Gap,s-2b4adf3863,Botsfolio,user,a-a9be30930b,HYPE,1h,short,close,t-eb68672585,65.8677017305,15.14,0.06,0.01,,758189603fa8abd5
+de1f84528879,579,2026-12-19T19:05:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-8a80b30089,ETH,1h,long,open,t-3a8e6c4667,1546.52,0.646,0.06,0.01,,758189603fa8abd5
+6b7b0aba7a32,579,2026-12-19T19:05:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-93e49d83b7,ETH,1h,long,open,t-be1b1a17fb,1546.52,0.646,0.06,0.01,,758189603fa8abd5
+6d2fe37d4efb,579,2026-12-19T19:05:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-83d9d5c677,ETH,1h,long,open,t-c29a8e476c,1546.52,0.646,0.06,0.01,,758189603fa8abd5
