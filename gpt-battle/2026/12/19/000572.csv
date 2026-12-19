@@ -1,0 +1,8 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+bcf95bda329f,572,2026-12-18,2026-12-18,botsfolio_ai,Botsfolio AI,close,,,,,44391.64,,,,,,,,,758189603fa8abd5
+5dc207fdcfee,572,2026-12-18,2026-12-18,hold,Holding BTC and ETH,close,,,,,31421.62,,,,,,,,,758189603fa8abd5
+db919ddc22c3,572,2026-12-18,2026-12-19T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+b4b6bae8d177,572,2026-12-18,2026-12-19T00:00:00Z,gpt_sol,gpt-6-sol,close,,,,,47847.27,,,,,,,,,758189603fa8abd5
+e09b1f2fd4db,572,2026-12-18,2026-12-19T00:00:00Z,gpt_sol,gpt-6-sol,trade,ETH,buy,1515.03,4.73775437,7177.84,,,,,,,,,758189603fa8abd5
+4a36f75b067f,572,2026-12-18,2026-12-19T00:38:06Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: ETH has reclaimed its 20-day average, but both coins remain below declining 50-day averages. Wait for sustained recovery evidence rather than chase the rebound.",,1c00c4a6107cb9e8e2ce0a46e457b787ade5643601ce0b73e38cc71ce7754974,,758189603fa8abd5
+6b53cdc24cf0,572,2026-12-18,2026-12-19T00:38:08Z,gpt_sol,gpt-6-sol,decision,,,,,,0,0.15,,1395,Bought a small ETH position after two strong closes lifted it above its December 9 closing high. Kept the rest in cash because the broader downtrend persists.,,0779a170ac14c7d3a10e682dd80ba54d5d81830949afc2bd6b532df15e84f38f,,758189603fa8abd5

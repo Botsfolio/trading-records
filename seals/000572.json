@@ -1,0 +1,35 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "battle",
+      "path": "battle/2026/12/19/000572.csv",
+      "published": true,
+      "sha256": "02f18d511be959341d0600b54432e92b9d9721e8f2c8ae407ad4f0198f074917"
+    },
+    {
+      "group": "gpt-battle",
+      "path": "gpt-battle/2026/12/19/000572.csv",
+      "published": true,
+      "sha256": "c465ba828dbfb8c2ba794d08d6e3d16884de338dc7ebbfd1fba1bd2f3da9b0e8"
+    },
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/19/000572.csv",
+      "published": true,
+      "sha256": "c1cff313d8987a989f8da6e6f006dd5e233db80118a6d79bcfc8eb3ea803eb4a"
+    },
+    {
+      "group": "ai-vs-grid-bots",
+      "path": "ai-vs-grid-bots/2026/12/19/000572.csv",
+      "published": true,
+      "sha256": "e6adc7e6353f8daf84b02d186beaae6250c43fda6087897157086b80ca5166e2"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "743f90bcc6b05a57478f2fdc85876c227e4923cfa53dca93646565353fd5d12b",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-19T01:20:00Z",
+  "seq": 572,
+  "signer": "758189603fa8abd5"
+}
