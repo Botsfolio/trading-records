@@ -362,3 +362,6 @@ a7feec2f4d9b,572,2026-12-18,2026-12-19T00:38:03Z,claude_fable,claude-fable-5-1,d
 3e2e4a16c622,572,2026-12-18,2026-12-19T00:38:04Z,claude_opus,claude-opus-5-5,decision,,,,,,0.1,0.15,43600,1405,"ETH closed above its ~1,450 range level, so I'm raising it to 15%. BTC stays at 10% because it held its lows but has not yet reclaimed 46k; stops sit just below today's lows (BTC 43.6k, ETH 1,405), risking about 1.5% of the portfolio.",,7948ea772372af19031219f0e893ba1f3f287f8e9bd1bc8c5d0d9d7b200c57b1,,758189603fa8abd5
 5804dfea3a1e,580,2026-12-19,2026-12-19,botsfolio_ai,Botsfolio AI,close,,,,,44321.3,,,,,,,,,758189603fa8abd5
 352a80cf5a9a,580,2026-12-19,2026-12-19,hold,Holding BTC and ETH,close,,,,,29797.48,,,,,,,,,758189603fa8abd5
+f8c9a2eaca14,593,2026-12-20,2026-12-20,botsfolio_ai,Botsfolio AI,close,,,,,44219.95,,,,,,,,,758189603fa8abd5
+0a90e22252fd,593,2026-12-20,2026-12-20,botsfolio_ai,Botsfolio AI,trade,ETH,buy,1549.45493,0.3684391,570.88,,,,,,,,,758189603fa8abd5
+bbfdab54a31c,593,2026-12-20,2026-12-20,hold,Holding BTC and ETH,close,,,,,29718.01,,,,,,,,,758189603fa8abd5
