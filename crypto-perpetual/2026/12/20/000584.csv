@@ -1,0 +1,4 @@
+row_id,seal,time_utc,strategy,strategy_id,built_by,run_by,account,instrument,timeframe,direction,action,position,price,quantity,fee_pct,slippage_pct,corrects,signer
+43d1064394f9,584,2026-12-20T03:00:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-8a80b30089,ETH,1h,long,close,t-3a8e6c4667,1553.8399267616,0.646,0.06,0.01,,758189603fa8abd5
+7a27f5da3ea0,584,2026-12-20T03:00:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-93e49d83b7,ETH,1h,long,close,t-be1b1a17fb,1553.8399267616,0.646,0.06,0.01,,758189603fa8abd5
+74e0cab40d31,584,2026-12-20T03:00:00Z,Liquidity Level,s-37818c10f1,Botsfolio,user,a-83d9d5c677,ETH,1h,long,close,t-c29a8e476c,1553.8399267616,0.646,0.06,0.01,,758189603fa8abd5
