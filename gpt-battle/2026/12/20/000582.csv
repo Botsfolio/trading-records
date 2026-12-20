@@ -1,0 +1,3 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+25bc5ae6b28d,582,2026-12-19,2026-12-20T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+a477bb9f591c,582,2026-12-19,2026-12-20T00:38:06Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: ETH's rebound has strengthened, but both coins remain below declining 50-day averages. Wait for broader trend confirmation before re-entering.",,e590a20ad9f62e8623afd74a0788f7769e99f367885bbd3614d9117d4693e6de,,758189603fa8abd5
