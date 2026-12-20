@@ -1,0 +1,2 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+6540f69be24b,595,2026-12-20T22:37:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,ICNT,USD,sell,0.486,127.12036825,0.02,0.01,,758189603fa8abd5
