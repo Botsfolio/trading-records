@@ -8,11 +8,12 @@ How to verify this, in plain words: https://botsfolio.com/track-record/verify
 
 Anyone can post a profit number. This log lets Botsfolio's results be checked instead of trusted.
 
-Each trade is sealed within the hour it fills and tied to a Bitcoin block a few hours later, long before a trade made at the daily close plays out. From then on no trade can be changed, added or removed without breaking every later seal. So the record builds forward in public. Its results are whatever the market made of those trades.
+Each trade is sealed within the hour it fills and tied to a Bitcoin block a few hours later, long before a trade made at the daily close plays out. From seal 000606 on, a second seal runs at minute 50 while the US market is open, so each trade of the US day-trading portfolios is sealed within half an hour of its fill, before the portfolio's next decision. Every seal also gets a timestamp from a public timestamp authority seconds after it is made. So a day trade's entry is on record while the trade is still open. `verify.py` lists any day trade that closed before its entry's timestamp. From then on no trade can be changed, added or removed without breaking every later seal. So the record builds forward in public. Its results are whatever the market made of those trades.
 
 It shows:
 
 - When each trade was made: sealed within the hour and in Bitcoin within hours
+- When each day trade was made, from seal 000606 on: sealed within half an hour, with a timestamp from a public timestamp authority
 - That no trade was added, changed or removed afterwards, losing ones included
 - That each paper price was a live Coinbase price, inside Coinbase's public candle for that time
 - That each real-money price is the exchange's own fill
@@ -49,6 +50,7 @@ A track record has to prove that trades were made in advance at prices the marke
 | `seals/*.json` | One seal per batch: when it was made, the SHA-256 of each file, and the SHA-256 of the seal before it |
 | `seals/*.json.sig` | Botsfolio's Ed25519 signature on that seal |
 | `seals/*.json.ots` | An OpenTimestamps proof that the seal existed by a Bitcoin block |
+| `seals/*.json.tsr` | From seal 000606 on: an RFC 3161 timestamp of that seal from a public timestamp authority (DigiCert, or GlobalSign when DigiCert doesn't answer) |
 | [`latest.json`](https://raw.githubusercontent.com/botsfolio/trading-records/main/latest.json) | The newest seal, and the newest one anchored in Bitcoin |
 | `public-key.pem` | The public key that checks the signatures |
 | `verify.py` | Checks all of it |
@@ -181,6 +183,16 @@ The `signer` in every row, `758189603fa8abd5`, is the first 16 hex characters of
 **2. That nothing changed.** Each seal lists its files' SHA-256 and the SHA-256 of the seal before it, so editing or removing anything breaks every seal after it. Each seal is signed.
 
 **3. When it existed.** Each `.ots` proof ties a seal to a Bitcoin block, which nobody can backdate. A proof completes a few hours after its seal. Check one with `verify.py`, or at https://opentimestamps.org. Seal 000001 covers trades from before it: it shows those rows existed by that seal's time.
+
+From seal 000606 on, each seal also has a `.tsr` file: a timestamp of the seal's SHA-256 signed by a public timestamp authority seconds after the seal, so the time doesn't rest on Botsfolio's clock while the Bitcoin proof completes. `verify.py` reads each one and checks it is for its seal. With openssl installed it also checks the authority's signature on the newest 25 (`python verify.py --timestamps -1` checks all). By hand:
+
+```
+openssl ts -reply -in seals/NNNNNN.json.tsr -token_out -out token.der
+openssl pkcs7 -inform DER -in token.der -print_certs -out chain.pem
+openssl ts -verify -in seals/NNNNNN.json.tsr -data seals/NNNNNN.json -CAfile /etc/ssl/certs/ca-certificates.crt -untrusted chain.pem
+```
+
+For the US portfolios, `verify.py` also takes every position opened and closed on the same day and checks that the seal holding its entry was timestamped before the exit filled.
 
 **4. The prices.** A paper buy at the daily close equals Coinbase's daily close when its time is 00:00 UTC, and is inside that day's Coinbase daily candle when it shows the day alone. A paper sell is inside that minute's Coinbase candle. `python verify.py --prices 25` checks the newest 25.
 
