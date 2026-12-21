@@ -1632,3 +1632,6 @@ faf875007e95,596,2026-12-21T00:00:00Z,User strategy,s-1322e9d28f,user,user,a-2f4
 c992d6b126aa,596,2026-12-21T00:05:00Z,Momentum Divergence,s-644a2aeb2a,Botsfolio,user,a-83d9d5c677,ZEC,6h,long,open,t-ffd901dce5,668.01,0.733,0.06,0.01,,758189603fa8abd5
 ee31ed426448,596,2026-12-21T00:06:00Z,User strategy,s-6712396d19,user,user,a-1b69d373cb,BTC,1d,short,open,t-d7789c116a,46308.17,0.00634385,0.06,0.01,,758189603fa8abd5
 b09197c50fcb,603,2026-12-21T12:00:00Z,Fair Value Gap,s-4d0d2c1022,Botsfolio,user,a-a08f4dd02e,BTC,6h,long,close,t-84f3ebd7dc,45491.23326,0.016,0.06,0.01,,758189603fa8abd5
+c2677939a004,605,2026-12-21T16:00:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user,a-3d7b64ec07,ZEC,8h,long,close,t-139304d224,664.03052569,0.529,0.06,0.01,,758189603fa8abd5
+101375c0e5d6,605,2026-12-21T16:00:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user,a-a9be30930b,ZEC,8h,long,close,t-d7f183b0d6,664.03052569,0.529,0.06,0.01,,758189603fa8abd5
+035387ae90e5,605,2026-12-21T16:05:00Z,Break And Retest,s-00fb0d41b5,Botsfolio,user,a-a9be30930b,HYPE,4h,short,open,t-7271e3acf2,66.6,15.01,0.06,0.01,,758189603fa8abd5
