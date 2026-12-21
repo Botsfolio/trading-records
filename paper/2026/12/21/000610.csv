@@ -1,0 +1,4 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+391536108f59,610,2026-12-21T19:22:00Z,user_paper,u-1c1863cbdd,,Cycle Trader,crypto,PUMP,USD,sell,0.002602,10834.63440021,0.06,0.01,,758189603fa8abd5
+688139ca98ad,610,2026-12-21T19:22:00Z,user_paper,u-b0354d5d02,,Cycle Trader,crypto,PUMP,USD,sell,0.002602,1009.81058922,0.06,0.01,,758189603fa8abd5
+b9c8ad59a299,610,2026-12-21T19:22:00Z,user_paper,u-712e219d09,,Cycle Trader,crypto,PUMP,USD,sell,0.002602,27086.58600052,0.06,0.01,,758189603fa8abd5
