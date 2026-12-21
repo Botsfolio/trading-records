@@ -1,7 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-3f41ac3bffa7,328,2026-12-04,user_paper,u-06b4a0a0d6,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.00780486,0.06,0.01,,758189603fa8abd5
-42406956ef02,328,2026-12-04,user_paper,u-565ef3b0c9,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.03780315,0.06,0.01,,758189603fa8abd5
-428aea02aff4,328,2026-12-04,user_paper,u-1aea0a50c0,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.00952462,0.06,0.01,,758189603fa8abd5
 44ab57812a54,328,2026-12-04,user_paper,u-e3ca05ffd4,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.02565374,0.06,0.01,,758189603fa8abd5
 48888333df40,328,2026-12-04,user_paper,u-a62573921a,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.03902428,0.06,0.01,,758189603fa8abd5
 4b980153934e,328,2026-12-04,user_paper,u-a3eaddf173,,Cycle Trader,crypto,BTC,USD,buy,48013.379999999997,0.00078049,0.06,0.01,,758189603fa8abd5
@@ -499,3 +496,6 @@ e579ff69d344,593,2026-12-20T20:45:00Z,user_paper,u-2a716451e3,,Cycle Trader,cryp
 29405656ca93,593,2026-12-20T20:48:00Z,user_paper,u-e5675c5529,,Cycle Trader,crypto,FIGHT,USD,sell,0.03626,177.4829497,0.06,0.01,,758189603fa8abd5
 565514bc101a,593,2026-12-20T20:48:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,FIGHT,USD,sell,0.03626,1343.79116595,0.02,0.01,,758189603fa8abd5
 6540f69be24b,595,2026-12-20T22:37:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,ICNT,USD,sell,0.486,127.12036825,0.02,0.01,,758189603fa8abd5
+94d080590b0b,597,2026-12-21T01:05:00Z,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,15.03241286,0.06,0.01,,758189603fa8abd5
+e3bc8d942ace,597,2026-12-21T01:05:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,13.71948534,0.06,0.01,,758189603fa8abd5
+ee76ebd6106f,597,2026-12-21T01:05:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,22.18006745,0.02,0.01,,758189603fa8abd5

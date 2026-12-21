@@ -1,0 +1,4 @@
+row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
+94d080590b0b,597,2026-12-21T01:05:00Z,user_paper,u-b2ec110472,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,15.03241286,0.06,0.01,,758189603fa8abd5
+e3bc8d942ace,597,2026-12-21T01:05:00Z,user_paper,u-c729de41d7,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,13.71948534,0.06,0.01,,758189603fa8abd5
+ee76ebd6106f,597,2026-12-21T01:05:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,LIGHTER,USD,sell,2.4445,22.18006745,0.02,0.01,,758189603fa8abd5
