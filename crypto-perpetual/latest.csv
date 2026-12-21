@@ -1638,3 +1638,4 @@ c2677939a004,605,2026-12-21T16:00:00Z,Fair Value Gap,s-3aff924c65,Botsfolio,user
 fd58c096cfe6,606,2026-12-21T17:05:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,open,t-badccf81f5,45184.85,0.05737691,0.06,0.01,,758189603fa8abd5
 b3e1e6d0eefa,608,2026-12-21T18:00:00Z,Wave Momentum,s-187e4f0863,Botsfolio,user,a-b1b6482c3e,ETH,6h,long,close,t-8689959a50,1495.8705560225,0.712,0.06,0.01,,758189603fa8abd5
 3ebccd101d00,608,2026-12-21T18:00:00Z,Momentum Divergence,s-644a2aeb2a,Botsfolio,user,a-83d9d5c677,ZEC,6h,long,close,t-ffd901dce5,640.7187474243,0.733,0.06,0.01,,758189603fa8abd5
+27f6395b9a28,611,2026-12-21T21:00:00Z,User strategy,s-629f4247ca,user,user,a-3bdc24f93e,BTC,1h,short,close,t-badccf81f5,44487.7125295343,0.05737691,0.06,0.01,,758189603fa8abd5

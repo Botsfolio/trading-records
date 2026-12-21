@@ -1,0 +1,2 @@
+row_id,seal,close_day,time_utc,player,name,kind,round,rank,trader_url,picked_ret30_pct,profit_share_pct,instrument,side,price,quantity,value_usd,fees_usd,pnl_usd,balance_usd,day_return,corrects,signer
+61957e63f6c7,611,2026-12-22,2026-12-21T20:45:00Z,botsfolio,Botsfolio AI: bitcoin and ether,trade,,,,,,ETH,sell,1463.563629,0.18929083,277.04,,,,,,758189603fa8abd5
