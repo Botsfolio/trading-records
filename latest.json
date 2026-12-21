@@ -2,11 +2,11 @@
   "bitcoin_proof": "seals/000603.json.ots",
   "how_to_verify": "https://botsfolio.com/track-record/verify",
   "newest_anchored": {
-    "bitcoin_block": 981054,
-    "block_url": "https://mempool.space/block/981054",
-    "seal": "seals/000602.json",
-    "seal_sha256": "aa8f0dd4242a4f9bbd25423982148b1e4918b85e590eead0cd3c6d8e2d264433",
-    "seq": 602
+    "bitcoin_block": 981060,
+    "block_url": "https://mempool.space/block/981060",
+    "seal": "seals/000603.json",
+    "seal_sha256": "7d6ba053df497ae17af798ec21dcf37b9531ad29626603969be6191baab12a8a",
+    "seq": 603
   },
   "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
   "seal": "seals/000603.json",
