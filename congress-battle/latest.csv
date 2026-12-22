@@ -3393,3 +3393,5 @@ d62ce15af2db,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,repor
 67ce58b2dab8,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116452,David Kustoff,2026-12-16,,,758189603fa8abd5
 dc7b0fc28384,625,2026-12-22,2026-12-22T17:30:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,SQQQ,buy,41.755,868.080399,36246.7,7.3787,,,,,,758189603fa8abd5
 47820cf8b168,625,2026-12-22,2026-12-22T17:30:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,sell,663.51,201.007297,133370.35,1.7086,,,,,,758189603fa8abd5
+9cf8c766c2ee,626,2026-12-22,2026-12-22T18:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,trade,SQQQ,sell,41.4835,868.080399,36011.01,7.3787,,,,,,758189603fa8abd5
+018d6682e909,626,2026-12-22,2026-12-22T18:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,trade,QQQ,buy,665.03,201.007297,133675.88,1.7086,,,,,,758189603fa8abd5
