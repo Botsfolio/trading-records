@@ -1,0 +1,3 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+f252a343dd11,615,2026-12-21,2026-12-22T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+767b7649becb,615,2026-12-21,2026-12-22T00:38:07Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins are below declining 50-day averages, and today's lower highs and lower lows further weaken the rebound. Wait for stronger trend confirmation before re-entering.",,c521216b883540104dba68b07a89fa47fa38755f1bfab1196272567a46352b31,,758189603fa8abd5
