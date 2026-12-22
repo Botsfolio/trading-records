@@ -1,0 +1,2 @@
+row_id,seal,close_day,time_utc,player,name,kind,asset_type,instrument,currency,side,price,quantity,value_usd,fee_usd,core_value_usd,held_value_usd,note,corrects,signer
+a9a555b265a0,630,2026-12-22,2026-12-22T21:00:00Z,us-trio-direct,US Trio Direct,close,etf,NYSEARCA:SPY,USD,,,,102531.89,,101604.09,102000.77,,,758189603fa8abd5
