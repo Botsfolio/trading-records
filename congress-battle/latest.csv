@@ -3367,3 +3367,27 @@ f394156bea04,612,2026-12-21,2026-12-21T21:00:00Z,nanc,NANC (Democrats' trades),c
 297584f965e7,612,2026-12-21,2026-12-21T21:00:00Z,spy,S&P 500,close,,,,,50208.38,,,,,,,758189603fa8abd5
 e32486b47a42,612,2026-12-21,2026-12-21T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,52870.7,,,,,,,758189603fa8abd5
 8e9bfa75fd2b,612,2026-12-21,2026-12-21T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,54015.6,,,,,,,758189603fa8abd5
+0e78e917c628,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,AMD,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+d513677bad15,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,ALB,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+2f4930970d33,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,AEE,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+306380c8478b,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,AXP,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+3a9d4e8e4972,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,AMAT,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+b20dbc2c251a,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,ADSK,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+3a358175138c,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,BKR,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+4b4e4815e9f6,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,BKNG,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+c50b7003d5c1,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,AVGO,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+1da82d7ef023,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,CAT,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+5271f1dbb5a9,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,CEG,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+c2b33ec3609f,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,DECK,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+0fdb23d6af35,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,DELL,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+d9078db87b0c,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,ETN,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+c25eb5e08fee,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,GEV,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+605a323bed5a,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,NVDA,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+eedfe0699ba5,614,2026-12-21,2026-12-21T23:25:00Z,reader,House member's purchase,purchase,VRT,buy,,,,,20038037,Dan Newhouse,2026-12-18,1001,,758189603fa8abd5
+73e7f7a0b545,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,read,,,,,,20036884,John James,2026-12-18,,,758189603fa8abd5
+d62ce15af2db,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,read,,,,,,20038037,Dan Newhouse,2026-12-18,,,758189603fa8abd5
+167831999dc8,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116446,Diana Harshbarger,2026-12-14,,,758189603fa8abd5
+47a3fba1a5b9,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116447,Diana Harshbarger,2026-12-14,,,758189603fa8abd5
+6006489b01da,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116448,Diana Harshbarger,2026-12-14,,,758189603fa8abd5
+0f525ceb1e5e,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116449,Nicole Malliotakis,2026-12-14,,,758189603fa8abd5
+67ce58b2dab8,614,2026-12-21,2026-12-21T23:25:00Z,reader,House trade report,report,paper,,,,,,9116452,David Kustoff,2026-12-16,,,758189603fa8abd5
