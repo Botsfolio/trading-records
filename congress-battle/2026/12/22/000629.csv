@@ -1,0 +1,15 @@
+row_id,seal,close_day,time_utc,player,name,kind,instrument,side,price,quantity,value_usd,fee_usd,doc,member,filed,amount_from,corrects,signer
+3155b69229fd,629,2026-12-22,2026-12-22T21:00:00Z,best,Best traders,close,,,,,49162.29,,,,,,,758189603fa8abd5
+af74b7983e60,629,2026-12-22,2026-12-22T21:00:00Z,big,Big bets,close,,,,,51181.65,,,,,,,758189603fa8abd5
+ca6d70645e59,629,2026-12-22,2026-12-22T21:00:00Z,clusters,Cluster buys,close,,,,,50410.58,,,,,,,758189603fa8abd5
+05892e03caa0,629,2026-12-22,2026-12-22T21:00:00Z,committee,Committee link,close,,,,,50628.84,,,,,,,758189603fa8abd5
+cd3b0cf26384,629,2026-12-22,2026-12-22T21:00:00Z,dip,Dip buys,close,,,,,49716.6,,,,,,,758189603fa8abd5
+64891163cfe9,629,2026-12-22,2026-12-22T21:00:00Z,duo25x,Botsfolio AI: US Duo 2.5x,close,,,,,49544.79,,,,,,,758189603fa8abd5
+f79d1a1a6164,629,2026-12-22,2026-12-22T21:00:00Z,duo2x,Botsfolio AI: US Duo 2x,close,,,,,49641.74,,,,,,,758189603fa8abd5
+c68ec64fd6be,629,2026-12-22,2026-12-22T21:00:00Z,everyone,Copy everyone,close,,,,,49746.81,,,,,,,758189603fa8abd5
+2ece3daedd8f,629,2026-12-22,2026-12-22T21:00:00Z,gop,GOP (Republicans' trades),close,,,,,49762.11,,,,,,,758189603fa8abd5
+f12f43a972e3,629,2026-12-22,2026-12-22T21:00:00Z,nanc,NANC (Democrats' trades),close,,,,,49992.6,,,,,,,758189603fa8abd5
+139461c7b20f,629,2026-12-22,2026-12-22T21:00:00Z,qqq,Nasdaq-100,close,,,,,51103.71,,,,,,,758189603fa8abd5
+b79e7a87928f,629,2026-12-22,2026-12-22T21:00:00Z,spy,S&P 500,close,,,,,50017.57,,,,,,,758189603fa8abd5
+7289cdfb1ed4,629,2026-12-22,2026-12-22T21:00:00Z,td3x,Botsfolio AI: US Tech Day Trader 3x,close,,,,,52620.26,,,,,,,758189603fa8abd5
+a16a6055a5f9,629,2026-12-22,2026-12-22T21:00:00Z,tdmax,Botsfolio AI: US Tech Day Trader Max,close,,,,,53706.65,,,,,,,758189603fa8abd5
