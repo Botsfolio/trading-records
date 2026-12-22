@@ -1,0 +1,2 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+5f3f765c99cd,620,2026-12-22,2026-12-22T06:41:00Z,botsfolio_ai,Botsfolio AI,trade,ETH,sell,1449.285057,0.18911763,274.09,,,,,,,,,758189603fa8abd5

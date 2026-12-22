@@ -1,0 +1,47 @@
+{
+  "covers_earlier_trades": false,
+  "files": [
+    {
+      "group": "paper",
+      "path": "paper/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "56168c76e2702722478039b465079b9cd694621e9b4840a41b4d1b42c0862136"
+    },
+    {
+      "group": "battle",
+      "path": "battle/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "a12d880428962a7e95632649af347a90af967e0ddf784c5f8d7101bde38f676d"
+    },
+    {
+      "group": "copy-trading-battle",
+      "path": "copy-trading-battle/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "ba309ab9a8d7a7da11f6bdef839473897dd12dfa86f0c6b54f3dda64e831e81b"
+    },
+    {
+      "group": "gpt-battle",
+      "path": "gpt-battle/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "f98cbc753b703eecf7a18daee9a380477be3d0dd7b470f06449917f8bfe31e11"
+    },
+    {
+      "group": "korea-stocks",
+      "path": "korea-stocks/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "9d83a4ce7588f55b9d26e140648182bece0c48b6dff321f81c0e79b87581c7de"
+    },
+    {
+      "group": "crypto-perpetual",
+      "path": "crypto-perpetual/2026/12/22/000620.csv",
+      "published": true,
+      "sha256": "ca754914f0a832fed308b2800c92563463dccf2fc154a3382d01e29a7b918814"
+    }
+  ],
+  "format": 1,
+  "previous_seal_sha256": "18445c358a86514dba201f4df3215ebca9bd1ba778a86c021cd324765141f417",
+  "public_key": "https://botsfolio.com/.well-known/botsfolio-records.json",
+  "sealed_at": "2026-12-22T07:20:00Z",
+  "seq": 620,
+  "signer": "758189603fa8abd5"
+}
