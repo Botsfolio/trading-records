@@ -1,14 +1,4 @@
 row_id,seal,time_utc,group,portfolio,portfolio_url,strategy,asset_type,instrument,currency,side,price,quantity,fee_pct,slippage_pct,corrects,signer
-d2d0ab0c2a75,593,2026-12-20,user_paper,u-22c71add65,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.03732657,0.06,0.01,,758189603fa8abd5
-d3f234f15d98,593,2026-12-20,user_paper,u-20f8814c95,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.07358985,0.06,0.01,,758189603fa8abd5
-d420d12b4521,593,2026-12-20,user_paper,u-dec658d357,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.01489659,0.06,0.01,,758189603fa8abd5
-d461c0b415fc,593,2026-12-20,botsfolio_ai,BTC & ETH Trend Rider,https://botsfolio.com/crypto/btc-eth-trend-rider,Trend Rider,crypto,ETH,USD,buy,1549.3,0.72970377,0.1,0,,758189603fa8abd5
-d4deb7c9a559,593,2026-12-20,user_paper,u-0530814ec6,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.00744829,0.06,0.01,,758189603fa8abd5
-d8ce9d79b527,593,2026-12-20,user_paper,u-74fc8d303c,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.07634077,0.06,0.01,,758189603fa8abd5
-daf20997a5c0,593,2026-12-20,user_paper,u-942972935e,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.03679493,0.06,0.01,,758189603fa8abd5
-db937cbb75ed,593,2026-12-20,user_paper,u-ed98c1451d,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.04333232,0.04,0.01,,758189603fa8abd5
-dcbaff48e607,593,2026-12-20,user_paper,u-33f150c633,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.01526815,0.06,0.01,,758189603fa8abd5
-dec77eeacc82,593,2026-12-20,user_paper,u-0d31d6860d,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.01484302,0.1,0.02,,758189603fa8abd5
 e0aa60becef4,593,2026-12-20,user_paper,u-bcbdfd79ea,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.07634077,0.06,0.01,,758189603fa8abd5
 e4bf0cdcd7d8,593,2026-12-20,user_paper,u-aa4ece53e7,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.01506688,0.06,0.01,,758189603fa8abd5
 e54484306f6d,593,2026-12-20,user_paper,u-dced4d97fe,,Cycle Trader,crypto,ETH,USD,buy,1549.3,0.0036621,0.06,0.01,,758189603fa8abd5
@@ -499,3 +489,13 @@ fd0cec81026d,628,2026-12-22,user_paper,u-0d31d6860d,,Cycle Trader,crypto,ZEC,USD
 ff882830590b,628,2026-12-22,user_paper,u-0450163d13,,Cycle Trader,crypto,DOGE,USD,buy,0.04981,317.8983139,0.06,0.01,,758189603fa8abd5
 0e86e921c6d2,628,2026-12-22T20:45:00Z,user_paper,u-2a716451e3,,Cycle Trader,crypto,ICNT,USD,sell,0.4368,127.12036825,0.02,0.01,,758189603fa8abd5
 46d8ae342a84,628,2026-12-22T20:45:00Z,user_paper,u-fab55639aa,,Cycle Trader,crypto,ICNT,USD,sell,0.4368,7.57798886,1,0.2,,758189603fa8abd5
+28e663b8a139,632,2026-12-23T01:07:00Z,user_paper,u-cb0b3b62a6,,Trend Rider,crypto,PEPE,USD,sell,0.00000395,708346.44678823,0.06,0.01,,758189603fa8abd5
+4f4d94e39aa3,632,2026-12-23T01:07:00Z,user_paper,u-ca53bc8c1c,,Cycle Trader,crypto,PEPE,USD,sell,0.00000395,699909.0050688,0.06,0.01,,758189603fa8abd5
+73405f8e3eae,632,2026-12-23T01:07:00Z,user_paper,u-1aea0a50c0,,Cycle Trader,crypto,PEPE,USD,sell,0.00000395,7447195.47272498,0.06,0.01,,758189603fa8abd5
+9bbd21b1a3b9,632,2026-12-23T01:07:00Z,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/memecoin-trend-rider,Trend Rider,crypto,PEPE,USD,sell,0.00000395,23473156.2537212,0.1,0,,758189603fa8abd5
+ae520f60b487,632,2026-12-23T01:07:00Z,user_paper,u-9f28a4cfa8,,Cycle Trader,crypto,PEPE,USD,sell,0.00000395,2951443.52828429,0.06,0.01,,758189603fa8abd5
+615744c53bda,632,2026-12-23T01:10:00Z,user_paper,u-1aea0a50c0,,Cycle Trader,crypto,PEPE,USD,sell,0.00000392,7447195.47272498,0.06,0.01,,758189603fa8abd5
+6339304a2f10,632,2026-12-23T01:10:00Z,user_paper,u-cb0b3b62a6,,Trend Rider,crypto,PEPE,USD,sell,0.00000392,708346.44678823,0.06,0.01,,758189603fa8abd5
+e2c03cea180b,632,2026-12-23T01:10:00Z,user_paper,u-9f28a4cfa8,,Cycle Trader,crypto,PEPE,USD,sell,0.00000392,2951443.52828429,0.06,0.01,,758189603fa8abd5
+f074137fd770,632,2026-12-23T01:10:00Z,user_paper,u-ca53bc8c1c,,Cycle Trader,crypto,PEPE,USD,sell,0.00000392,699909.0050688,0.06,0.01,,758189603fa8abd5
+fd2b5a71746a,632,2026-12-23T01:10:00Z,botsfolio_ai,Memecoin Trend Rider,https://botsfolio.com/crypto/memecoin-trend-rider,Trend Rider,crypto,PEPE,USD,sell,0.00000392,23473156.2537212,0.1,0,,758189603fa8abd5

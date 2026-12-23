@@ -1,0 +1,3 @@
+row_id,seal,close_day,time_utc,player,model,kind,instrument,side,price,quantity,value_usd,btc_weight,eth_weight,btc_stop,eth_stop,note,refused,thinking_sha256,corrects,signer
+234c308573c2,632,2026-12-22,2026-12-23T00:00:00Z,gpt_astra,gpt-6-astra,close,,,,,48272.49,,,,,,,,,758189603fa8abd5
+1dc688b3dc3e,632,2026-12-22,2026-12-23T00:38:05Z,gpt_astra,gpt-6-astra,decision,,,,,,0,0,,,"Remain 100% in cash: both coins are still below declining 50-day averages. Today's rebound has not cleared BTC's December 9 high or ETH's December 19 high, so wait for stronger trend confirmation.",,392191be0cfad5d3bb141b0257aeaefdce406b1ab238b108173bc076b8be44e5,,758189603fa8abd5
